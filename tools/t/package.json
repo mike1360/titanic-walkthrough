@@ -1,15 +1,13 @@
 {
-  "name": "t",
+  "name": "titanic-browser-tests",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Browser tests for the Titanic walkthrough",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node ../ship-review.mjs"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "puppeteer-core": "^26.3.0"
-  }
+  },
+  "private": true
 }

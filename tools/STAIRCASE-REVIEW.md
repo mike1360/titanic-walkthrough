@@ -1,6 +1,6 @@
 # Grand Staircase walk • 26 December 2026
 
-The playable build lives in the local working copy `web/` at base commit `c3f9cd9`. The released `web/` stays separate. The launcher alongside this repository opens the compiled build on this Mac at [A Deck](http://localhost:5403/#stairs2).
+Follow the [setup instructions](../README.md), then open [the staircase](http://localhost:5391/#stairs2) on the local Vite server.
 
 ## Try it
 
@@ -14,7 +14,6 @@ The daylight setting follows the contrast in Rau’s photographs of Olympic. The
 
 ## Reproduce
 
-The repository ignores `web/`. A separate source archive backs up the working files, including the earlier lighting study, without duplicating release assets, local photos or dependencies. For a fresh checkout, start from the matching release assets described in the root README. Copy web to web and overlay the source archive at the repository root. Preserve existing changes before doing this. Run npm ci in web and web and npm install in tools/t if dependencies are missing.
 
 Run `cd web && npm test && npm run build` for the Node tests and production build. From web, use `npm run preview -- --host localhost --port 5403` to serve the build. For the interactive tests, start `npm run dev -- --port 5402` in web, then run `node tools/t/staircase-review.mjs` from the repository root. These tests use Chrome on macOS and the local development server. Trackpad gestures are synthetic browser events.
 
