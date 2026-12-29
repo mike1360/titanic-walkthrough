@@ -1,0 +1,273 @@
+deck,plan_id,kind,name,map_section,area_sqft,review,x_ft,y_ft
+BOAT,4,CASING,Casing of the third funnel,,661.3,structure or separate model,0.6,-171.6
+BOAT,5,CASING,Casing of the second funnel,,648.8,structure or separate model,0.7,-51.75
+BOAT,8,DOME,Dome over the after staircase,,414.1,structure or separate model,0.75,-243.7
+BOAT,11,TANKROOM,Tank room,,316.7,structure or separate model,17.0,-219.25
+BOAT,10,TANKROOM,Tank room,,297.3,structure or separate model,-15.43,-219.95
+BOAT,16,FAN,Fan room,,160.0,check owner,0.9,-267.2
+BOAT,13,OFFMESS,Officers’ mess,,139.7,check owner,16.61,-172.8
+BOAT,21,DECKCHAIRS,Deck chair store,,111.4,check owner,0.95,-305.0
+BOAT,26,FAN,Fan room,,88.2,check owner,5.65,-297.4
+BOAT,36,LIGHTAIR,Light and air shaft,,60.0,structure or separate model,0.6,-231.3
+BOAT,41,OFFPANTRY,Pantry of the officers’ mess,,53.1,check owner,14.2,-184.15
+BOAT,42,LIGHTAIR,Light and air shaft,,52.0,structure or separate model,0.9,-273.2
+BOAT,43,GALLEYSTORE,Galley store,,49.7,check owner,-6.07,-297.47
+BOAT,47,FAN,Fan room,,39.4,check owner,-2.6,-151.0
+BOAT,48,FAN,Fan room,,38.9,check owner,-2.7,-72.25
+BOAT,35,DECKCHAIRS,Deck chair store,,39.3,check owner,-13.49,-168.84
+BOAT,49,TRUNK,Air trunk,,38.8,structure or separate model,3.35,-150.9
+BOAT,50,TRUNK,Air trunk,,37.5,structure or separate model,3.4,-72.25
+BOAT,51,TRUNK,Air trunk,,35.7,structure or separate model,2.4,-191.15
+BOAT,57,FAN,Fan room,,31.8,check owner,-2.7,-31.95
+BOAT,59,VENT,Ventilator,,31.7,structure or separate model,9.9,-191.2
+BOAT,58,TRUNK,Air trunk,,31.3,structure or separate model,3.55,-32.05
+BOAT,56,LIGHTAIR,Light and air shaft,,30.2,structure or separate model,-0.18,-261.51
+BOAT,63,VENT,Ventilator,,27.6,structure or separate model,8.6,-150.85
+BOAT,64,VENT,Ventilator,,25.5,structure or separate model,8.5,-72.25
+BOAT,67,VENT,Ventilator,,21.8,structure or separate model,-7.6,-151.0
+BOAT,69,VENT,Ventilator,,21.4,structure or separate model,-7.6,-72.15
+BOAT,72,VENT,Ventilator,,19.2,structure or separate model,8.65,-32.1
+BOAT,73,FAN,Fan room,,18.3,check owner,-3.55,-191.15
+BOAT,74,VENT,Ventilator,,16.7,structure or separate model,-7.65,-31.9
+BOAT,75,VENT,Ventilator,,16.1,structure or separate model,-7.75,-191.1
+BOAT,77,LOCKER,Head of a companion stair,,14.0,check owner,22.15,-164.9
+BOAT,80,LOCKER,Head of a companion stair,,11.7,check owner,-17.8,-164.95
+BOAT,81,LOCKER,Air trunk by the stairs,,11.5,check owner,-7.3,-358.05
+BOAT,83,LOCKER,Air trunk by the stairs,,10.4,check owner,7.65,-358.15
+BOAT,84,SPIRAL,Galley spiral stair,,7.6,structure or separate model,-7.75,-276.4
+A,0,F-PROM,First class promenade,,21325.9,structure or separate model,1.04,-150.51
+A,130,CASING,Casing of the first funnel,,650.1,structure or separate model,0.25,65.7
+A,6,CASING,Casing of the second funnel,,646.8,structure or separate model,-0.2,-51.8
+A,5,CASING,Casing of the third funnel,,638.7,structure or separate model,0.35,-171.52
+A,1060,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,96.8,structure or separate model,-0.05,45.25
+A,1012,TANKROOM,Tank room,,91.1,structure or separate model,15.5,-210.35
+A,1061,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,83.7,structure or separate model,-0.35,-72.25
+A,1062,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,72.4,structure or separate model,0.25,85.15
+A,1063,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,67.3,structure or separate model,-0.35,-32.15
+A,56,LIGHTAIR,Light and air shaft,,65.0,structure or separate model,-0.05,-231.25
+A,1064,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,60.5,structure or separate model,0.2,-190.6
+A,61,AIRSHAFT,Narrow air space,,48.9,structure or separate model,-23.15,28.9
+A,62,AIRSHAFT,Narrow air space,,45.1,structure or separate model,23.05,28.7
+A,1047,LIGHTAIR,Light and air shaft of the galley,,41.1,structure or separate model,0.1,-272.9
+A,134,LIGHTAIR,Light and air shaft,,32.2,structure or separate model,-0.0,-261.05
+A,98,VENT,Ventilator,,22.2,structure or separate model,8.3,45.3
+A,96,VENT,Ventilator,,21.8,structure or separate model,8.05,-72.3
+A,99,VENT,Ventilator,,21.8,structure or separate model,-8.45,45.25
+A,101,CASINGLINING,Air space round the casing,,20.5,structure or separate model,4.2,-276.05
+A,102,VENT,Ventilator,,18.8,structure or separate model,-8.6,-72.25
+A,103,VENT,Ventilator,,17.7,structure or separate model,-8.0,85.25
+A,104,VENT,Ventilator,,16.8,structure or separate model,8.5,85.1
+A,105,VENT,Ventilator,,15.6,structure or separate model,8.0,-32.1
+A,107,VENT,Ventilator,,15.4,structure or separate model,-8.45,-32.15
+A,106,VENT,Ventilator,,15.4,structure or separate model,8.6,-190.6
+A,108,VENT,Ventilator,,14.3,structure or separate model,-8.15,-190.6
+A,111,VENT,Ventilator,,11.4,structure or separate model,-7.5,-356.9
+A,110,CASINGLINING,Air space round the casing,,11.9,structure or separate model,-5.42,-277.29
+A,115,CASINGLINING,Air space round the casing,,11.3,structure or separate model,-2.0,-276.05
+A,112,VENT,Ventilator,,11.2,structure or separate model,7.85,-356.65
+B,1170,PROMB,"Second class promenade, B Deck",,1683.6,structure or separate model,-31.96,-386.21
+B,1171,PROMB,"Second class promenade, B Deck",,1641.3,structure or separate model,31.93,-386.41
+B,1172,PROMB,Open deck in front of the first class cabins,,1280.8,structure or separate model,-0.0,121.74
+B,1846,CASING,Casing of boiler rooms 1 and 2,,673.2,structure or separate model,0.1,-171.1
+B,1824,CASING,Casing of boiler rooms 5 and 6,,653.4,structure or separate model,0.1,65.8
+B,1834,CASING,Casing of boiler rooms 3 and 4,,651.4,structure or separate model,0.1,-52.35
+B,1837,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,83.2,structure or separate model,-0.0,-72.85
+B,1821,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,83.3,structure or separate model,0.05,45.4
+B,1843,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,78.8,structure or separate model,0.05,-150.15
+B,1831,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,70.2,structure or separate model,0.25,-32.6
+B,1827,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,67.8,structure or separate model,-0.05,85.55
+B,1849,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,54.3,structure or separate model,0.2,-190.8
+B,1859,LIGHTAIR,Light and air shaft,,55.4,structure or separate model,0.1,-231.4
+B,1153,LIGHTAIR,Light and air to the galley,,42.0,structure or separate model,3.0,-276.6
+B,1159,LIGHTAIR,Light and air to the first and second class galley,,42.0,structure or separate model,0.1,-261.6
+B,114,HATCH,Cargo hatch,,36.6,structure or separate model,29.23,-393.93
+B,137,HATCH,Cargo hatch,,35.1,structure or separate model,-29.47,-393.25
+B,1839,VENT,Ventilator,,28.5,structure or separate model,8.05,-72.85
+B,1845,VENT,Ventilator,,28.4,structure or separate model,8.0,-150.15
+B,1842,VENT,Ventilator,,27.7,structure or separate model,-7.85,-150.15
+B,1836,VENT,Ventilator,,27.0,structure or separate model,-7.95,-72.85
+B,155,VENT,Ventilator,,26.0,structure or separate model,0.1,-360.1
+B,1823,VENT,Ventilator,,25.2,structure or separate model,8.2,45.4
+B,1820,VENT,Ventilator,,24.5,structure or separate model,-8.05,45.4
+B,1829,VENT,Ventilator,,21.1,structure or separate model,8.15,85.55
+B,1830,VENT,Ventilator,,20.9,structure or separate model,-8.0,-32.6
+B,1826,VENT,Ventilator,,19.4,structure or separate model,-8.1,85.55
+B,1833,VENT,Ventilator,,19.1,structure or separate model,8.35,-32.6
+B,1856,LOCKER,Locker,,17.2,check owner,0.1,-204.0
+B,1848,VENT,Ventilator,,17.0,structure or separate model,-7.95,-190.8
+B,1851,VENT,Ventilator,,16.1,structure or separate model,8.25,-190.8
+B,1855,LOCKER,Locker,,16.1,check owner,-6.7,-204.0
+B,1857,LOCKER,Locker,,16.1,check owner,6.9,-204.0
+B,195,VENT,Ventilator,,12.7,structure or separate model,7.75,-360.05
+B,1665,TRUNK,Air trunk,,6.2,structure or separate model,25.95,-125.6
+B,1666,TRUNK,Air trunk,,6.2,structure or separate model,-25.95,-125.6
+B,1657,TRUNK,Air trunk,,5.9,structure or separate model,25.95,-89.15
+B,1658,TRUNK,Air trunk,,5.9,structure or separate model,-25.95,-89.15
+B,1659,TRUNK,Air trunk,,5.9,structure or separate model,25.95,-101.35
+B,1687,TRUNK,Air trunk,,5.9,structure or separate model,25.95,-213.55
+B,1689,TRUNK,Air trunk,,5.9,structure or separate model,25.95,-225.55
+B,1660,TRUNK,Air trunk,,5.9,structure or separate model,-25.95,-101.35
+B,1688,TRUNK,Air trunk,,5.9,structure or separate model,-25.95,-213.55
+B,1690,TRUNK,Air trunk,,5.9,structure or separate model,-25.95,-225.55
+B,1663,TRUNK,Air trunk,,5.9,structure or separate model,25.95,-113.55
+B,1669,TRUNK,Air trunk,,6.2,structure or separate model,25.95,-137.8
+B,1671,TRUNK,Air trunk,,6.2,structure or separate model,25.95,-149.8
+B,1675,TRUNK,Air trunk,,6.2,structure or separate model,25.95,-161.9
+B,1664,TRUNK,Air trunk,,5.9,structure or separate model,-25.95,-113.55
+B,1670,TRUNK,Air trunk,,6.2,structure or separate model,-25.95,-137.8
+B,1672,TRUNK,Air trunk,,6.2,structure or separate model,-25.95,-149.8
+B,1676,TRUNK,Air trunk,,6.2,structure or separate model,-25.95,-161.9
+B,1677,TRUNK,Air trunk,,5.9,structure or separate model,25.95,-174.05
+B,1678,TRUNK,Air trunk,,5.9,structure or separate model,-25.95,-174.05
+B,206,VENT,Ventilator,,6.2,structure or separate model,-8.6,-360.2
+B,1683,TRUNK,Air trunk,,5.9,structure or separate model,25.95,-198.15
+B,1684,TRUNK,Air trunk,,5.9,structure or separate model,-25.95,-198.15
+B,1681,TRUNK,Air trunk,,5.9,structure or separate model,25.95,-186.15
+B,1682,TRUNK,Air trunk,,5.9,structure or separate model,-25.95,-186.15
+B,1161,TRUNK,Air trunk,,4.4,structure or separate model,17.0,22.65
+B,1160,TRUNK,Air trunk,,4.4,structure or separate model,-17.0,22.65
+C,1361,CASING,Casing of the third funnel,,658.0,structure or separate model,0.05,-171.3
+C,15,CASING,Casing of the first funnel,,648.1,structure or separate model,-0.35,64.65
+C,17,CASING,Casing of the second funnel,,635.0,structure or separate model,0.3,-52.8
+C,23,HATCH,No. 2 cargo hatch,,316.6,structure or separate model,0.12,177.92
+C,30,HATCH,"No. 3 hatch, to the bunkers",,234.0,structure or separate model,0.1,154.45
+C,33,HATCH,No. 5 cargo hatch,,225.7,structure or separate model,0.25,-435.1
+C,62,HATCH,No. 6 cargo hatch,,175.7,structure or separate model,0.45,-465.1
+C,58,ENGTANKS,Engineers’ tanks,,175.1,structure or separate model,0.05,-298.4
+C,78,HATCH,No. 1 cargo hatch,,170.2,structure or separate model,-0.0,232.05
+C,363,LIGHTAIR,Light and air shaft,,149.7,structure or separate model,-0.15,-272.0
+C,1405,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,95.2,structure or separate model,-0.0,44.3
+C,1400,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,84.5,structure or separate model,0.5,-150.85
+C,1401,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,83.8,structure or separate model,0.45,-72.8
+C,1403,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,72.2,structure or separate model,0.55,-33.3
+C,1402,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,70.1,structure or separate model,-0.15,84.25
+C,189,HATCH,Hatch beside the second class library,,69.4,structure or separate model,29.6,-393.15
+C,1291,LIGHTAIR,Light and air shaft behind the staircase,,54.0,structure or separate model,-0.0,-231.25
+C,207,HATCH,Hatch beside the second class library,,51.3,structure or separate model,-27.99,-394.0
+C,1404,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,50.0,structure or separate model,-0.25,-190.7
+C,1607,TRUNK,Casing of the galley funnel,,27.3,structure or separate model,-1.98,203.19
+C,302,VENT,Ventilator,,24.1,structure or separate model,-8.1,-150.65
+C,264,CRANE,Electric crane,,23.6,structure or separate model,-20.13,-420.85
+C,307,VENT,Ventilator,,21.1,structure or separate model,-8.0,-72.8
+C,308,VENT,Ventilator,,21.4,structure or separate model,-8.65,44.45
+C,312,VENT,Ventilator,,19.6,structure or separate model,-8.35,84.2
+C,314,VENT,Ventilator,,19.1,structure or separate model,8.65,-72.9
+C,310,LIGHTAIR,Light and air shaft,,19.0,structure or separate model,-3.65,-261.7
+C,315,LIGHTAIR,Light and air shaft,,18.8,structure or separate model,3.75,-261.7
+C,320,VENT,Ventilator,,17.7,structure or separate model,7.95,84.25
+C,318,VENT,Ventilator,,17.0,structure or separate model,8.7,-150.55
+C,319,VENT,Ventilator,,17.1,structure or separate model,-7.9,-33.25
+C,1406,VENT,Ventilator,,15.9,structure or separate model,8.35,44.25
+C,327,VENT,Ventilator,,15.2,structure or separate model,8.05,-190.55
+C,330,VENT,Ventilator,,14.8,structure or separate model,8.75,-33.25
+C,332,VENT,Ventilator,,13.5,structure or separate model,8.05,-359.5
+C,336,VENT,Ventilator,,12.4,structure or separate model,-8.35,-190.8
+C,340,VENT,Ventilator,,12.0,structure or separate model,-7.5,-359.7
+D,1015,VOID,"Space under the steering gear, round the rudder trunk",,1034.2,structure or separate model,-0.08,-556.1
+D,22,CASING,Casing of the first funnel,,663.9,structure or separate model,-0.15,63.95
+D,49,HATCH,No. 5 cargo hatch,,209.8,structure or separate model,0.1,-433.7
+D,62,HATCH,No. 1 cargo hatch,,165.6,structure or separate model,-0.0,231.2
+D,98,HATCH,No. 6 cargo hatch,,91.1,structure or separate model,4.6,-463.45
+D,117,HATCH,No. 6 cargo hatch,,80.0,structure or separate model,-4.8,-463.65
+D,1401,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,66.7,structure or separate model,-0.25,43.85
+D,1400,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,54.5,structure or separate model,-0.2,83.65
+D,1404,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,55.1,structure or separate model,-0.6,-189.45
+D,196,HATCH,Hatch beside the second class saloon,,34.7,structure or separate model,-29.13,-392.62
+D,199,HATCH,Hatch beside the second class saloon,,26.4,structure or separate model,27.77,-391.76
+D,222,VENT,Ventilator,,24.0,structure or separate model,0.2,-358.75
+D,225,VENT,Ventilator,,22.4,structure or separate model,7.4,-189.45
+D,230,VENT,Ventilator,,20.3,structure or separate model,7.75,43.75
+D,227,VENT,Ventilator,,20.7,structure or separate model,-8.25,44.0
+D,232,VENT,Ventilator,,19.8,structure or separate model,7.9,83.8
+D,234,VENT,Ventilator,,18.5,structure or separate model,-8.25,-189.5
+D,233,VENT,Ventilator,,18.2,structure or separate model,-8.15,84.0
+D,1241,TRUNK,Pipe and air trunk between two cabins,,15.4,structure or separate model,0.7,-454.45
+D,1243,TRUNK,Pipe and air trunk between two cabins,,13.4,structure or separate model,0.65,-443.75
+D,242,VENT,Ventilator,,12.8,structure or separate model,7.85,-358.55
+D,245,VENT,Ventilator,,12.7,structure or separate model,-7.45,-358.9
+E,31,HATCH,No. 2 cargo hatch,,315.9,structure or separate model,0.85,176.8
+E,64,HATCH,"No. 3 hatch, to the bunkers",,215.6,structure or separate model,0.7,153.5
+E,69,HATCH,No. 5 cargo hatch,,204.2,structure or separate model,0.6,-432.4
+E,84,HATCH,No. 6 cargo hatch,,171.3,structure or separate model,0.65,-462.45
+E,93,HATCH,No. 1 cargo hatch,,145.0,structure or separate model,1.05,230.65
+E,1405,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,97.0,structure or separate model,2.7,89.85
+E,1404,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,96.6,structure or separate model,0.35,36.8
+E,1203,HATCH,Hatch,,93.3,structure or separate model,37.53,-389.81
+E,1402,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,82.6,structure or separate model,0.2,-138.2
+E,1400,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,76.6,structure or separate model,-0.0,-24.3
+E,1401,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,74.9,structure or separate model,-0.05,-83.0
+E,228,HATCH,Hatch,,59.8,structure or separate model,28.45,-390.0
+E,1403,TRUNK,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,,55.9,structure or separate model,0.1,-188.95
+E,1257,FANTANK,Fan and tank,,49.8,structure or separate model,-21.9,-100.45
+E,1357,TRUNK,Air trunk,,43.1,structure or separate model,0.1,-357.3
+E,262,HATCH,Hatch,,42.5,structure or separate model,-26.92,-390.47
+E,333,VENT,Ventilator,,29.4,structure or separate model,8.15,36.9
+E,1345,TRUNK,Air trunk,,26.6,structure or separate model,-4.75,-274.9
+E,351,VENT,Ventilator,,24.4,structure or separate model,-8.05,-24.2
+E,353,VENT,Ventilator,,22.8,structure or separate model,8.15,-138.25
+E,358,VENT,Ventilator,,23.0,structure or separate model,8.0,-83.0
+E,359,VENT,Ventilator,,21.8,structure or separate model,7.9,-24.3
+E,368,VENT,Ventilator,,17.9,structure or separate model,8.1,-188.95
+E,369,VENT,Ventilator,,17.8,structure or separate model,-7.95,-189.0
+E,376,STORE,Store,,11.9,check owner,-22.25,-184.5
+E,379,STORE,Store,,10.9,check owner,-21.1,-54.1
+E,380,STORE,Store,,9.8,check owner,-32.91,-266.94
+E,393,STORE,Store,,6.1,check owner,-23.25,149.2
+F,380,HATCH,"No. 3 hatch, to the bunkers",,349.2,structure or separate model,-0.15,151.6
+F,38,CASINGLINING,Air space round the casing,,341.0,structure or separate model,0.1,-50.4
+F,40,HATCH,No. 2 cargo hatch,,330.5,structure or separate model,-0.4,178.3
+F,55,CASINGLINING,Air space round the casing,,237.8,structure or separate model,0.5,-166.2
+F,57,CASINGLINING,Air space round the casing,,222.8,structure or separate model,0.25,-57.85
+F,62,HATCH,No. 5 cargo hatch,,201.8,structure or separate model,-0.55,-432.6
+F,68,HATCH,No. 6 cargo hatch,,179.2,structure or separate model,-0.05,-462.25
+F,75,HATCH,No. 1 cargo hatch,,156.0,structure or separate model,-0.9,232.4
+F,224,HATCH,Hatch,,48.8,structure or separate model,-28.97,-391.39
+F,297,VENT,Ventilator,,31.3,structure or separate model,-0.35,-357.45
+F,275,HATCH,Hatch,,27.0,structure or separate model,27.43,-391.31
+F,1317,TRUNK,Air trunk,,24.2,structure or separate model,39.95,16.1
+F,1311,TRUNK,Air trunk,,24.0,structure or separate model,-39.35,15.9
+F,1318,TRUNK,Air trunk,,22.6,structure or separate model,-41.25,-162.1
+F,1525,ASHEJECTOR,Ash ejector,,23.0,structure or separate model,40.63,69.7
+F,1320,ASHEJECTOR,Ash ejector,,22.0,structure or separate model,-40.9,-5.55
+F,321,STAIRWELL,Stairs,,18.6,structure or separate model,-25.31,-411.71
+F,336,VENT,Ventilator,,14.1,structure or separate model,7.45,-357.3
+F,338,VENT,Ventilator,,13.6,structure or separate model,-8.1,-357.65
+F,1565,ASHEJECTOR,Ash ejector,,13.0,structure or separate model,38.7,-5.3
+F,1537,TRUNK,Ash hoist trunk,,12.2,structure or separate model,35.05,-8.2
+F,1569,TRUNK,Air trunk,,11.4,structure or separate model,-30.5,-330.1
+F,1524,TRUNK,Escape trunk from the firemen’s passage,,3.5,structure or separate model,-7.9,109.2
+G,0,COALBUNKER,Coal bunker,,2631.9,structure or separate model,1.15,-138.77
+G,1010,COALBUNKER,Coal bunkers of boiler room 6,,2893.6,structure or separate model,-0.46,90.01
+G,1012,COALBUNKER,Coal bunkers of boiler room 1,,1794.8,structure or separate model,0.87,-184.81
+G,1002,COALBUNKER,Coal bunkers of boiler room 5,,2345.6,structure or separate model,-9.1,31.74
+G,1030,VOID,Tank of the swimming bath above,,453.3,structure or separate model,34.85,39.75
+G,1045,HATCH,Trunk of No. 2 cargo hatch,,351.2,structure or separate model,0.05,177.75
+G,42,HATCH,No. 5 cargo hatch,,205.8,structure or separate model,-0.55,-431.85
+G,47,HATCH,No. 6 cargo hatch,,170.0,structure or separate model,-0.75,-461.65
+G,48,HATCH,No. 1 cargo hatch,,168.0,structure or separate model,-0.8,232.1
+G,1123,HATCH,"Trunk of No. 4 cargo hatch, starboard",,50.1,structure or separate model,27.75,-390.65
+G,1116,HATCH,"Trunk of No. 4 cargo hatch, port",,48.0,structure or separate model,-27.8,-390.9
+G,1139,TRUNK,Three ventilators,,46.2,structure or separate model,-0.15,-356.75
+G,1148,TRUNK,Ventilator of the shaft tunnel,,16.4,structure or separate model,-0.6,-506.15
+G,1151,TRUNK,"Escape from the shaft tunnels, a closed trunk",,7.6,structure or separate model,-7.65,-448.4
+G,1201,TRUNK,"Escape from the electric engine room, a closed trunk",,4.2,structure or separate model,-8.4,-394.05
+O,41,HATCH,No. 2 cargo hatch,,329.3,structure or separate model,-0.4,177.6
+O,25,PEAKTANK,Peak tank,,302.0,structure or separate model,0.23,-517.7
+O,48,HATCH,No. 1 cargo hatch,,167.0,structure or separate model,-0.4,232.25
+O,1064,TRUNK,Ventilator and escape of the shaft tunnel,,29.6,structure or separate model,1.2,-504.95
+O,1070,TRUNK,"Closed box, not named on the plan",,28.5,structure or separate model,3.5,-390.5
+O,1072,TRUNK,"Escape from the shaft tunnels, a closed trunk",,6.8,structure or separate model,-7.3,-447.8
+O,1201,TRUNK,"Escape from the electric engine room, a closed trunk",,5.1,structure or separate model,-8.1,-393.25
+T,1027,CARGO,No. 1 hold,,1140.5,check owner,0.02,241.37
+T,1016,CARGO,"No. 2 hold, port",,959.8,check owner,-14.1,191.96
+T,1014,CARGO,"No. 2 hold, starboard",,888.3,check owner,15.01,191.48
+T,38,FWTANK,Fresh water tank,,338.3,structure or separate model,-28.53,-339.62
+T,40,FWTANK,Fresh water tank,,308.9,structure or separate model,-26.84,-362.2
+T,25,PEAKTANK,Peak tank,,305.8,structure or separate model,0.02,281.76
+T,41,FWTANK,Fresh water tank,,297.3,structure or separate model,29.49,-339.13
+T,44,FWTANK,Fresh water tank,,268.9,structure or separate model,27.89,-361.6
+T,51,FWTANK,Fresh water tank,,202.6,structure or separate model,-25.24,-384.96
+T,56,FWTANK,Fresh water tank,,162.2,structure or separate model,26.28,-384.44
+T,1059,FWTANK,Fresh water tank,,133.9,structure or separate model,-16.88,166.08
+T,1060,FWTANK,Fresh water tank,,128.3,structure or separate model,17.7,165.73
+T,58,VOID,Empty space,,85.5,structure or separate model,1.08,-517.23

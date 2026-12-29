@@ -1,0 +1,44 @@
+space,deck,room_id,name,status,evidence,notes,builder,meshes,file_checks,missing,portal_links,linked_polygons
+boatdeck,BOAT,,The Boat Deck,content_evidence,bench × 44 / boat × 14 / dava × 14 / davb × 14 / boll × 14 / chair × 10 / crane × 8,Scene-wide sample. See plan areas for exceptions.,blender/rooms/boatdeck2.py,324,41,,42,32
+recep,D,,The reception room,content_evidence,chairw × 81 / tabler × 12 / set × 12 / tableo × 4 / chairg × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/recep.py,201,67,,13,5
+saloon,D,,The dining saloon,content_evidence,chair × 554,Scene-wide sample. See plan areas for exceptions.,blender/rooms/saloon.py,292,49,,12,8
+gym,BOAT,,The gymnasium,content_evidence,oarstand × 4 / gymcycle × 2 / horse × 2 / chairg × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/gym.py,78,33,,2,1
+lounge,A,,The first class lounge,content_evidence,chaira × 44 / chairc × 16 / settlef × 11 / tablem × 10 / chairb × 10 / tables × 6 / tableq × 4,Scene-wide sample. See plan areas for exceptions.,blender/rooms/lounge.py,173,35,,2,4
+afterstair,A,,After Grand Staircase,content_evidence,chair1 × 10 / chair3 × 3 / chair5 × 2 / case × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/afterstair.py,240,24,,16,1
+baths,F,,The swimming bath and Turkish baths,content_evidence,bdoor × 13 / box × 13 / cchair × 8 / slchair × 8 / table × 5 / arc × 4 / couch × 3,Scene-wide sample. See plan areas for exceptions.,blender/rooms/baths.py,145,45,,6,12
+boiler1,T,,Boiler room 1,content_evidence,lumps × 7 / bshell × 5 / shovel × 5 / barrow × 2 / bucket × 2 / tele × 1,Scene-wide sample. See plan areas for exceptions.,blender/rooms/_boilers.py,141,20,,3,10
+boiler2,T,,Boiler room 2,content_evidence,lumps × 16 / shovel × 10 / bshell × 5 / bucket × 5 / barrow × 4 / tele × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/_boilers.py,154,22,,4,15
+boiler3,T,,Boiler room 3,content_evidence,lumps × 14 / shovel × 10 / bshell × 5 / bucket × 5 / barrow × 4 / tele × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/_boilers.py,154,22,,4,14
+boiler4,T,,Boiler room 4,content_evidence,lumps × 16 / shovel × 10 / bshell × 5 / bucket × 5 / barrow × 4 / tele × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/_boilers.py,153,22,,4,14
+boiler5,T,,Boiler room 5,content_evidence,lumps × 14 / shovel × 8 / bshell × 5 / bucket × 5 / barrow × 4 / tele × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/_boilers.py,154,24,,3,13
+boiler6,T,,Boiler room 6,content_evidence,lumps × 12 / shovel × 8 / bucket × 5 / bshell × 4 / barrow × 4 / tele × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/_boilers.py,154,22,,5,14
+cafe,B,,Café Parisien,content_evidence,cpwac × 6 / cpwaf × 6 / cpwsb × 6 / cpwa × 5 / cpwab × 5 / cpwad × 5 / cpwae × 5,Scene-wide sample. See plan areas for exceptions.,blender/rooms/cafe.py,155,27,,3,1
+dining2,D,,The second class dining saloon,content_evidence,chair × 394 / dish × 32,Scene-wide sample. See plan areas for exceptions.,blender/rooms/dining2.py,112,28,,7,1
+dining3,F,,The third class dining saloon,content_evidence,chair × 473 / dish × 113 / jug × 59 / loaf × 3,Scene-wide sample. See plan areas for exceptions.,blender/rooms/dining3.py,116,22,,11,3
+dlobby,D,,The hall by the lifts,content_evidence,hathook × 12 / set6 × 4 / liftcar × 3 / tub × 3 / set5 × 1,Scene-wide sample. See plan areas for exceptions.,blender/rooms/dlobby.py,201,53,,12,10
+dynamo,T,,The electric engine room,content_evidence,panel × 25 / pblw × 8 / set × 4 / pblc × 4 / stool × 4,Scene-wide sample. See plan areas for exceptions.,blender/rooms/dynamo.py,96,18,,4,3
+engine,T,,The reciprocating engine room,content_evidence,pdup × 8 / pfeed × 4 / poil × 3,Scene-wide sample. See plan areas for exceptions.,blender/rooms/engine.py,262,20,,11,12
+galley,D,,The kitchen for first and second class,content_evidence,bas × 22 / ov × 19 / jug × 8 / mix × 1 / urn × 1,Scene-wide sample. See plan areas for exceptions.,blender/rooms/galley.py,445,41,,27,4
+general3,C,,Third class general room,content_evidence,chr × 16 / chl × 16 / tab × 11,Scene-wide sample. See plan areas for exceptions.,blender/rooms/general3.py,85,20,,1,2
+holds,T,,The cargo holds,content_evidence,"lka × 93 / lkb × 87 / lkc × 48 / GLB materials sack, deal",Scene-wide sample. See plan areas for exceptions.,blender/rooms/holds.py,39,17,,8,10
+library2,C,,The second class library,content_evidence,chair × 56 / wing × 10 / wri × 6,Scene-wide sample. See plan areas for exceptions.,blender/rooms/library2.py,105,19,,3,1
+officers,BOAT,,The officers’ quarters and Marconi rooms,content_evidence,chair × 15 / bed × 9 / sofa × 7 / berth × 7 / oilc × 7 / boots × 6 / sofm × 5,Scene-wide sample. See plan areas for exceptions.,blender/rooms/officers.py,352,37,,8,44
+open3,D,,Third class open space,content_evidence,bn × 28 / tbo × 8 / ftn × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/open3.py,53,18,,5,3
+palm,A,,The verandah and palm court,content_evidence,chairq × 15 / chairv × 9 / chairu × 8 / tablesq × 4 / tableq × 3 / palmd × 2 / palmc × 1,Scene-wide sample. See plan areas for exceptions.,blender/rooms/palm.py,153,48,,1,1
+palmp,A,,"Verandah café, port side",content_evidence,chairq × 11 / chairu × 7 / chairv × 6 / tableq × 2 / tablesq × 2 / palmc × 1 / palmd × 1,Scene-wide sample. See plan areas for exceptions.,blender/rooms/palmp.py,187,50,,3,1
+prom,A,,A Deck promenade,content_evidence,chair × 107 / chairf × 23 / palms × 3 / palmsS × 3 / palm × 2 / bench × 2 / palmS × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/prom.py,368,28,,30,2
+promb,B,,B Deck promenade,content_evidence,chairf × 21 / chair × 8 / bench × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/promb.py,149,27,,11,0
+promc,C,,The covered promenade,content_evidence,chairf × 15 / bench × 3 / chair × 3,Scene-wide sample. See plan areas for exceptions.,blender/rooms/promc.py,143,26,,12,1
+reading,A,,Reading and Writing Room,content_evidence,rdea × 8 / rdso × 5 / rdwt × 4 / rdeb × 3,Scene-wide sample. See plan areas for exceptions.,blender/rooms/reading.py,188,34,,1,1
+restaurant,B,,À la Carte Restaurant,content_evidence,ra_chair × 140 / ra_table2 × 25 / ra_table1 × 7 / ra_table6 × 6 / ra_palm × 4 / ra_tables4 × 3 / ra_table4 × 3,Scene-wide sample. See plan areas for exceptions.,blender/rooms/restaurant.py,265,42,,3,1
+restrecep,B,,Reception Room of the Restaurant,content_evidence,rr_chair × 27 / rr_sofa × 9 / rr_table × 4,Scene-wide sample. See plan areas for exceptions.,blender/rooms/restrecep.py,104,28,,7,1
+smoke2,B,,The second class smoking room,content_evidence,smtubchair × 32 / smbot5 × 31 / smbot3 × 28 / smbot4 × 28 / smbot2 × 27 / smoakchair × 27 / smbot1 × 24,Scene-wide sample. See plan areas for exceptions.,blender/rooms/smoke2.py,274,31,,3,3
+smoke3,C,,Third class smoke room,content_evidence,chr × 17 / chl × 17 / tab × 11,Scene-wide sample. See plan areas for exceptions.,blender/rooms/smoke3.py,90,22,,1,1
+smoking,A,,First class smoking room,content_evidence,chairtub × 40 / settle × 12 / chairhigh × 9 / tablecard × 8 / tableob × 8 / chairlow × 8 / chairscroll × 4,Scene-wide sample. See plan areas for exceptions.,blender/rooms/smoking.py,215,26,,7,1
+squash,G,,The squash court,content_evidence,"GLB materials grip, gut, rubber, ash, bulb",Scene-wide sample. See plan areas for exceptions.,blender/rooms/squash.py,30,13,,3,4
+stair2a,C,,The after second class staircase,content_evidence,s2chair × 4 / s2settle × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/stair2a.py,93,35,,17,15
+stair2f,B,,The second class staircase,content_evidence,s2lift × 5 / s2chair × 4 / s2settle × 2 / s2chairb × 1 / s2chairl × 1 / s2table × 1,Scene-wide sample. See plan areas for exceptions.,blender/rooms/stair2f.py,124,37,,20,21
+stair3,C,,Third class entrance and stairs,circulation,"Stair materials st_rod, st_teak, st_tract",Scene-wide sample. See plan areas for exceptions.,blender/rooms/stair3.py,43,22,,20,8
+stairs2,A,,The Grand Staircase,content_evidence,liftcar × 3 / cherub × 1 / piano × 1 / pstool × 1 / tub × 33 / set6 × 9 / set7 × 7,Scene-wide sample. See plan areas for exceptions.,blender/rooms/stairs2.py,451,44,,34,19
+tunnels,T,,The firemen’s passage and the shaft tunnels,content_evidence,pblc × 7 / stool × 7 / pblw × 6 / chest × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/tunnels.py,61,14,,6,3
+turbine,T,,The turbine room,content_evidence,pdup × 4 / poil × 3 / pcirA × 2 / pcirB × 2,Scene-wide sample. See plan areas for exceptions.,blender/rooms/turbine.py,215,25,,4,16

@@ -1,0 +1,7 @@
+deck,plan_id,kind,name,map_section,area_sqft
+B,188,CRANESTEP,Steps to the well deck,deckB3,12.1
+E,1000,SCOTLANDROAD,"Scotland Road, the long working passage",deckE1,4087.8
+E,1001,F-CORR,First class passage,deckE1,1619.0
+E,1002,S-CORR,Second class passage,deckE3,913.0
+E,373,STORE,Store,deckE1,14.8
+F,1006,T-CORR,Third class passage,deckF1,1065.9

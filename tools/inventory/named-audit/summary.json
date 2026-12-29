@@ -1,0 +1,46 @@
+{
+  "plan_polygons": 2313,
+  "unregistered": [],
+  "missing_files_or_models": 0,
+  "named-audit": {
+    "count": 43,
+    "statuses": {
+      "content_evidence": 42,
+      "circulation": 1
+    }
+  },
+  "named-areas": {
+    "count": 336,
+    "statuses": {
+      "exterior": 26,
+      "circulation": 84,
+      "model_evidence": 86,
+      "structure": 68,
+      "material_evidence": 33,
+      "omitted": 1,
+      "review_equipment": 2,
+      "review_route": 3,
+      "upper_level": 5,
+      "also_in_section": 4,
+      "upper_bunker": 17,
+      "review_bunker": 4,
+      "deliberately_sparse": 3
+    }
+  },
+  "unassigned": {
+    "count": 272,
+    "statuses": {
+      "structure": 194,
+      "tank_enclosure": 2,
+      "review_equipment": 11,
+      "exterior_only": 5,
+      "review_route": 4,
+      "exterior_overlap": 4,
+      "hatch": 38,
+      "review_locker": 3,
+      "plan_conflict": 4,
+      "upper_bunker": 4,
+      "omitted": 3
+    }
+  }
+}

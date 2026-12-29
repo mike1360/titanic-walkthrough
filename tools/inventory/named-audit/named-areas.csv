@@ -1,0 +1,337 @@
+space,deck,room_id,name,status,evidence,notes,kind,overlapping_scenes,bbox_feet,model_centres,fixed_vertices
+boatdeck,BOAT,0,Open Boat Deck,exterior,boat × 14 / dava × 14 / davb × 14 / bench × 13 / chair × 10 / davc × 2 / coll × 2,"Deck, roof or exterior equipment.",BOATDECK,,"-47, -374, 47, 124.9",452,158500
+boatdeck,BOAT,9000,Raised roof of the first class lounge,exterior,"Models st3302, louv, port, fan / GLB materials brass, farwhite, plank, white, roof","Deck, roof or exterior equipment.",ROOFLOUNGE,,"-32.2, -162.9, 32.6, -59.4",53,18928
+boatdeck,BOAT,9001,Raised roof of the first class smoking room,exterior,bench × 1,"Deck, roof or exterior equipment.",ROOFSMOKE,,"-28.1, -329, 29.1, -262.9",67,21985
+stairs2,BOAT,2,First class entrance hall,circulation,tub × 5 / case × 4 / set6 × 3 / set5 × 2 / piano × 1 / pstool × 1 / set7 × 1,"Passage, landing, shaft or stair.",F-ENTBOAT,,"-27.6, -28.1, 27.7, 3.5",113,23164
+gym,BOAT,3,Gymnasium,model_evidence,oarstand × 4 / gymcycle × 2 / horse × 2 / chairg × 2,,GYMNASIUM,,"11.8, -74.6, 27.7, -29.5",58,36339
+officers,BOAT,6,Casing of the first funnel,structure,"Models door, chair, ht, sofa, wdw / GLB materials beam, books, brass, ceil, wall",Structural or service feature. No movable furnishings expected.,CASING,,"-9.1, 49.6, 10.3, 82.6",34,3457
+boatdeck,BOAT,8102,Navigating bridge,material_evidence,"GLB materials tele, w2_teak",,BRIDGE,,"-14, 99.5, 14, 124.8",9,35037
+officers,BOAT,8033,Officers’ passage,circulation,"Models door, ddoorp, lamp, dcur / GLB materials beam, brass, ceil, wall, lred","Passage, landing, shaft or stair.",OFFCORR,,"-22.5, 27.9, 22.5, 99",19,29787
+engine,BOAT,7,Engine casing,structure,"Models lampw, stan / GLB materials frame, galv, gfrm, lad, wall",Structural or service feature. No movable furnishings expected.,CASING,,"-9.3, -229.2, 10.6, -205.6",6,1851
+officers,BOAT,9005,First funnel,structure,"Models door, chair, ht, sofa, wdw",Structural or service feature. No movable furnishings expected.,FUNNEL,,"-9.2, 53.8, 9.8, 78.2",27,0
+boatdeck,BOAT,9006,Second funnel,structure,,Structural or service feature. No movable furnishings expected.,FUNNEL,,"-9.2, -66.2, 9.8, -41.8",0,0
+boatdeck,BOAT,9007,Third funnel,structure,"GLB materials buff, roof",Structural or service feature. No movable furnishings expected.,FUNNEL,,"-9.2, -184.2, 9.8, -159.8",0,345
+turbine,BOAT,9008,Fourth funnel,structure,"GLB materials flue, frame, wall",Structural or service feature. No movable furnishings expected.,FUNNEL,,"-9.2, -300.2, 9.8, -275.8",0,398
+turbine,BOAT,9,Casing of the fourth funnel,structure,"GLB materials canv, flue, frame, wall",Structural or service feature. No movable furnishings expected.,CASING,,"-9.1, -292.7, 10.9, -275",0,760
+boatdeck,BOAT,8101,Wheelhouse,material_evidence,"GLB materials w1_teak, clockf",,WHEELHOUSE,,"-10, 95.6, 10, 109",7,30465
+officers,BOAT,8103,Lift machinery,omitted,NEXT.md line 44,The registry assignment covers a door and a light. The lift gear room was left out.,LIFTGEAR,,"-10, 3.6, 10, 15.9",2,158
+officers,BOAT,8032,First class passage,circulation,"Models door, lamp, dcur / GLB materials beam, brass, dial, ceil, wall","Passage, landing, shaft or stair.",F-CORR,,"-16, 3.6, 13.1, 33.9",9,17482
+officers,BOAT,8020,Captain’s sitting room,model_evidence,chair × 2 / tub × 2 / desko × 1 / sofr × 1,,CAPTSITTING,,"10, 76.3, 22.5, 93.3",16,14271
+boatdeck,BOAT,9021,Lifeboat No. 13,exterior,boat × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"36.7, -318, 45.8, -288",1,8
+boatdeck,BOAT,9022,Lifeboat No. 14,exterior,boat × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"-45.8, -318, -36.7, -288",1,8
+boatdeck,BOAT,9019,Lifeboat No. 11,exterior,boat × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"36.7, -282.5, 45.8, -252.5",1,80
+boatdeck,BOAT,9020,Lifeboat No. 12,exterior,boat × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"-45.8, -282.5, -36.7, -252.5",1,81
+boatdeck,BOAT,9023,Lifeboat No. 15,exterior,davb × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"36.7, -356, 45.8, -326",2,171
+boatdeck,BOAT,9024,Lifeboat No. 16,exterior,dava × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"-45.8, -356, -36.7, -326",2,169
+boatdeck,BOAT,9011,Lifeboat No. 3,exterior,dava × 1 / davb × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"36.7, 24.9, 45.8, 54.9",3,324
+boatdeck,BOAT,9012,Lifeboat No. 4,exterior,dava × 1 / davb × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"-45.8, 24.9, -36.7, 54.9",3,328
+boatdeck,BOAT,9013,Lifeboat No. 5,exterior,dava × 1 / davb × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"36.7, -15.5, 45.8, 14.5",3,86
+boatdeck,BOAT,9014,Lifeboat No. 6,exterior,dava × 1 / davb × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"-45.8, -15.5, -36.7, 14.5",3,86
+boatdeck,BOAT,9017,Lifeboat No. 9,exterior,boat × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"36.7, -248.7, 45.8, -218.7",3,355
+boatdeck,BOAT,9018,Lifeboat No. 10,exterior,boat × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"-45.8, -248.7, -36.7, -218.7",3,356
+boatdeck,BOAT,9015,Lifeboat No. 7,exterior,davb × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"36.7, -47.5, 45.8, -17.5",4,463
+boatdeck,BOAT,9016,Lifeboat No. 8,exterior,dava × 1,"Deck, roof or exterior equipment.",LIFEBOAT,,"-45.8, -47.5, -36.7, -17.5",4,464
+boatdeck,BOAT,9025,Collapsible boat C,exterior,coll × 1,"Deck, roof or exterior equipment.",COLLAPSIBLE,,"32.2, 59.3, 40.2, 86.7",1,194
+boatdeck,BOAT,9026,Collapsible boat D,exterior,coll × 1,"Deck, roof or exterior equipment.",COLLAPSIBLE,,"-40.2, 59.3, -32.2, 86.7",1,199
+stair2f,BOAT,17,Second class entrance,circulation,s2lift × 1,"Passage, landing, shaft or stair.",S-ENTR,,"-9.1, -355.7, 9.1, -347.7",15,5040
+officers,BOAT,8017,Officers’ smoking room,model_evidence,chair × 6 / easy × 2 / sofl × 1,,OFFSMOKE,,"13.1, 33.9, 22.5, 49.1",18,4931
+boatdeck,BOAT,9009,Lifeboat No. 1,exterior,Models cutter,"Deck, roof or exterior equipment.",CUTTER,,"47.3, 62.4, 54.5, 87.6",1,0
+boatdeck,BOAT,9010,Lifeboat No. 2,exterior,Models cutter / GLB materials numd,"Deck, roof or exterior equipment.",CUTTER,,"-54.5, 62.4, -47.3, 87.6",1,8
+stair2f,BOAT,19,Stairs,circulation,"Models lampm / GLB materials s2base, s2oak, s2pan, s2wall, s2wm","Passage, landing, shaft or stair.",STAIRWELL,,"-9.1, -340.3, 9.1, -333.3",3,5606
+officers,BOAT,8001,Stateroom Z,model_evidence,sofa × 1 / berth × 1,,F2,,"-22.5, 3.6, -12.8, 15.5",15,4177
+officers,BOAT,8014,Chief officer’s cabin,model_evidence,chair × 1 / sofa × 1 / bed × 1 / desk × 1,,OFFICER,,"-22.5, 87.2, -13.1, 99",18,6002
+officers,BOAT,8013,First officer’s cabin,model_evidence,chair × 1 / sofa × 1 / bed × 1 / desk × 1,,OFFICER,,"-22.5, 76.4, -13.1, 87.3",18,2881
+boatdeck,BOAT,9002,Standard compass platform,material_evidence,GLB materials brass,,COMPASS,,"-5, -118.6, 5, -108.6",0,890
+officers,BOAT,8011,Third officer’s cabin,model_evidence,sofa × 1 / bed × 1,,OFFICER,,"-22.5, 57.7, -13.1, 67.2",14,2894
+officers,BOAT,8012,Second officer’s cabin,model_evidence,sofa × 1 / bed × 1 / stool × 1,,OFFICER,,"-22.5, 67.2, -13.1, 76.4",15,2966
+officers,BOAT,8019,Captain’s bedroom,model_evidence,chair × 1 / bedo × 1 / desko × 1,,CAPTBED,,"13.1, 67.2, 22.5, 76.3",8,4125
+officers,BOAT,8006,Stateroom W,model_evidence,berth × 1,,F2,,"13.1, 3.6, 22.5, 12.5",11,3453
+officers,BOAT,8010,Fifth officer’s cabin,model_evidence,bed × 1 / sofm × 1,,OFFICER,,"-22.5, 49.1, -13.1, 57.8",14,2651
+officers,BOAT,8025,Marconi room,model_evidence,chair × 1,,MARCONIROOM,,"-4.2, 18.3, 3.5, 28",5,49216
+officers,BOAT,8024,Marconi silent room,material_evidence,"GLB materials mach, cable, dial",,SILENTROOM,,"-12.8, 18.8, -4.4, 27.6",2,41260
+officers,BOAT,8022,Chart room,model_evidence,stool × 1 / ctab × 1,,CHARTROOM,,"-10.1, 88.6, 0.7, 95.5",6,6744
+officers,BOAT,8008,Stateroom T,model_evidence,berth × 1,,F2,,"13.1, 20.1, 22.5, 28",11,3274
+officers,BOAT,8015,Fourth officer’s cabin,model_evidence,bed × 1 / sofm × 1,,OFFICER,,"13.1, 52.1, 22.5, 59.9",14,2294
+officers,BOAT,8007,Stateroom U,model_evidence,berth × 1,,F2,,"13.1, 12.5, 22.5, 20.2",11,3323
+officers,BOAT,8021,Navigating room,model_evidence,sofm × 1 / stool × 1 / ctab × 1,,NAVROOM,,"10, 93.3, 22.5, 99",9,2805
+officers,BOAT,8028,Officers’ lavatory,model_evidence,basin × 1,,OFFLAV,,"-10.1, 30.9, -2.3, 41.7",7,3413
+officers,BOAT,8018,Captain’s bath room,model_evidence,wcp × 1 / bathc × 1 / basin × 1,,CAPTBATH,,"13.1, 59.9, 22.5, 67.2",7,5060
+officers,BOAT,8023,Pilot’s cabin,model_evidence,bed × 1 / sofm × 1,,PILOT,,"0.5, 88.6, 10.1, 95.5",11,2969
+officers,BOAT,8026,Marconi operators’ bedroom,model_evidence,bunk × 1 / sofa × 1,,MARCONIBED,,"3.5, 18.3, 10.1, 28",12,2513
+officers,BOAT,8031,Officers’ stewards’ cabin,model_evidence,bunk × 1 / sofs × 1,,STEWARD,,"4.2, 30.9, 10.1, 41.7",11,2681
+officers,BOAT,8002,Stateroom Y,model_evidence,berth × 1,,F2,,"-22.5, 15.5, -15.9, 24.8",11,3272
+officers,BOAT,8009,Sixth officer’s cabin,model_evidence,sofs × 1 / bed × 1,,OFFICER,,"-22.5, 39.3, -13.1, 46.1",15,2221
+officers,BOAT,8016,Officers’ pantry,material_evidence,"GLB materials china, silver",Service ware in officers.py. The separate mess pantry is missing.,OFFPANTRY,,"13.1, 27.9, 22.5, 33.9",3,11277
+officers,BOAT,8005,Stateroom X,model_evidence,berth × 1,,F2,,"-22.5, 33.9, -13.1, 40.6",10,3444
+boatdeck,BOAT,9003,"Bridge wing cab, starboard",material_evidence,"GLB materials lampg, b_brass",Bridge wing lamp and brasswork in boatdeck2.py.,WINGCAB,,"40, 108.4, 47.6, 115.5",3,904
+boatdeck,BOAT,9004,"Bridge wing cab, port",material_evidence,"GLB materials lampg, b_brass",Bridge wing lamp and brasswork in boatdeck2.py.,WINGCAB,,"-47.6, 108.4, -40, 115.5",3,904
+officers,BOAT,45,Fan room,review_equipment,"Models door / GLB materials beam, ceil, lblack, steel, lino",Fan room assigned to officers’ quarters. No clear machinery sample.,FAN,,"-5.6, 41.5, 0.2, 49.1",1,368
+officers,BOAT,8029,Officers’ bath room,model_evidence,chair × 1 / bath × 1,,OFFLAV,,"-2.5, 30.9, 4.2, 37.2",4,2255
+officers,BOAT,46,Air trunk,structure,"GLB materials beam, ceil, wall, steel, lino",Structural or service feature. No movable furnishings expected.,TRUNK,,"0.5, 41.4, 5.9, 49.1",0,374
+officers,BOAT,8003,Bath room,model_evidence,chair × 1 / bath × 1,,BR,,"-22.5, 24.8, -15.9, 30.3",6,1623
+stairs2,BOAT,53,Vestibule,circulation,"Models gl_bead / GLB materials carve, oakw, cwhite, floor, pane","Passage, landing, shaft or stair.",VESTIBULE,,"22.1, -28.3, 27.7, -22.1",1,1918
+stair2f,BOAT,54,Second class lift,circulation,"GLB materials s2oak, s2pan, s2wm","Passage, landing, shaft or stair.",S-LIFT,,"-2.2, -347.3, 2.8, -340.2",0,1113
+stairs2,BOAT,55,Vestibule,circulation,"Models dr_vest, gl_bead / GLB materials carve, oakw, pane, soak, tread","Passage, landing, shaft or stair.",VESTIBULE,,"-27.7, -27.8, -21.8, -22",3,1754
+officers,BOAT,52,Air trunk,structure,,Structural or service feature. No movable furnishings expected.,TRUNK,,"-0.5, 82.9, 6.2, 88.3",0,0
+officers,BOAT,8030,Officers’ oilskin locker,model_evidence,oilc × 6 / boots × 5,,LOCKER,,"-2.5, 37, 4.2, 41.7",13,1566
+officers,BOAT,62,Ventilator,structure,"GLB materials beam, brass, ceil, wall, lred",Structural or service feature. No movable furnishings expected.,VENT,,"6.3, 41.4, 10.2, 49.1",0,523
+officers,BOAT,60,Fan room,review_equipment,,Fan room assigned to officers’ quarters. No clear machinery sample.,FAN,,"-5.6, 83, 0.1, 88.3",0,0
+officers,BOAT,65,Ventilator,structure,"GLB materials mahd, trim",Structural or service feature. No movable furnishings expected.,VENT,,"-9.3, 41.6, -6, 49.1",0,128
+officers,BOAT,8004,Water closet,model_evidence,wcp × 1,,WC,,"-22.5, 30.6, -15.9, 33.9",3,1019
+officers,BOAT,71,Ventilator,structure,"GLB materials beam, books, oakm, oakt",Structural or service feature. No movable furnishings expected.,VENT,,"6.6, 83, 10.3, 88.3",0,1256
+officers,BOAT,76,Ventilator,structure,,Structural or service feature. No movable furnishings expected.,VENT,,"-9, 83.1, -6, 88.4",0,0
+officers,BOAT,8027,Officers’ lavatory,model_evidence,wcp × 1,,OFFLAV,,"-10.1, 30.9, -7.3, 36.6",3,1318
+lounge,A,125,First class lounge,model_evidence,chaira × 44 / chairc × 16 / settlef × 11 / tablem × 10 / chairb × 10 / tables × 6 / tableq × 4,,LOUNGE,,"-31.8, -162, 31.8, -102.9",262,159399
+smoking,A,126,First class smoking room,model_evidence,chairtub × 40 / settle × 12 / chairhigh × 9 / tablecard × 8 / tableob × 8 / chairlow × 8 / chairscroll × 4,,SMOKING,,"-32, -327.7, 31.3, -262.5",168,82582
+stairs2,A,1001,"First class entrance, A Deck, round the Grand Staircase",circulation,tub × 6 / set6 × 4 / set5 × 2 / cherub × 1,"Passage, landing, shaft or stair.",F-ENTFWD,,"-27.4, -28.2, 27.4, 3.2",84,32896
+reading,A,3,Reading and writing room,model_evidence,rdea × 8 / rdso × 5 / rdwt × 4 / rdeb × 3,,READING,,"-30.8, -102.5, 9.9, -62",76,78017
+afterstair,A,1008,"After entrance, A Deck, round the after staircase",circulation,chair1 × 8 / case × 2,"Passage, landing, shaft or stair.",F-ENTAFT,,"-27.6, -262.2, 27.6, -230.6",62,19936
+palmp,A,128,Verandah and palm court,model_evidence,chairq × 11 / chairu × 7 / chairv × 6 / tableq × 2 / tablesq × 2 / palmc × 1 / palmd × 1,,VERANDAH,,"-35.6, -358, -10.7, -328.1",72,137878
+palm,A,129,Verandah and palm court,model_evidence,chairq × 15 / chairv × 9 / chairu × 8 / tablesq × 4 / tableq × 3 / palmd × 2 / palmc × 1,,VERANDAH,,"10.6, -357.8, 34.9, -327.9",82,156114
+engine,A,8,Engine casing,structure,"Models lampw, nut0h0, stan / GLB materials frame, galv, gfrm, lad, rail",Structural or service feature. No movable furnishings expected.,CASING,,"-9.9, -229, 10, -205.6",23,1667
+stairs2,A,1002,"Lift lobby, A Deck",circulation,tub × 6 / set6 × 1,"Passage, landing, shaft or stair.",F-ENTRANCE,,"-18.6, 3.6, 19, 21.4",21,11269
+turbine,A,12,Casing of the fourth funnel,structure,GLB materials frame,Structural or service feature. No movable furnishings expected.,CASING,,"-10, -291.9, 7.8, -278.5",0,108
+stair2f,A,15,Stairs,circulation,"Models lampm / GLB materials s2wall, s2tread, s2ceil, floor2, s2base","Passage, landing, shaft or stair.",STAIRWELL,,"-9.7, -354.9, 10.1, -346.8",4,10580
+lounge,A,1065,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,structure,,Structural or service feature. No movable furnishings expected.,TRUNK,,"-5.6, -153.8, 6.4, -147.3",0,0
+prom,A,1022,"Steps at the front corner of the house, up to the Boat Deck and down to B Deck, starboard",circulation,"Models sts, rls, rfs / GLB materials beam, head, plank, margin, paint","Passage, landing, shaft or stair.",F-STAIR,,"32, 94.3, 35.2, 112.6",3,377
+prom,A,1021,"Steps at the front corner of the house, up to the Boat Deck and down to B Deck, port",circulation,"Models stp, rlp / GLB materials beam, hand, head, plank, margin","Passage, landing, shaft or stair.",F-STAIR,,"-34.5, 94.3, -31.6, 112.6",2,794
+turbine,A,9,Air space round the casing,structure,"GLB materials canv, frame",Structural or service feature. No movable furnishings expected.,CASINGLINING,,"0.4, -291.7, 10, -271.6",0,288
+stairs2,A,65,First class lift,circulation,"Models shaft, ropes / GLB materials shaft","Passage, landing, shaft or stair.",LIFT,,"-3.5, 3.7, 3.2, 10.6",2,20
+stairs2,A,68,First class lift,circulation,"Models shaft, ropes / GLB materials shaft, tread","Passage, landing, shaft or stair.",LIFT,,"3.6, 3.8, 9.7, 10.5",2,227
+stairs2,A,76,First class lift,circulation,liftcar × 1,"Passage, landing, shaft or stair.",LIFT,,"-9.4, 3.8, -4, 10.4",16,0
+stairs2,A,81,Vestibule,circulation,"Models pil_A, gl_bead / GLB materials carve, floor, oakw, pane, soak","Passage, landing, shaft or stair.",VESTIBULE,,"-27.5, -28.2, -21.9, -22.2",2,1435
+stairs2,A,83,Vestibule,circulation,"Models pil_A, dr_vest, gl_bead / GLB materials carve, floor, oakw, pane, soak","Passage, landing, shaft or stair.",VESTIBULE,,"21.9, -28.2, 27.4, -22.2",4,1146
+turbine,A,87,Air space round the casing,structure,,Structural or service feature. No movable furnishings expected.,CASINGLINING,,"-4.1, -280.1, 8, -277.5",0,0
+stair2f,A,84,Second class lift,circulation,"GLB materials floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",S-LIFT,,"-2.6, -346.2, 2.3, -339.9",0,595
+lounge,A,94,Ventilator,structure,,Structural or service feature. No movable furnishings expected.,VENT,,"7.7, -153.8, 9.9, -147.3",0,0
+lounge,A,97,Ventilator,structure,,Structural or service feature. No movable furnishings expected.,VENT,,"-9.2, -153.8, -7, -147.3",0,0
+boatdeck,B,9001,Poop deck,exterior,bench × 12 / boll × 6 / caps × 4 / winch × 1 / crane × 1,"Deck, roof or exterior equipment.",POOP,,"-41.9, -577.5, 41.9, -471",54,10382
+boatdeck,B,9000,Forecastle deck,exterior,boll × 8 / caps × 4 / swinch × 3,"Deck, roof or exterior equipment.",FCSLE,,"-38.9, 192.2, 38.9, 310.5",30,17230
+restaurant,B,1141,The à la carte restaurant,model_evidence,ra_chair × 140 / ra_table2 × 25 / ra_table1 × 7 / ra_table6 × 6 / ra_palm × 4 / ra_tables4 × 3 / ra_table4 × 3,,RESTAURANT,,"-45.5, -338.4, 30.6, -291",273,65523
+smoke2,B,4,Second class smoking room,model_evidence,smtubchair × 32 / smoakchair × 27 / smtable × 13 / smarmchair × 6 / smtablelong × 5 / smsettee × 4,,S-SMOKE,,"-30.9, -394.7, 31.1, -358.7",282,66876
+restrecep,B,1140,"Reception room of the à la carte restaurant, at the after staircase",model_evidence,rr_chair × 27 / rr_sofa × 9 / rr_table × 4,,RESTRECEP,,"-28, -263, 27.8, -230",77,15129
+stairs2,B,1120,"First class entrance, B Deck, round the Grand Staircase",circulation,tub × 6 / set7 × 5,"Passage, landing, shaft or stair.",F-ENTFWD,,"-27, -29.3, 27, 3.2",75,26023
+cafe,B,1142,Café Parisien,model_evidence,cpwac × 6 / cpwaf × 6 / cpwsb × 6 / cpwa × 5 / cpwab × 5 / cpwad × 5 / cpwae × 5,,CAFE,,"28.5, -338.7, 45.5, -254.4",149,147745
+stair2f,B,6,"Second class entrance hall, forward",circulation,s2chair × 2 / s2lift × 1 / s2chairb × 1 / s2settle × 1 / s2chairl × 1,"Passage, landing, shaft or stair.",S-ENTFWD,,"-27, -358.5, 27.4, -340.7",35,26315
+stairs2,B,1121,"Lift lobby, B Deck",circulation,tub × 2 / set6 × 1,"Passage, landing, shaft or stair.",F-ENTRANCE,,"-18.9, 3.6, 18.9, 21.7",20,10230
+engine,B,1858,Casing over the reciprocating engines,structure,"Models lampw, nut0h0, stan / GLB materials frame, galv, gfrm, lad, rail",Structural or service feature. No movable furnishings expected.,CASING,,"-9.8, -229.7, 10, -205.7",30,2537
+stair2a,B,14,"Second class entrance hall, aft",circulation,"Models standbal, standbals, standbalh, sanewel, lampm / GLB materials s2wall, floor2, s2base, s2nose, s2oak","Passage, landing, shaft or stair.",S-ENTAFT,,"-9, -416.5, 9.7, -402.7",29,7895
+turbine,B,1150,Casing over the turbine engine,structure,GLB materials frame,Structural or service feature. No movable furnishings expected.,CASING,,"-9.8, -293.5, 10, -281.5",0,342
+smoke2,B,64,Second class smoking room bar,model_evidence,smbot5 × 31 / smbot3 × 28 / smbot4 × 28 / smbot2 × 27 / smbot1 × 24 / smbot0 × 21 / smbot7 × 18,,S-SMOKEBAR,,"-25.2, -401.9, -15.5, -389.3",192,3023
+smoke2,B,63,Second class smoking room lavatory,model_evidence,sv_urinal_f × 2 / sv_basin_f × 2,,S-SMOKELAV,,"15.3, -401.6, 25.2, -389.2",11,1152
+stair2a,B,62,Stairs,circulation,"Models lampm / GLB materials brass, s2base, s2oak, s2pan, s2wall","Passage, landing, shaft or stair.",STAIRWELL,,"-9.1, -428.1, 9.5, -421.3",2,6149
+stair2f,B,61,Stairs,circulation,"Models lampm / GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",STAIRWELL,,"-9.2, -341.8, 9.2, -335.1",2,2679
+stair2f,B,124,Second class lift,circulation,"GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",S-LIFT,,"-3.2, -349.1, 2.8, -341.9",0,984
+stairs2,B,1124,First class lift,circulation,"Models shaft, ropes, gate / GLB materials shaft, tread","Passage, landing, shaft or stair.",LIFT,,"3.6, 4.2, 10, 10.9",4,201
+stairs2,B,1123,First class lift,circulation,"Models shaft, ropes, gate / GLB materials shaft, tread","Passage, landing, shaft or stair.",LIFT,,"-3.1, 4.2, 3.2, 10.9",4,202
+stairs2,B,1122,First class lift,circulation,"Models shaft, ropes, gate / GLB materials shaft, tread","Passage, landing, shaft or stair.",LIFT,,"-9.8, 4.2, -3.5, 10.9",4,201
+turbine,B,1152,Light and air to the engineers’ rooms,structure,"GLB materials canv, frame",Structural or service feature. No movable furnishings expected.,LIGHTAIR,,"-4, -281.2, 10, -278.5",0,102
+stair2f,B,149,Vestibule,circulation,"Models s2dv, lampm / GLB materials pane, s2base, s2ceil, s2oak, s2pan","Passage, landing, shaft or stair.",VESTIBULE,,"22.4, -358.2, 27.3, -352",2,4119
+stair2a,B,164,Second class lift,circulation,Models lampm / GLB materials s2wm,"Passage, landing, shaft or stair.",S-LIFT,,"-2.7, -421.2, 2.5, -416.9",1,88
+stair2f,B,198,Vestibule,circulation,"Models s2dv / GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",VESTIBULE,,"-25.2, -358.4, -22.1, -354.8",1,1623
+boatdeck,C,3,After well deck,exterior,crane × 2 / winch × 1,"Deck, roof or exterior equipment.",WELLAFT,,"-43.8, -486.4, 43.8, -412.8",19,6500
+boatdeck,C,5,Forward well deck,exterior,winch × 2 / crane × 2,"Deck, roof or exterior equipment.",WELLFWD,,"-42.5, 133.6, 42.5, 191.4",8,3175
+promc,C,2,Second class promenade,exterior,chairf × 15 / bench × 3 / chair × 3,"Deck, roof or exterior equipment.",S-PROM,,"-46, -412.4, 46, -327.3",71,19944
+stairs2,C,1200,"First class entrance, C Deck, round the Grand Staircase",circulation,tub × 8 / set9 × 2 / liftcar × 1 / set7 × 1,"Passage, landing, shaft or stair.",F-GRANDFWD,,"-27.8, -29.8, 32.7, 21.3",131,42754
+library2,C,8,Second class library,model_evidence,chair × 56 / wing × 10 / wri × 6,,S-LIBRARY,,"-29.2, -401, 30, -357.8",183,81798
+smoke3,C,9,Third class smoking room,model_evidence,chr × 17 / chl × 17 / tab × 11,,T-SMOKE,,"-39.9, -522.7, 0.4, -486.8",107,197993
+general3,C,10,Third class general room,model_evidence,chr × 16 / chl × 16 / tab × 11,,T-GENERAL,,"1, -522.3, 40, -485.9",81,203796
+stair2f,C,13,"Second class entrance hall, forward",circulation,s2chair × 2 / s2settle × 1 / s2table × 1,"Passage, landing, shaft or stair.",S-ENTFWD,,"-29.3, -357.6, 30.2, -340.1",38,28123
+stair2a,C,12,"Second class entrance hall, aft",circulation,s2chair × 4 / s2settle × 2,"Passage, landing, shaft or stair.",S-ENTAFT,,"-23.7, -420.8, 24.4, -398.2",53,26695
+stair3,C,14,Third class entrance,circulation,"Models lamp, pil / GLB materials dkf, floor, jnt, stl, mir","Passage, landing, shaft or stair.",T-ENTRANCE,,"-13.8, -494.1, 14.4, -470.5",8,11975
+engine,C,21,Engine casing,structure,"Models lampw, nut0h0, stan / GLB materials brass, frame, galv, gfrm, lad",Structural or service feature. No movable furnishings expected.,CASING,,"-10, -229.4, 9.9, -205.5",21,3578
+turbine,C,22,Casing of the fourth funnel,structure,"GLB materials canv, frame",Structural or service feature. No movable furnishings expected.,CASING,,"-9.9, -293.6, 10, -275.7",0,800
+stair2f,C,88,Stairs,circulation,"Models lampm / GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",STAIRWELL,,"-9.1, -340.9, 9.7, -333.8",3,5414
+stair2a,C,96,Stairs,circulation,"Models lampm / GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",STAIRWELL,,"-9, -427.9, 9.4, -421.1",3,4644
+stair3,C,212,Third class stairs,circulation,"Models lamp / GLB materials floor, stl, skt, whf, whit","Passage, landing, shaft or stair.",T-STAIRFWD,,"-23.8, 186.8, -15.3, 193.7",1,2172
+stair3,C,219,Third class stairs,circulation,"Models lamp / GLB materials floor, stl, skt, whf, whit","Passage, landing, shaft or stair.",T-STAIRFWD,,"15.6, 186.7, 23.7, 193.3",1,1669
+stairs2,C,243,First class lift,circulation,"Models shaft, ropes","Passage, landing, shaft or stair.",LIFT,,"-2.9, 3.5, 3.4, 10.4",2,0
+stairs2,C,242,First class lift,circulation,"Models shaft, ropes","Passage, landing, shaft or stair.",LIFT,,"-9.2, 3.6, -3, 10.4",2,0
+stairs2,C,248,First class lift,circulation,liftcar × 1,"Passage, landing, shaft or stair.",LIFT,,"3.8, 3.4, 9.7, 10.4",16,87
+stair2f,C,252,Second class lift,circulation,"Models lampm / GLB materials brass, cretc, s2wall, s2ceil, floor2","Passage, landing, shaft or stair.",S-LIFT,,"-2.4, -348.6, 3.3, -341.4",1,4744
+general3,C,1601,Escape from the shaft tunnel,review_route,,No geometry sample inside this polygon. Inspect the adjacent landings and the level below.,STAIRWELL,,"-1.6, -522.6, 3.1, -520",0,0
+stair2a,C,345,Second class lift,review_route,,No geometry sample inside this polygon. Inspect the adjacent landings and the level below.,S-LIFT,,"-2, -419.8, 0.5, -415.8",0,0
+saloon,D,0,First class dining saloon,model_evidence,chair × 554,,F-SALOON,,"-45.8, -171.2, 45.7, -57",763,642486
+recep,D,1001,First class reception room,model_evidence,chairw × 81 / tabler × 12 / set × 12 / tableo × 4 / chairg × 2,,F-RECEPTION,,"-45.6, -56.5, 45.6, 27",174,199323
+open3,D,1003,Third class open space,model_evidence,bn × 28 / tbo × 8 / ftn × 2,,T-OPENSPACE,,"-42, 133.2, 42, 212.4",152,61697
+dining2,D,2,Second class dining saloon,model_evidence,chair × 394 / dish × 32,,S-SALOON,,"-45.5, -402.4, 45.5, -329.5",1280,91911
+galley,D,9,First and second class galley,model_evidence,bas × 21 / ov × 19 / jug × 8 / mix × 1,,GALLEY,,"-45.9, -279.8, 28.1, -228.6",519,40694
+galley,D,8,Galley passage,circulation,"Models gd240, dc, st2, tw, pil / GLB materials beam, brass, cheq, cove, floor","Passage, landing, shaft or stair.",GALLEYPASS,,"-45.7, -332.7, 23.8, -274",34,15315
+stair3,D,18,Third class entrance,circulation,"Models lamp, pild / GLB materials brass, dkf, floor, stl, post","Passage, landing, shaft or stair.",T-ENTRANCE,,"-16.8, -505.5, 16.7, -477.2",12,39296
+galley,D,17,Second class pantry,model_evidence,bas × 1 / urn × 1,,S-PANTRY,,"-22.2, -320.4, 19.3, -296.2",125,5589
+saloon,D,20,Casing of the third funnel,structure,GLB materials dark,Structural or service feature. No movable furnishings expected.,CASING,,"-10, -186.5, 9.8, -151.6",0,42
+recep,D,21,Casing of the second funnel,structure,,Structural or service feature. No movable furnishings expected.,CASING,,"-10, -70.3, 9.9, -36.1",0,0
+engine,D,24,Engine casing,structure,"Models lampw, nut0h0, nut0u0, nut1h0, stan / GLB materials band, canv, dkpump, frame, galv",Structural or service feature. No movable furnishings expected.,CASING,,"-10.2, -228.1, 10, -204.7",73,4986
+open3,D,1306,Number 2 cargo hatch,structure,"GLB materials coam, floor, hb, iron, whit",Structural or service feature. No movable furnishings expected.,HATCH,,"-9.6, 168.8, 10.3, 185.5",0,1534
+turbine,D,26,Casing of the fourth funnel,structure,"Models lampw, stan / GLB materials canv, frame, gfrm, lad, wall",Structural or service feature. No movable furnishings expected.,CASING,,"-10.3, -292.3, 9.8, -274.1",6,1728
+open3,D,1064,Bunker hatch,structure,"GLB materials coam, floor, hb, iron, whit",Structural or service feature. No movable furnishings expected.,HATCH,,"-9.8, 148.4, 9.8, 159.7",0,1038
+stair2f,D,55,Second class entrance,circulation,s2lift × 1,"Passage, landing, shaft or stair.",S-ENTR,,"-9.9, -356.9, 10.4, -347.9",6,8493
+saloon,D,1403,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,structure,GLB materials dark,Structural or service feature. No movable furnishings expected.,TRUNK,,"-6.2, -79.1, 4.6, -70.8",0,12
+saloon,D,1108,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,structure,GLB materials dark,Structural or service feature. No movable furnishings expected.,TRUNK,,"-5.8, -151, 4.9, -142.9",0,9
+stair2a,D,131,Stairs,circulation,"Models standbal, standbals, standbalh, sanewel, lampm / GLB materials s2wall, satread, s2ceil, floor2, s2base","Passage, landing, shaft or stair.",STAIRWELL,,"-0.2, -426.8, 9.7, -419.6",10,2839
+stair2a,D,140,Stairs,circulation,"Models standbal, standbals, sanewel, lampm / GLB materials s2wall, satread, s2ceil, floor2, s2base","Passage, landing, shaft or stair.",STAIRWELL,,"-9.3, -427.1, -0.5, -419.8",7,4161
+stair2f,D,143,Stairs,circulation,"GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",STAIRWELL,,"0.1, -339.6, 9.8, -333",0,2631
+recep,D,1402,Fan trunk: a shaft that takes air from the Boat Deck down to the boiler room fans on F Deck,structure,,Structural or service feature. No movable furnishings expected.,TRUNK,,"-6.5, -35.7, 4.4, -30.2",0,0
+stair2f,D,154,Stairs,circulation,"GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",STAIRWELL,,"-9.4, -339.6, -0.2, -333.1",0,2637
+galley,D,1201,Casing of the fourth funnel,structure,"Models stk, tlt, grt / GLB materials beam, cove, lag, plate, floor",Structural or service feature. No movable furnishings expected.,CASING,,"-3.6, -273.6, 7, -268.2",6,295
+dlobby,D,172,First class lift,circulation,"Models shaft, ropes, gateD / GLB materials bead, mould, shaft, tread","Passage, landing, shaft or stair.",LIFT,,"-10, 3.7, -3.1, 10.9",4,304
+dlobby,D,183,First class lift,circulation,liftcar × 1,"Passage, landing, shaft or stair.",LIFT,,"-2.8, 3.6, 3.5, 10.9",18,354
+stair2f,D,182,Second class lift,circulation,"GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",S-LIFT,,"-3.2, -347.5, 3.2, -340.5",0,1154
+dlobby,D,190,First class lift,circulation,"Models shaft, ropes, gateD / GLB materials bead, mould, shaft, tread","Passage, landing, shaft or stair.",LIFT,,"3.9, 3.6, 9.9, 10.9",4,291
+saloon,D,193,Ventilator,structure,GLB materials dark,Structural or service feature. No movable furnishings expected.,VENT,,"5, -79.1, 9.9, -70.8",0,6
+saloon,D,197,Ventilator,structure,GLB materials dark,Structural or service feature. No movable furnishings expected.,VENT,,"5.4, -151, 10, -142.9",0,6
+saloon,D,216,Ventilator,structure,GLB materials dark,Structural or service feature. No movable furnishings expected.,VENT,,"-9.8, -151.1, -6.2, -142.9",0,3
+recep,D,219,Ventilator,structure,,Structural or service feature. No movable furnishings expected.,VENT,,"4.9, -35.6, 9.9, -30.2",0,0
+saloon,D,220,Ventilator,structure,GLB materials dark,Structural or service feature. No movable furnishings expected.,VENT,,"-9.8, -79.1, -6.7, -70.9",0,3
+stair2a,D,236,Stairs,circulation,"GLB materials s2oak, s2rail","Passage, landing, shaft or stair.",STAIRWELL,,"-0.2, -419.4, 3.2, -414.2",0,85
+recep,D,238,Ventilator,structure,,Structural or service feature. No movable furnishings expected.,VENT,,"-10.1, -35.6, -7, -30.1",0,0
+stair2a,D,246,Stairs,review_route,,No geometry sample inside this polygon. Inspect the adjacent landings and the level below.,STAIRWELL,,"-2.6, -419.4, -0.5, -414.1",0,0
+stair3,D,247,Stairs,circulation,"GLB materials st_rod, st_teak, st_teakr, st_tract, st_white","Passage, landing, shaft or stair.",STAIRWELL,,"-9.2, -490.8, -5.4, -488.1",0,395
+stair3,D,248,Stairs,circulation,"GLB materials st_teak, st_tract, st_white","Passage, landing, shaft or stair.",STAIRWELL,,"4.5, -490.7, 8.3, -488.2",0,110
+stair3,D,257,Stairs,circulation,"GLB materials floor, stl, st_teak, st_tract, st_white","Passage, landing, shaft or stair.",STAIRWELL,,"0.1, -496.4, 3.9, -494.5",0,219
+engine,E,5,Turbine engine casing,upper_level,"GLB materials dkpump, lad",Part of a multi-level machinery room.,ENGCASING,,"-22.5, -276.1, 22.5, -203.9",123,23556
+boiler3,E,15,Casing of the second funnel,structure,"Models lampw, stan / GLB materials frame, frm, gfrm, lad, case",Structural or service feature. No movable furnishings expected.,CASING,,"-10, -79.3, 9.7, -28.1",5,1750
+boiler6,E,16,Casing of the first funnel,structure,"Models lampw, stan / GLB materials frm, gfrm, lad, rail, upt",Structural or service feature. No movable furnishings expected.,CASING,,"-9.5, 41.2, 10.1, 86.2",3,1404
+boiler2,E,17,Casing of the third funnel,structure,"Models lampw, stan / GLB materials frm, gfrm, lad, rail, upt",Structural or service feature. No movable furnishings expected.,CASING,,"-9.8, -186.1, 9.9, -142.2",5,1486
+turbine,E,37,Casing of the fourth funnel,structure,"Models lampw, nut0h0, stan / GLB materials canv, frame, gfrm, lad, rail",Structural or service feature. No movable furnishings expected.,CASING,,"-9.9, -290.8, 9.8, -276.8",28,2463
+stair2a,E,91,Stairs,circulation,"Models standbal, sanewel, lampm / GLB materials s2wall, satread, s2ceil, floor2, s2base","Passage, landing, shaft or stair.",STAIRWELL,,"-9.5, -426.1, 10, -418.1",15,8169
+stair2f,E,76,Stairs,circulation,"Models lampm / GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",STAIRWELL,,"-9.5, -341.6, 9.9, -331.8",2,5343
+dlobby,E,213,First class lift,circulation,"Models shaft, ropes, gate / GLB materials mould, shaft, tread","Passage, landing, shaft or stair.",LIFT,,"-9.7, 3.7, -0.5, 10.9",5,299
+dlobby,E,217,First class staircase,circulation,"Models lamp_fcorr / GLB materials sf_lino, sf_mat, sf_wb, soak","Passage, landing, shaft or stair.",F-STAIR,,"-9, -19.7, -0.4, -12.1",1,139
+dlobby,E,241,First class staircase,circulation,"Models pedstand14, balrow18 / GLB materials cwhite, sf_white, nosing, oakw, sf_lino","Passage, landing, shaft or stair.",F-STAIR,,"-0.2, -2.9, 9.7, 2.5",2,522
+dlobby,E,269,First class staircase,circulation,"Models balrow13, pedstand14, lamp_fwall / GLB materials cwhite, sf_white, nosing, soak, tread","Passage, landing, shaft or stair.",F-STAIR,,"-9, -2.8, -0.5, 2.5",3,305
+dlobby,E,282,First class lift,circulation,"Models shaft, ropes, gate / GLB materials mould, shaft, tread","Passage, landing, shaft or stair.",LIFT,,"3.9, 3.7, 9.6, 10.9",4,194
+stair2f,E,301,Stairs,circulation,"GLB materials s2ceil, floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",STAIRWELL,,"-2.1, -346.3, 3.1, -339.1",0,847
+stair2a,E,318,Second class lift,circulation,"GLB materials s2ceil, s2oak, s2pan, s2rail, s2wm","Passage, landing, shaft or stair.",S-LIFT,,"-2.8, -416.9, 3.2, -411.6",0,254
+dlobby,E,349,First class lift,circulation,"Models gate / GLB materials cwhite, mould, shaft, tread","Passage, landing, shaft or stair.",LIFT,,"-0.1, 3.7, 3.4, 11",1,325
+engine,F,4,Casing over the reciprocating engines,structure,"Models sdoor, lampw, nut0h0, nut2h0, nut2h1 / GLB materials band, brass, canv, cast, cover",Structural or service feature. No movable furnishings expected.,CASING,,"-25.4, -272.7, 26.8, -205.9",1400,81203
+dining3,F,1,Third class dining saloon,model_evidence,chair × 238 / dish × 53 / jug × 29 / loaf × 3,,T-DINING,,"-45.3, -109.1, 45.6, -55.1",812,36581
+dining3,F,2,Third class dining saloon,model_evidence,chair × 225 / dish × 58 / jug × 28,,T-DINING,,"-45.6, -157.5, 46, -109.8",798,29458
+turbine,F,9,Casing over the turbine engine,structure,"Models lampd, lampw, nut0h0, nut1h0, nut2h0 / GLB materials band, brass, bulbg, canv, cast",Structural or service feature. No movable furnishings expected.,CASING,,"-21, -325.6, 21.4, -273.4",255,45436
+boiler5,F,16,Casing over boiler room 5,structure,"Models lampp, nut0h0, stan / GLB materials frame, frm, gfrm, lad, side",Structural or service feature. No movable furnishings expected.,CASING,,"-17.5, 27.5, 18.1, 62",24,7550
+baths,F,1024,Swimming bath,model_evidence,bdoor × 13 / box × 13,,SWIMMING,,"18.6, 15, 44.9, 62.2",75,22536
+boiler2,F,1019,Casing over boiler room 2,structure,"Models lampp, nut0h0, stan / GLB materials frame, frm, gfrm, lad, side",Structural or service feature. No movable furnishings expected.,CASING,,"-19.9, -162.8, 20.8, -135.5",23,6769
+boiler3,F,1021,Casing over boiler room 3,structure,"Models lampp, nut0h0, stan / GLB materials frame, frm, gfrm, lad, side",Structural or service feature. No movable furnishings expected.,CASING,,"-19.9, -88, 20.6, -61",23,6227
+boiler4,F,1022,Casing over boiler room 4,structure,"Models nut0h0, stan / GLB materials frame, frm, gfrm, lad, side",Structural or service feature. No movable furnishings expected.,CASING,,"-20.4, -45.7, 20.2, -18.8",22,6489
+squash,F,379,Squash racket court,upper_level,GLB materials bulb,Upper court level. Equipment is on G.,SQUASH,,"-11.2, 118.1, 9.8, 148.2",0,3567
+boiler6,F,31,Casing over boiler room 6,structure,"Models nut0h0, stan / GLB materials frame, frm, gfrm, lad, side",Structural or service feature. No movable furnishings expected.,CASING,,"-10, 62.7, 9.7, 93",22,4499
+baths,F,1030,Cooling room of the Turkish baths,model_evidence,cchair × 8 / table × 5 / couch × 3,,COOLING,,"13.1, -27.8, 28.9, 7.8",43,34332
+baths,F,1041,Temperate room,model_evidence,slchair × 6,,TEMPERATE,,"21.7, -42.7, 45.4, -28.4",8,4468
+boiler1,F,42,Casing over boiler room 1,structure,"GLB materials frm, gfrm, side, ceil, case",Structural or service feature. No movable furnishings expected.,CASING,,"0.2, -190.6, 20.7, -176",0,1704
+boiler1,F,46,Casing over boiler room 1,structure,"Models nut0h0, stan / GLB materials frame, frm, gfrm, lad, side",Structural or service feature. No movable furnishings expected.,CASING,,"-19.6, -190.5, -0.1, -176.2",16,2233
+holds,F,51,Chain locker,material_evidence,GLB materials chain,,CHAIN,,"-11.9, 267.1, 11.9, 278.8",7,6177
+stair2a,F,72,Stairs,circulation,"Models lampm / GLB materials s2ceil, floor2, sawhite, s2base, s2oak","Passage, landing, shaft or stair.",STAIRWELL,,"-11, -426.5, 9.7, -418.8",1,5247
+stair2f,F,90,Stairs,circulation,"GLB materials floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",STAIRWELL,,"-10.4, -338.9, 9.7, -332.2",0,3567
+baths,F,1134,Shampooing room,model_evidence,slab × 1 / needle × 1 / basin × 1,,SHAMPOO,,"32.7, -27.8, 45.4, -17.6",16,229
+baths,F,1133,Shampooing room,model_evidence,slab × 1 / needle × 1 / basin × 1,,SHAMPOO,,"32.7, -17.2, 45.4, -6.9",13,233
+stair2a,F,100,Stairs,circulation,"Models standbal, sanewel, lampm / GLB materials floor2, s2wall, satread, s2ceil, sawhite","Passage, landing, shaft or stair.",STAIRWELL,,"-10.7, -411.1, 9.8, -405.4",11,2104
+squash,F,54,Gallery of the squash racquet court,circulation,"GLB materials brass, bulb, gpaint, wwall, lino","Passage, landing, shaft or stair.",SQUASHSTAIR,,"-0.2, 114.5, 16.4, 129.8",0,11151
+baths,F,1089,Electric bath,model_evidence,arc × 4,,ELECBATH,,"33.6, -0.5, 45.3, 7.8",8,7735
+baths,F,1174,Hot room,model_evidence,slchair × 2,,HOTROOM,,"30.4, -54.4, 38.4, -43.1",3,1819
+baths,F,1056,Passage of the Turkish baths,circulation,"Models blight / GLB materials lino, white, marblet, teakt, whitet","Passage, landing, shaft or stair.",TB-CORR,,"29.3, -27.8, 32.3, 2",4,2335
+stair3,F,117,Third class stairs,circulation,"Models lamp / GLB materials floor, stl, skt, whf, whit","Passage, landing, shaft or stair.",T-STAIRF,,"-31.7, -423.7, -18.8, -416",2,2678
+boiler3,F,1543,Locker in the casing,also_in_section,deckF3,See deck section results for locker contents. The boiler scene is a second assignment.,LOCKER,,"-19.7, -88, -11.4, -79.9",1,239
+boiler3,F,1544,Locker in the casing,also_in_section,deckF3,See deck section results for locker contents. The boiler scene is a second assignment.,LOCKER,,"12.3, -88, 20.5, -79.9",0,176
+boiler2,F,1545,Locker in the casing,also_in_section,deckF3,See deck section results for locker contents. The boiler scene is a second assignment.,LOCKER,,"-19.7, -143.6, -11.3, -135.8",1,198
+boiler2,F,1546,Locker in the casing,also_in_section,deckF3,See deck section results for locker contents. The boiler scene is a second assignment.,LOCKER,,"12.8, -143.6, 20.5, -135.8",0,161
+baths,F,1278,Steam room,material_evidence,"GLB materials teakt, copper",Slatted benches and piping in baths.py.,STEAMROOM,,"38.8, -54.5, 45.3, -46.3",0,1959
+stair2f,F,268,Second class lift,circulation,"GLB materials floor2, s2base, s2oak, s2pan","Passage, landing, shaft or stair.",S-LIFT,,"-3, -346.8, 2.4, -339.4",0,655
+dlobby,F,280,Stairs,circulation,"GLB materials sf_lino, nosing, sf_mat, sf_wh, tread","Passage, landing, shaft or stair.",STAIRWELL,,"-10.2, -5.5, -3.4, 0.1",0,139
+stair2a,F,308,Second class lift,circulation,"GLB materials s2wall, s2ceil, floor2, s2oak, s2pan","Passage, landing, shaft or stair.",S-LIFT,,"-3.2, -417.5, 1.9, -412.2",0,645
+baths,F,1536,Turkish bath passage,circulation,"Models blight / GLB materials lino, white, teakt, whitet","Passage, landing, shaft or stair.",TB-CORR,,"29.3, 2.3, 33.2, 7.8",1,1873
+dining3,F,1343,Air trunk,structure,GLB materials whit,Structural or service feature. No movable furnishings expected.,TRUNK,,"36.6, -103.3, 42.1, -101.1",0,12
+baths,F,1538,Turkish bath passage,circulation,"GLB materials green, white, brick, check, marblet","Passage, landing, shaft or stair.",TB-CORR,,"38.8, -46, 42, -43.1",0,521
+baths,F,1539,Air lock,circulation,"GLB materials brick, green, white, check, marblet","Passage, landing, shaft or stair.",TB-CORR,,"30, -42.8, 33, -40.2",0,512
+boiler3,G,1,Coal bunker,upper_bunker,"Models stan / GLB materials cast, frm, gfrm, lad, lagp",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-45.4, -109, 45.5, -52.1",1,6751
+boiler4,G,1005,Coal bunkers of boiler room 4,upper_bunker,"GLB materials cast, frm, lagp, side, ceil",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-45.3, -51.4, 45.3, 4.6",0,2699
+turbine,G,1004,Upper part of the turbine room,structure,"Models lampd, nut0h0, nut0u0, nut1h0, nut1u0 / GLB materials band, brass, canv, cast, copper",Structural or service feature. No movable furnishings expected.,CASING,,"-45.2, -327.3, 45.1, -273.8",923,48716
+engine,G,3,Upper part of the engine room,structure,"Models lampd, lampw, nut0h0, nut1u0, nut2d1 / GLB materials band, brass, bronze, canv, cast",Structural or service feature. No movable furnishings expected.,CASING,,"-28.3, -269.7, 27.9, -205.4",988,102975
+boiler3,G,150,Upper part of boiler room 3,structure,"Models lampp, nut0h0, nut1h0, stan / GLB materials cast, frm, gfrm, iron, lad",Structural or service feature. No movable furnishings expected.,CASING,,"-38.7, -100.1, 37.8, -62.5",223,17202
+boiler4,G,149,Upper part of boiler room 4,structure,"Models lampp, nut0h0, nut1h0, stan / GLB materials cast, frm, gfrm, iron, lad",Structural or service feature. No movable furnishings expected.,CASING,,"-37.7, -42.4, 36.9, -3.4",224,18431
+boiler2,G,151,Upper part of boiler room 2,structure,"Models lampp, nut0h0, nut1h0, stan / GLB materials cast, frm, gfrm, lad, lagp",Structural or service feature. No movable furnishings expected.,CASING,,"-38.2, -158.4, 36.5, -121.6",223,16222
+boiler5,G,11,Upper part of boiler room 5,structure,"Models lampp, nut0h0, nut1h0, stan / GLB materials cast, frm, gfrm, lad, lagp",Structural or service feature. No movable furnishings expected.,CASING,,"-28.1, 16.4, 27.1, 53.4",224,15322
+boiler6,G,14,Upper part of boiler room 6,structure,"Models lampp, nut0h0, nut1h0, stan / GLB materials cast, frm, gfrm, lad, lagp",Structural or service feature. No movable furnishings expected.,CASING,,"-19.1, 70.5, 19, 108.2",180,12048
+boiler1,G,16,Upper part of boiler room 1,structure,"Models lampp, nut0h0, nut1h0 / GLB materials cast, frm, gfrm, lad, lagp",Structural or service feature. No movable furnishings expected.,CASING,,"-37.6, -198.9, 35.9, -181.6",162,9354
+squash,G,29,Squash racket court,material_evidence,"GLB materials grip, gut, rubber, ash",Racquets and balls in squash.py.,SQUASH,,"-9.9, 117.8, 10, 147.2",0,3717
+holds,G,1092,Bunker hatch,structure,"Models hring, lampd, stan / GLB materials cast, deal, frame, hoop, lad",Structural or service feature. No movable furnishings expected.,HATCH,,"-10.1, 147.9, 10.1, 159.8",78,2679
+holds,G,63,Chain locker,model_evidence,lkb × 1 / GLB materials chain,,CHAIN,,"-0.8, 267.7, 11, 279.8",2,2521
+holds,G,69,Chain locker,material_evidence,GLB materials chain,,CHAIN,,"-11, 267.6, -1.1, 279.8",1,2309
+squash,G,103,Stairs to the squash court,circulation,"Models sdoor / GLB materials brass, bulb, card, lito, wwall","Passage, landing, shaft or stair.",SQUASHSTAIR,,"-14.5, 114.7, -10.6, 126.8",1,4234
+engine,O,0,Upper part of the engine room,upper_level,"GLB materials dial, dkpump",Part of a multi-level machinery room.,ENGINEUPPER,,"-41.6, -272.7, 45.9, -205.1",607,112875
+turbine,O,1,Upper part of the turbine room,upper_level,"GLB materials pump, pflange",Part of a multi-level machinery room.,TURBINEUPPER,,"-44.4, -327.1, 43.5, -273.4",777,62967
+boiler5,O,3,Upper part of boiler room 5,model_evidence,bshell × 5,,BOILERUPPER,,"-43, 5.8, 44.6, 53.3",107,13705
+boiler2,O,2,Upper part of boiler room 2,model_evidence,bshell × 5,,BOILERUPPER,,"-44.8, -168.5, 44, -120.8",107,14508
+boiler3,O,4,Upper part of boiler room 3,model_evidence,bshell × 5,,BOILERUPPER,,"-42.6, -102.7, 43.7, -60",102,11435
+boiler4,O,5,Upper part of boiler room 4,model_evidence,bshell × 5,,BOILERUPPER,,"-42.5, -42.3, 42.8, -3.4",100,11617
+boiler6,O,6,Upper part of boiler room 6,model_evidence,bshell × 4,,BOILERUPPER,,"-40.1, 68.4, 40.1, 108.1",97,14413
+boiler1,O,9,Upper part of boiler room 1,model_evidence,bshell × 5,,BOILERUPPER,,"-42.1, -204.2, 45.8, -181.4",51,6193
+boiler2,O,17,Coal bunker,upper_bunker,"Models lampp / GLB materials cast, frm, gfrm, lagp, side",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-42.3, -121.7, 44, -109.3",1,767
+boiler1,O,18,Coal bunker,upper_bunker,"Models lampp / GLB materials cast, frm, gfrm, lagp, side",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-44.8, -180.9, 45.7, -169.3",1,649
+boiler4,O,20,Coal bunker,upper_bunker,"Models lampp / GLB materials cast, frm, gfrm, lad, lagp",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-42.5, -5, 42.4, 5",1,641
+boiler6,O,23,Coal bunker,upper_bunker,"Models lampp / GLB materials frm, gfrm, lad, lagp, side",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-39.7, 108.4, 40.1, 117.4",2,773
+dynamo,O,24,Switchboard platform,model_evidence,panel × 25,,SWITCHBOARD,,"-22.8, -339.8, 25.7, -327.4",37,9906
+dynamo,O,26,Space over the dynamos,upper_level,"GLB materials cast, lead",Part of a multi-level machinery room.,DYNAMOUPPER,,"-12.8, -357.7, 14.8, -340.5",2,3770
+boiler5,O,27,Coal bunker,review_bunker,,No geometry sample. May be part of a bunker below.,COALBUNKER,,"-42.2, 5.8, 0.1, 16.1",0,0
+boiler3,O,28,Coal bunker,upper_bunker,"GLB materials frm, gfrm, vent",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-42.7, -61.5, 0.1, -52.2",0,499
+boiler3,O,29,Coal bunker,upper_bunker,"Models lampp / GLB materials cast, frm, gfrm, lagp, side",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"0.5, -61.2, 43.5, -52.2",1,430
+boiler5,O,35,Coal bunker,upper_bunker,GLB materials scorch,Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"0.4, 53.8, 43.8, 62.3",3,5131
+boiler3,O,31,Coal bunker,upper_bunker,"GLB materials lad, side, rail",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-44.6, -108.6, 0.3, -100.4",0,255
+boiler4,O,36,Coal bunker,upper_bunker,"GLB materials frm, gfrm, side, rail, vent",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-42.6, -51.5, 0.1, -42.9",0,689
+boiler4,O,34,Coal bunker,upper_bunker,"Models lampp, stan / GLB materials frm, gfrm, iron, lagp, side",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"0.5, -51.4, 43.3, -42.8",3,1013
+boiler5,O,38,Coal bunker,upper_bunker,"Models stan / GLB materials frm, gfrm, rail, vent, wire",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-40.7, 53.6, 0, 62.4",2,682
+boiler2,O,32,Coal bunker,upper_bunker,"Models lampw, lampp, stan / GLB materials frm, gfrm, lad, lagp, side",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"0.8, -168.4, 44.1, -159.8",4,1885
+boiler3,O,37,Coal bunker,upper_bunker,"Models lampp / GLB materials frm, gfrm, lagp, side, ceil",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"0.7, -108.3, 44.1, -100.1",2,938
+boiler6,O,39,Coal bunker,upper_bunker,"Models lampp / GLB materials frm, gfrm, iron, lagp, side",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"0.3, 63, 43.6, 71.6",2,537
+boiler6,O,40,Coal bunker,upper_bunker,"GLB materials frm, vent",Upper part of a multi-level bunker. Coal may be on T.,COALBUNKER,,"-40.1, 63.1, 0, 71.7",0,86
+holds,O,1044,No. 5 hatch,structure,"Models lampd / GLB materials brass, cast, deal, ceilw, hund",Structural or service feature. No movable furnishings expected.,HATCH,,"-7.3, -436.4, 10.2, -423",2,4106
+holds,O,45,"No. 3 hatch, to the bunkers",structure,"Models hring, lampd, stan / GLB materials brass, cast, cover, deal, frame",Structural or service feature. No movable furnishings expected.,HATCH,,"-10.1, 148.4, 9.4, 159.7",71,10054
+holds,O,56,Chain locker,model_evidence,lka × 44 / lkb × 40 / lkc × 19 / GLB materials chain,,CHAIN,,"-0.8, 268.3, 8.9, 280.1",103,897
+holds,O,57,Chain locker,model_evidence,lka × 38 / lkb × 35 / lkc × 26 / GLB materials chain,,CHAIN,,"-8.9, 268.4, -1.1, 280.1",99,679
+turbine,O,67,Empty space,structure,"GLB materials frame, galv, side",Structural or service feature. No movable furnishings expected.,VOID,,"-43.5, -327.1, -35.3, -321.8",0,295
+turbine,O,69,Empty space,structure,"GLB materials copper, frame, galv, galvs, side",Structural or service feature. No movable furnishings expected.,VOID,,"37, -326.1, 43.5, -321.2",0,230
+boiler3,T,0,Boiler room 3,model_evidence,lumps × 14 / shovel × 10 / bucket × 5 / barrow × 4 / tele × 2,,BOILERROOM3,,"-45.9, -121.7, 46, -53",196,29714
+turbine,T,3,Turbine engine room,model_evidence,pdup × 4 / pcirA × 2 / pcirB × 2 / poil × 2,,TURBINEROOM,,"-37.8, -331.8, 39.9, -274.2",928,87864
+dynamo,T,1004,Electric engine room,model_evidence,pblw × 8 / set × 4 / pblc × 4,,DYNAMOROOM,,"-19.9, -395.9, 21.8, -328.9",987,61851
+boiler5,T,1,Boiler room 5,model_evidence,lumps × 11 / shovel × 8 / bucket × 5 / barrow × 4 / tele × 2,,BOILERROOM5,,"-43.7, -4.4, 43.7, 53.7",174,19001
+engine,T,2,Reciprocating engine room,model_evidence,pdup × 6 / pfeed × 4 / poil × 3,,ENGINEROOM,,"-43.4, -260.1, 44, -205.7",233,39711
+tunnels,T,1011,Shaft tunnels,model_evidence,pblw × 6 / pblc × 4,,TUNNEL,,"-28.3, -450.6, 28.3, -397",118,13328
+boiler4,T,7,Boiler room 4,model_evidence,lumps × 10 / shovel × 6 / bucket × 3 / tele × 2 / barrow × 2,,BOILERROOM4,,"-45.6, -42.6, -0.3, 4.5",68,11478
+boiler2,T,5,Boiler room 2,model_evidence,lumps × 6 / shovel × 4 / barrow × 2 / bucket × 2,,BOILERROOM2,,"0.4, -181.5, 46.1, -121.9",92,11057
+boiler4,T,6,Boiler room 4,model_evidence,lumps × 6 / shovel × 4 / barrow × 2 / bucket × 2,,BOILERROOM4,,"0.1, -60.9, 45.3, -4",100,12185
+boiler2,T,9,Boiler room 2,model_evidence,lumps × 10 / shovel × 6 / bucket × 3 / tele × 2 / barrow × 2,,BOILERROOM2,,"-45.7, -163.8, -0.1, -121.8",67,7927
+holds,T,1015,"No. 3 hold, port: cargo or reserve coal",deliberately_sparse,"GLB materials sack, deal",Cargo in a partially filled hold. See research/making/holds.md.,CARGO,,"-37.4, 118.4, -4, 162.8",8,77026
+boiler6,T,10,Boiler room 6,model_evidence,lumps × 6 / shovel × 4 / bucket × 3 / barrow × 2 / tele × 1,,BOILERROOM6,,"-40.1, 63, 0, 108",85,13349
+holds,T,1023,"No. 3 hold, starboard: cargo or reserve coal",deliberately_sparse,"GLB materials sack, deal",Cargo in a partially filled hold. See research/making/holds.md.,CARGO,,"5.5, 118, 37.5, 162.5",8,13985
+boiler6,T,8,Boiler room 6,model_evidence,lumps × 6 / shovel × 4 / barrow × 2 / bucket × 2,,BOILERROOM6,,"-0.3, 54.8, 39.2, 107.5",45,6762
+tunnels,T,1028,Firemen’s passage and pipe tunnel,model_evidence,chest × 2,,FIREMENPASS,,"-7.5, 118.1, 9.7, 220.6",521,23470
+boiler1,T,17,Boiler room 1,model_evidence,lumps × 4 / shovel × 3 / tele × 1 / barrow × 1 / bucket × 1,,BOILERROOM1,,"-45, -204.8, 0, -182.5",47,6214
+engine,T,18,Reciprocating engine room,material_evidence,GLB materials cp_web,,ENGINEROOM,,"-26, -260.2, -6.6, -209.3",131,25918
+boiler1,T,19,Boiler room 1,model_evidence,lumps × 3 / shovel × 2 / barrow × 1 / bucket × 1,,BOILERROOM1,,"0.4, -204.8, 45.4, -182.9",60,4281
+engine,T,13,Reciprocating engine room,model_evidence,pdup × 2 / GLB materials cp_wheel,,ENGINEROOM,,"-41, -273.2, 42, -260.1",25,12361
+boiler2,T,21,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"-46, -122.3, 5.7, -110",0,1200
+boiler1,T,26,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"-45.3, -182, -0.1, -170.1",0,885
+boiler3,T,29,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"-45.8, -61.3, 6, -52.6",0,1276
+boiler5,T,30,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"-44.7, 5.6, -1.9, 16.4",0,1082
+boiler2,T,32,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"13.7, -122.3, 46.1, -110",0,786
+boiler1,T,34,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"13.9, -182.2, 45.8, -170.2",0,631
+boiler4,T,37,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"-45.9, -51.4, -0.4, -43.1",0,1223
+boiler5,T,43,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"-43.5, 54.3, 0, 62.2",0,993
+boiler2,T,39,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"-45.6, -169, -1.8, -160.8",0,1032
+boiler5,T,42,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"12.8, 5.4, 44.1, 16.2",0,764
+boiler4,T,48,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"12.9, -51.7, 45.9, -43.2",0,782
+boiler4,T,47,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"13.5, -5.1, 44.5, 4.3",0,819
+tunnels,T,36,"Shaft tunnel, centre screw",model_evidence,pblc × 2,,TUNNEL,,"-3, -488.8, 5.9, -451.8",54,4357
+boiler2,T,49,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"13.3, -168.8, 45.9, -160.7",0,916
+boiler5,T,54,Coal bunker,deliberately_sparse,lumps × 3 / GLB materials coal,Boiler 5. The builder depicts fire damage in a bunker cleared of coal. See research/making/boilers.md.,COALBUNKER,,"13.5, 53.9, 43.5, 61.8",3,900
+boiler6,T,53,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"-33.5, 108.6, -8, 117.2",0,805
+boiler6,T,52,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"8.9, 108.1, 34.5, 116.8",0,2256
+boiler6,T,55,Coal bunker,material_evidence,GLB materials coal,,COALBUNKER,,"13.1, 62.9, 39.8, 70.9",0,499
+boiler6,T,1062,Way through the bunkers to boiler room 6,circulation,"Models nut1h0 / GLB materials ash, cast, copper, frm, iron","Passage, landing, shaft or stair.",WTDOOR,,"-7.2, 108.8, 9.2, 117.4",14,2258
+boiler1,T,63,Coal bunker,review_bunker,,No sampled coal. Check the storage area and nearby walls.,COALBUNKER,,"0.4, -182.2, 6.6, -170.1",0,0
+boiler5,T,61,Ash ejector,material_evidence,"GLB materials pump, dial",,ASHEJECTOR,,"-2.3, 5.5, 6.5, 16.2",40,7239
+boiler3,T,66,Ash ejector,material_evidence,"GLB materials pump, dial",,ASHEJECTOR,,"0.4, -108.8, 6.6, -100.4",40,7277
+boiler4,T,68,Coal bunker,review_bunker,,No sampled coal. Check the storage area and nearby walls.,COALBUNKER,,"0.2, -5, 5.6, 4.3",0,0
+boiler2,T,67,Ash ejector,material_evidence,"GLB materials pump, dial",,ASHEJECTOR,,"0.8, -169, 6.9, -160.9",40,7134
+boiler4,T,65,Ash ejector,material_evidence,"GLB materials pump, dial",,ASHEJECTOR,,"0.2, -51.4, 6.5, -43.2",40,6856
+boiler5,T,69,Coal bunker,review_bunker,,No sampled coal. Check the storage area and nearby walls.,COALBUNKER,,"0.4, 54.2, 6, 61.9",0,0
+boiler6,T,72,Ash ejector,material_evidence,"GLB materials pump, dial",,ASHEJECTOR,,"2.4, 62.9, 6.4, 70.7",20,3425

@@ -26,3 +26,12 @@ test('making-of illustrations and embedded fonts are available locally', () => {
     assert.ok(existsSync(new URL('making/f/' + font + '.woff2', base)))
   }
 })
+
+test('the browser survey has the named scene inventory in a clean clone', () => {
+  const rows = readFileSync(new URL('../../tools/inventory/named-audit/named-audit.csv', import.meta.url), 'utf8').trim().split('\n').slice(1)
+  assert.ok(rows.length > 0)
+  for (const row of rows) {
+    const id = row.split(',')[0]
+    assert.ok(existsSync(new URL(id + '/room.glb', base)), id)
+  }
+})

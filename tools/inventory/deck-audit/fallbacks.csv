@@ -1,0 +1,38 @@
+space,deck,group,rooms,asset,material,finding
+deckC3,C,37,37,safe,dk_box,Fallback box
+deckC3,C,94,94,safe,dk_box,Fallback box
+deckD3,D,51,0 27,door_cold,dk_white,Fallback door slab
+deckD3,D,66,40 0,door_cold,dk_white,Fallback door slab
+deckD4,D,80,80,stair_fl_tub_cd,dk_box,Simplified stair material
+deckE1,E,51,51,stair_fl_bow_de,dk_box,Simplified stair material
+deckE6,E,72,72,safe,dk_box,Fallback box
+deckE7,E,35,35,stair_fl_tub_de,dk_box,Simplified stair material
+deckE7,E,38,38,stair_fl_stern_de,dk_box,Simplified stair material
+deckF1,F,68,68,stair_fl_bow_ef,dk_box,Simplified stair material
+deckF2,F,59,59,stair_fl_bh6_ef,dk_box,Simplified stair material
+deckF5,F,75,75,stair_fl_elec_ef,dk_box,Simplified stair material
+deckF6,F,63,63,stair_fl_tua_ef,dk_box,Simplified stair material
+deckF6,F,64,64,stair_fl_tun_ef,dk_box,Simplified stair material
+deckF6,F,70,70,stair_fl_stern_ef,dk_box,Simplified stair material
+deckG1,G,52,52,stair_fl_bow_fg,dk_box,Simplified stair material
+deckG3,G,36,3 31,door_cold,dk_white,Fallback door slab
+deckG3,G,37,6 31,door_cold,dk_white,Fallback door slab
+deckG3,G,38,19 31,door_cold,dk_white,Fallback door slab
+deckG3,G,39,12 31,door_cold,dk_white,Fallback door slab
+deckG3,G,41,16 31,door_cold,dk_white,Fallback door slab
+deckG3,G,42,13 31,door_cold,dk_white,Fallback door slab
+deckG3,G,43,15 31,door_cold,dk_white,Fallback door slab
+deckG3,G,46,5 31,door_cold,dk_white,Fallback door slab
+deckG3,G,47,10 5,door_cold,dk_white,Fallback door slab
+deckG3,G,48,9 5,door_cold,dk_white,Fallback door slab
+deckG3,G,49,5 23,door_cold,dk_white,Fallback door slab
+deckG3,G,50,5 2,door_cold,dk_white,Fallback door slab
+deckG3,G,51,5 4,door_cold,dk_white,Fallback door slab
+deckG3,G,53,20 30,door_cold,dk_white,Fallback door slab
+deckG3,G,54,7 30,door_cold,dk_white,Fallback door slab
+deckG3,G,55,18 30,door_cold,dk_white,Fallback door slab
+deckG3,G,56,22 30,door_cold,dk_white,Fallback door slab
+deckG3,G,57,21 30,door_cold,dk_white,Fallback door slab
+deckO1,O,3,3,stair_fl_bow_go,dk_box,Simplified stair material
+deckO2,O,18,6 15,door_cold,dk_white,Fallback door slab
+deckO2,O,29,0 13,door_cold,dk_white,Fallback door slab

@@ -1,0 +1,77 @@
+{
+  "sections": 33,
+  "listed_sections": 33,
+  "absent": [],
+  "rooms": 1784,
+  "status": {
+    "Contents detected": 1394,
+    "Circulation": 214,
+    "No contents detected": 114,
+    "Check berth count": 51,
+    "Missing fixture": 11
+  },
+  "objects": 8609,
+  "geometry": 1784,
+  "no_contents": {
+    "LOCKER": 80,
+    "ASHPLACE": 7,
+    "STORE": 5,
+    "COAL": 3,
+    "WARDROBE": 2,
+    "PRIVPROM": 2,
+    "WC": 2,
+    "HOIST": 2,
+    "LINEN": 2,
+    "BRINEPUMP": 2,
+    "BRINE": 2,
+    "DYNAMO": 1,
+    "COLDSTORE": 1,
+    "COOLROOM": 1,
+    "ICEMAKING": 1,
+    "CO2ROOM": 1
+  },
+  "missing_fixture": {
+    "BR": 8,
+    "BATHWC": 2,
+    "STOREKEEPER": 1
+  },
+  "map_links": 1709,
+  "unmatched": 6,
+  "extra_groups": {
+    "STAIRWELL": 64,
+    "F-CORR": 5,
+    "SCOTLANDROAD": 3,
+    "S-CORR": 1,
+    "T-CORR": 1,
+    "STOREPASS": 1
+  },
+  "unassigned": 272,
+  "unassigned_check": {
+    "BOAT": 15,
+    "E": 4,
+    "B": 3,
+    "T": 3
+  },
+  "issues": [],
+  "without_access": {
+    "DKSTORE": 2
+  },
+  "fallback_placements": {
+    "Fallback door slab": 22,
+    "Simplified stair material": 12,
+    "Fallback box": 3
+  },
+  "first_class_layout_review": 16,
+  "no_placed_objects": 80,
+  "door_graph_isolates": [
+    [
+      "deckC5",
+      4
+    ],
+    [
+      "deckC5",
+      5
+    ]
+  ],
+  "plan_without_same_kind": 0
+}
