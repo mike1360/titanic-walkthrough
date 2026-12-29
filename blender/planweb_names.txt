@@ -1,0 +1,519 @@
+# Names of every kind of room on the traced plans, read by planweb.py.
+#
+# KIND | class | name | short names for the plan | one line about it | extra search words
+#
+# class: f first class, s second class, t third class, c crew, m machinery, o stores, p passage, ~ the class of its neighbours
+# A star before the name marks a room worth naming when the whole deck is in view.
+# Short names: tried in order after the name itself, separated by /. A single - means the room is never lettered on the plan.
+# Lines are for a visitor. Keep to what the builders' text, the plates, the two inquiries or common ship's practice support.
+
+# ---- cabins
+F1 | f | First class stateroom, one berth | One berth | For one person: a bedstead, a large sofa, a wardrobe, a dressing table and a wash basin. | single cabin bedroom
+F2 | f | First class stateroom, two berths | Two berths | Two cot beds of brass, mahogany or oak rather than bunks, many of them 4 feet wide. | double cabin bedroom
+F3 | f | First class stateroom, three berths | Three berths | Two bedsteads, and a Pullman berth that folded down from the wall for a third passenger. | cabin bedroom family
+F4 | f | First class stateroom, four berths | Four berths | One of the few first class rooms the plan gives four berths. | cabin bedroom family
+S2 | s | Second class cabin, two berths | Two berths/2 | White enamel walls, mahogany furniture covered in moquette, and linoleum on the floor. | stateroom bedroom
+S3 | s | Second class cabin, three berths | Three berths/3 | White enamel walls, mahogany furniture covered in moquette, and linoleum on the floor. | stateroom bedroom
+S4 | s | Second class cabin, four berths | Four berths/4 | Four people shared a room at most in second class. White enamel walls, mahogany furniture and linoleum. | stateroom bedroom family
+T2 | t | Third class cabin, two berths | Two berths/2 | Two-berth rooms were new for third class, and the builders expected them to be very popular. | steerage stateroom bedroom
+T4 | t | Third class cabin, four berths | Four berths/4 | Upper and lower berths with spring mattresses. Most third class rooms held two people or four. | steerage stateroom bedroom family
+T6 | t | Third class cabin, six berths | Six berths/6 | For a large family, or for people who had not met before they came aboard. | steerage stateroom bedroom family
+T8 | t | Third class cabin, eight berths | Eight berths/8 | For a large family, or for people who had not met before they came aboard. | steerage stateroom bedroom family
+T10 | t | Third class cabin, ten berths | Ten berths/10 | The largest size of third class cabin the builders mention. | steerage stateroom bedroom family
+T16 | t | Third class room, sixteen berths | Sixteen berths/16 | One room for sixteen people, right aft over the screws. | steerage stateroom bedroom
+T-OPENBERTHS | t | *Third class open berths | Open berths | Drawn in 1911 as open berths for 164 people. On Titanic this space was divided into cabins. | steerage dormitory
+F-SITTING | f | Sitting room of a parlour suite | Sitting room | Each of the four parlour suites had a sitting room, two bedrooms, two wardrobe rooms and a private bath. | parlour millionaire
+WARDROBE | f | Wardrobe room | Wardrobe | A small dressing and trunk room belonging to a suite. | closet dressing
+LOBBY | f | Lobby of a suite | Lobby | A private hall joining the bedrooms, bath and wardrobe rooms of a suite. | hall
+BR | ~ | Bath room | Bath | Shared by the cabins near by. The bath steward ran the water at the time you had asked for. | bathroom
+BATHWC | f | Private bath and water closet | Bath | Ten of the three-berth rooms forward on C Deck had a bath room of their own. | bathroom toilet
+WC | ~ | Water closet | W.C. | | toilet bathroom
+STEWARDESS | ~ | Stewardess’s cabin | Stewardess | For one of the women who looked after ladies and children. | crew staff
+STEWARD | c | Steward’s cabin | Steward | Close to the passengers he looked after. | crew staff
+ATTENDANT | c | Lavatory attendant’s room | Attendant | | crew staff
+
+# ---- first class public rooms
+F-ENTBOAT | f | *First class entrance hall | Entrance hall | The top of the Grand Staircase, under the iron and glass dome. | grand staircase foyer
+F-ENTFWD | f | *First class entrance hall, forward | Entrance hall | The Grand Staircase rises here, with three lifts just forward of it. | grand staircase foyer elevator
+F-GRANDFWD | f | *First class entrance hall, forward | Entrance hall | The Grand Staircase, three lifts, and the enquiry office at the side. | grand staircase foyer elevator
+F-ENTAFT | f | *First class entrance hall, aft | Entrance hall | The second Grand Staircase, between the third and fourth funnels. It ran only from A Deck to C Deck. | after grand staircase foyer
+F-ENTRANCE | f | First class entrance | Entrance | Doors in the ship’s side opened here, a few steps from the reception room. | gangway door boarding
+F-STAIR | f | First class staircase | Staircase/Stairs | The Grand Staircase in plainer form, going down towards the baths. | stairs
+F-RECEPTION | f | *First class reception room | Reception room | People met here before dinner. White Jacobean panelling, a dark Axminster carpet, and an Aubusson tapestry facing the stairs. | foyer palm band piano
+F-SALOON | f | *First class dining saloon | Dining saloon | The builders called it by far the largest room afloat: 114 feet long, the full width of the ship, with places for 532. | restaurant dinner
+LOUNGE | f | *First class lounge | Lounge | Louis Quinze carving with details taken from Versailles, a fireplace, and a bookcase that lent out books. | library
+READING | f | *Reading and writing room | Reading room | White Georgian panelling and a great bow window. The builders thought of it as the ladies’ room. | library writing ladies
+SMOKING | f | *First class smoking room | Smoking room | Mahogany inlaid with mother of pearl, painted windows, and a large open fireplace. | bar cards gentlemen
+VERANDAH | f | *Verandah and palm court | Palm court | Cane chairs, green trellis and climbing ivy, with windows large enough to feel out of doors. | cafe garden
+RESTAURANT | f | *À la carte restaurant | Restaurant | French walnut in the Louis Seize style, and a rose carpet. Meals here were paid for apart from the fare. | ritz gatti a la carte
+CAFE | f | *Café Parisien | Café | Titanic’s own: a sunny café like a covered pavement, beside the restaurant. Olympic had nothing like it in 1911. | cafe parisien paris veranda
+RESTRECEPTION | f | *Restaurant reception room | Reception room | Where people waited for their tables, round the foot of the after Grand Staircase. | foyer
+GYMNASIUM | f | *Gymnasium | | Mechanical horses, a camel, cycles and a rowing machine, by eight large windows. | gym exercise fitness mccawley
+SWIMMING | f | *Swimming bath | | A salt water bath 30 feet long and 14 wide, with dressing boxes along the side. | pool swimming pool baths
+COOLING | f | *Turkish bath cooling room | Cooling room | Blue and green tiles, bronze Arab lamps and carved teak, for resting after the heat. | turkish baths
+TEMPERATE | f | Temperate room | Temperate | The first and mildest of the heated rooms. | turkish baths
+HOTROOM | f | Hot room | Hot | The hottest of the dry rooms. | turkish baths
+STEAMROOM | f | Steam room | Steam | | turkish baths sauna
+SHAMPOO | f | Shampooing room | Shampoo | A bather was washed and massaged here by an attendant. | turkish baths massage
+HOTAIRTANKS | m | Hot air tanks | | They supplied the heat for the Turkish baths. | turkish baths
+ELECBATH | f | Electric bath | | A cabinet lined with lamps that warmed the bather all round. | turkish baths light
+DRESSBOX | f | Dressing box | - | One of the row of curtained boxes beside the swimming bath. | changing cubicle
+FOUNTAIN | f | Drinking fountain | - | | water
+TB-CORR | f | Turkish bath passage | Passage | | turkish baths corridor
+TBATTENDANTS | c | Turkish bath attendants’ cabin | Bath attendants | | crew staff
+TBPANTRY | c | Turkish bath pantry | Pantry | |
+SQUASH | f | *Squash racket court | Squash court | Thirty feet by twenty, and two decks high. The gallery for spectators is on F Deck, at its after end. | squash racquet court tennis wright
+SQUASHSTAIR | f | Stairs to the squash court | Stairs | | squash racquet
+BARBER | f | *Barber’s shop, first class | Barber’s shop/Barber | Shaves and haircuts, and a counter of souvenirs. | barber hairdresser hair salon
+CLOAK | f | Cloak room | Cloaks | Coats and hats were left here. | coats
+DARKROOM | f | Cloak room | Cloaks | Drawn in 1911 as a dark room for photographers. On Titanic it was a cloak room. | dark room photography camera
+F-LAV | f | First class lavatory | Lavatory | | toilet wc washroom
+SMOKELAV | f | Smoking room lavatory | Lavatory | | toilet wc washroom
+F-PANTRY | c | First class pantry | Pantry | Stewards made up trays and tea here for the cabins near by. | service kitchen
+F-SERVICE | f | Service room | Service | A stewards’ room for the cabins near by. | pantry
+F-PROM | f | *First class promenade | Promenade | More than 500 feet long on each side. On Titanic the forward part was closed in with windows a few weeks before she sailed. | deck walk
+PROMB | f | *Bridge Deck promenade | Promenade | Drawn in 1911 as a promenade closed in with windows. On Titanic most of it gave way to larger staterooms and the café. | deck walk
+PRIVPROM | f | *Private promenade | | Each of the two best suites had its own stretch of deck, 48 feet long. | veranda deck suite
+F-GANGWAY | f | Gangway lobby | | | boarding entrance
+F-CORR | p | First class passage | Passage | | corridor hallway
+MV-SALOON | f | Maids’ and valets’ saloon | Maids and valets | A dining room for the personal servants of first class passengers. | servants dining
+MV-PANTRY | c | Maids’ and valets’ pantry | Pantry | |
+SALOONBAR | c | Saloon bar | Bar | Wines and spirits for the dining saloon. | drink wine
+BAR | c | Bar | | | drink pantry
+LOUNGEPANTRY | c | Lounge pantry and bar | Lounge pantry/Pantry | It served tea and drinks to the lounge next door. | drink service
+BANDSTAND | f | Restaurant bandstand | Bandstand | The builders describe a raised, partly recessed platform for the band. | music orchestra
+ENQUIRY | f | *Enquiry office | | Passengers handed in their wireless messages here, and asked about anything they needed. | inquiry purser telegram marconigram information desk
+PURSEROFFICE | f | Purser’s office | | Money and jewels could be left in the purser’s safe. | mcelroy safe valuables
+PURSERCABIN | c | Purser’s bedroom | Purser | On Titanic a stewardess had this room, and the purser slept on the starboard side. | mcelroy
+LIFT | f | First class lift | Lift | One of three side by side, running between A Deck and E Deck. | elevator
+
+# ---- second class public rooms
+S-SALOON | s | *Second class dining saloon | Dining saloon | Oak panelling, long tables and revolving chairs, with places for 394. | restaurant dinner
+S-LIBRARY | s | *Second class library | Library | Sycamore panelling, mahogany furniture, silk curtains and a Wilton carpet. | reading lounge books
+S-SMOKE | s | *Second class smoking room | Smoking room | Oak panelling, and oak furniture in plain dark green morocco leather. | bar cards gentlemen
+S-SMOKEBAR | s | Second class smoking room bar | Bar | | drink
+S-SMOKELAV | s | Second class smoking room lavatory | Lavatory | | toilet wc
+S-ENTFWD | s | Second class entrance hall, forward | Entrance hall/Entrance | The forward staircase is panelled in oak and runs through seven decks, with a lift in the middle of it. | stairs elevator foyer
+S-ENTAFT | s | Second class entrance hall, aft | Entrance hall/Entrance | The after staircase is panelled in oak and runs through five decks. | stairs foyer
+S-ENTR | s | Second class entrance | Entrance | Panelled in oak, with a staircase and a lift. | stairs elevator foyer
+S-LIFT | s | Second class lift | Lift | An electric lift for second class was new, and the builders were proud of it. | elevator
+S-PROM | s | *Second class promenade | Promenade | A covered space 84 feet long beside the library, with sliding windows. | deck walk
+S-BARBER | s | Barber’s shop, second class | Barber’s shop/Barber | | barber hairdresser hair salon
+S-LAV | s | Second class lavatory | Lavatory | | toilet wc washroom
+S-BATHLOBBY | s | Lobby to the bath rooms | Lobby | | bathroom
+S-CORR | p | Second class passage | Passage | | corridor hallway
+S-PANTRY | c | Second class pantry | Pantry | A large serving pantry at the forward end of the dining saloon. | service kitchen
+LADYLAVS | s | Ladies’ lavatories | Ladies/Lavatory | | toilet wc washroom women
+
+# ---- third class public rooms
+T-DINING | t | *Third class dining saloon | Dining saloon | White enamel, separate chairs and side lights to the sea. The two halves of it seated 473. | steerage restaurant dinner
+T-GENERAL | t | *Third class general room | General room | Panelled in pine and painted white, with teak benches, chairs and tables. | steerage lounge common room
+T-SMOKE | t | *Third class smoking room | Smoking room | Oak panelling and teak furniture, the same size as the general room beside it. | steerage bar cards
+T-OPENSPACE | t | *Third class open space | Open space | A large covered space with tables and seats, for use in any weather. | steerage deck
+T-ENTRANCE | t | Third class entrance | Entrance | The main third class staircase, right aft. | steerage stairs foyer
+T-STAIRFWD | t | Third class stairs | Stairs | | steerage staircase
+T-STAIRF | t | Third class stairs | Stairs | | steerage staircase
+T-BAR | t | Third class bar | Bar | | steerage drink
+T-LAV | t | Third class lavatory | Lavatory | | steerage toilet wc washroom
+T-CORR | p | Third class passage | Passage | | steerage corridor hallway
+T-PANTRY | c | Third class pantry | Pantry | | steerage service kitchen
+T-GALLEY | c | Third class galley | Galley | It joined the after end of the third class dining saloon. | steerage kitchen
+SURGERY3 | t | Third class surgery | Surgery | | steerage doctor medical
+WAITING3 | t | Third class surgery waiting room | Waiting room | | steerage doctor medical
+
+# ---- open decks and the deck houses
+BOATDECK | p | *Open Boat Deck | Boat Deck | The highest open deck. Officers walked forward, first class amidships, engineers next, and second class aft. | lifeboats promenade outside
+FCSLE | p | *Forecastle deck | Forecastle | Anchors, windlasses and cables, at the very front of the ship. Passengers were not meant to come here. | bow anchor fo’c’sle outside
+POOP | t | *Poop deck | | Open deck for third class passengers, with the docking bridge across it. | stern docking bridge outside
+WELLFWD | t | *Forward well deck | Well deck | Open deck round the forward hatches. Ice from the berg fell here on the night of 14 April 1912. | iceberg outside football
+WELLAFT | t | *After well deck | Well deck | Open deck for third class passengers, with hatches and electric cranes. | outside promenade
+FORECASTLE | c | Under the forecastle | Forecastle | Working space with the engines that raised the anchors. | windlass capstan bow
+OPENPOOP | m | Empty space at the stern | - | Nothing is drawn here in 1911. The steering gear is on the deck above. | counter
+WHEELHOUSE | c | *Wheelhouse | Wheel house | Quartermasters steered from here to the course the officers gave them. | bridge wheel steering navigating
+BRIDGE | c | *Navigating bridge | Bridge | The officer of the watch stood here behind nine large windows, with the telegraphs to the engine room. The wheel was for harbours and coasts. | murdoch smith telegraph wheel steering
+WINGCAB | c | Bridge wing cab | Cab | A small shelter at the ship’s side, where an officer could look along the whole length of the hull. | bridge wing
+ROOFLOUNGE | p | Raised roof of the first class lounge | Roof of the lounge | The lounge below is taller than the rooms round it, so its roof stands above the Boat Deck. | skylight
+ROOFSMOKE | p | Raised roof of the first class smoking room | Roof of the smoking room | The smoking room below is taller than the rooms round it, so its roof stands above the Boat Deck. | skylight
+COMPASS | c | Standard compass platform | Compass platform/Compass | The ship’s main compass stood up here, 12 feet clear of the ironwork, so that the steel would pull at it less. | navigation
+LIFEBOAT | p | Lifeboat | | A wooden boat 30 feet long, built to hold 65 people. Odd numbers hung to starboard, even numbers to port. | titanic boats davits
+CUTTER | p | Emergency cutter | | One of two smaller boats, built to hold 40 people. At sea they hung outside the rail, ready if someone fell overboard. | emergency cutter boats davits
+COLLAPSIBLE | p | Collapsible boat | | An Engelhardt boat with folding canvas sides, built to hold 47 people. A and B were on the roof of the officers’ rooms. | engelhardt raft boats
+FUNNEL | m | Funnel | | | chimney smoke stack
+CHARTROOM | c | Chart room | | The two master clocks were here. They set every electric clock in the ship. | bridge navigation maps clock
+NAVROOM | c | Navigating room | | | bridge navigation maps
+CAPTSITTING | c | *Captain’s sitting room | | Captain Smith’s own rooms were a few steps from the bridge. | smith
+CAPTBED | c | Captain’s bedroom | | | smith
+CAPTBATH | c | Captain’s bath room | Bath | | smith bathroom
+OFFICER | c | Officer’s cabin | Officer | | lightoller murdoch boxhall bridge
+OFFSMOKE | c | Officers’ smoking room | Smoking room | | mess lounge
+OFFMESS | c | Officers’ mess | Mess | The deck officers took their meals here, by the third funnel. | dining
+OFFPANTRY | c | Officers’ pantry | Pantry | A small electric lift brought food up to it. | service
+OFFLAV | c | Officers’ lavatory | Lavatory | | toilet bathroom
+OFFCORR | p | Officers’ passage | Passage | | corridor
+PILOT | c | Pilot’s cabin | Pilot | For the harbour pilot who took her in and out of port. | bridge
+MARCONIROOM | c | *Marconi room | Marconi | The wireless room. Jack Phillips and Harold Bride sent the distress calls from here. | wireless radio telegraph sos cqd phillips bride
+SILENTROOM | c | Marconi silent room | Silent room | A sound-proof room beside the operators, for part of the wireless apparatus. | wireless radio telegraph transmitter
+MARCONIBED | c | Marconi operators’ bedroom | Operators | The two operators took turns, one sleeping while the other worked. | wireless radio telegraph phillips bride
+LIFTGEAR | m | Lift machinery | Lift gear | The electric motors for the three first class lifts. | elevator winding
+TANKROOM | m | Tank room | Tanks | | water
+DOME | f | Dome over the after staircase | Dome | Iron and glass, letting daylight down the after Grand Staircase. | skylight cupola
+DECKCHAIRS | o | Deck chair store | Deck chairs | | chairs steamer
+GALLEYSTORE | o | Galley store | Store | | kitchen
+VESTIBULE | p | Vestibule | - | A small lobby with a door on each side, to keep the wind out. | porch entrance
+
+# ---- crew
+SCOTLANDROAD | p | *Scotland Road, the long working passage | Scotland Road | The crew’s main street, running nearly the whole length of the ship. They named it after a road in Liverpool. | working alleyway corridor burma road
+CREWCORR | p | Crew’s passage | Passage | | corridor
+E-CORR | p | Engineers’ passage | Passage | | corridor
+SEAMEN44 | c | Seamen’s quarters, 44 men | Seamen | One large room of berths for the deck crew. | sailors crew dormitory
+SEAMENWASH | c | Seamen’s wash place | Wash place | | sailors crew
+SEAMENWC | c | Seamen’s water closets | W.C.s | | sailors crew toilet
+SEAMESS | c | Seamen’s mess | | | sailors crew dining
+FIREMEN54 | c | Firemen’s quarters, 54 men | Firemen | Two rooms like this, side by side, held 108 of the men who fired the boilers. | stokers crew dormitory
+FIREMEN53 | c | Firemen’s quarters, 53 men | Firemen | | stokers crew dormitory
+FIREMEN15 | c | Leading firemen’s quarters, 15 men | Leading firemen | | stokers crew dormitory
+FIREMENWASH | c | Firemen’s wash place | Wash place | | stokers crew
+FIREMENWC | c | Firemen’s water closets | W.C.s | | stokers crew toilet
+FIREMESS | c | Firemen’s mess | | | stokers crew dining
+FIREMENPASS | p | *Firemen’s passage and pipe tunnel | Firemen’s passage | From the foot of their spiral stairs the firemen walked aft through the holds to the boilers. | stokers crew tunnel
+SPIRALFWD | c | Firemen’s spiral stairs | Spiral stairs | Two winding stairs took the firemen from their quarters down to the tunnel. | stokers crew staircase
+GREASERS30 | c | Greasers’ quarters, 30 men | Greasers | The greasers kept the engines oiled. | crew dormitory
+GREASERS4 | c | Leading greasers’ cabin, four men | Greasers | | crew
+GREASERMESS | c | Greasers’ mess | | | crew dining
+TRIMMERS24 | c | Trimmers’ quarters, 24 men | Trimmers | Trimmers wheeled the coal from the bunkers to the firemen. | stokers crew dormitory
+CREWGALLEY | c | Crew’s galley | | Meals for the seamen and firemen were cooked here, under the forecastle. | kitchen
+HOSPITAL | c | Hospital | | | sick medical doctor ward
+SURGERYCREW | c | Crew’s surgery | Surgery | | doctor medical
+DECKMEN | c | Two deckmen’s cabin | Deckmen | | crew
+LAMPTRIM | c | Lamp trimmer and storekeeper | Lamp trimmer | | crew hemming
+LAMPROOM | o | Lamp room | Lamps | The oil lamps were filled, trimmed and kept here. | hemming
+CARPENTER | c | Carpenter’s shop | Carpenter | | joiner workshop
+CARPJOINER | c | Carpenter and joiner’s cabin | Carpenter | | crew
+BOSUNMATE | c | Boatswain’s mate’s cabin | Bosun’s mate | | bosun crew
+QUARTERMASTERS6 | c | Quartermasters’ cabin, six men | Quartermasters | They steered the ship, two hours at a time. | hichens helmsman crew
+MASTERATARMS | c | Masters-at-arms’ cabin | Master-at-arms | The ship’s police. | police crew
+POLAV | c | Petty officers’ lavatory | Lavatory | | toilet
+STEWARDS4 | c | Stewards’ cabin, four men | Stewards | | crew staff
+STEWARDS8 | c | Stewards’ cabin, eight men | Stewards | | crew staff
+STEWARDS16 | c | Second class stewards’ quarters, 16 men | Stewards | | crew staff dormitory
+STEWARDS20 | c | Assistant stewards’ quarters, 20 men | Stewards | | crew staff dormitory
+STEWARDS24 | c | First class stewards’ quarters, 24 men | Stewards | | crew staff dormitory
+STEWARDS34 | c | Third class stewards’ quarters, 34 men | Stewards | | crew staff dormitory
+STEWARDS42 | c | Stewards’ quarters, 42 men | Stewards | | crew staff dormitory
+STEWARD3C | c | Third class steward’s cabin | Steward | | crew staff
+ASSTSTEWARD | c | Assistant steward’s cabin | Steward | | crew staff
+STEWLAV | c | Stewards’ lavatory | Lavatory | | crew toilet
+STEWOFFICE | c | Steward’s office | | |
+WAITERS16 | c | Restaurant waiters’ quarters, 16 men | Waiters | The restaurant was run as a business of its own, with its own staff. | crew staff dormitory
+WAITERS28 | c | Saloon waiters’ quarters, 28 men | Waiters | | crew staff dormitory
+WAITERS38 | c | Saloon waiters’ quarters, 38 men | Waiters | | crew staff dormitory
+WAITLAV | c | Waiters’ lavatory | Lavatory | | toilet
+HEADWAITER | c | Head waiter’s cabin | Head waiter | Quarters of the restaurant’s own staff. | crew staff
+BARMEN | c | Barmen’s cabin | Barmen | | crew staff
+STOREMEN | c | Storemen’s cabin | Storemen | The plan letters this one ‘S & R men’. | crew staff
+STOREKEEPER | c | Chief storekeeper’s cabin | Storekeeper | | crew staff
+SORTER | c | Cabin marked ‘2 sorter’ | Sorters | The lettering on the 1911 plan is hard to read here. | crew
+PLATEWASHERS20 | c | Plate washers’ quarters, 20 men | Plate washers | | crew staff dormitory
+COOKS4 | c | Cooks’ cabin, four men | Cooks | | crew staff
+COOKS6 | c | Cooks’ cabin, six men | Cooks | | crew staff
+COOKS12 | c | Cooks’ quarters, 12 men | Cooks | | crew staff dormitory
+COOKS15 | c | Cooks’ quarters, 15 men | Cooks | | crew staff dormitory
+BAKERS8 | c | Bakers’ cabin, eight men | Bakers | | joughin crew staff
+BUTCHERS6 | c | Butchers’ cabin, six men | Butchers | | crew staff
+BAKER2CHEF | c | Baker and second chef’s cabin | Baker and chef | | joughin crew staff
+CHEF | c | Chef’s cabin | Chef | | crew staff
+MUSICIANS | c | Musicians’ cabin | Musicians | The 1911 plan gives this room to five of the ship’s band. | hartley band orchestra
+MAILCLERKS | c | Mail clerks’ cabin | Mail clerks | The post office staff slept close to their work. | postal gwinn march
+MARCOOPSALOON | c | Postal clerks’ and Marconi operators’ saloon | Clerks’ saloon | They ate here, apart from the crew and the passengers. | wireless mail dining
+PURSERCLERKS | c | Purser’s clerks’ cabin | Clerks | | crew staff
+ASSTPURSER | c | Assistant purser | | | barker crew
+DOCTOR | c | Surgeon’s cabin | Surgeon | Dr William O’Loughlin was the ship’s surgeon. | doctor o'loughlin medical
+ASSTDOCTOR | c | Assistant surgeon’s cabin | Asst surgeon | Dr John Simpson was the assistant surgeon. | doctor simpson medical
+SURGERY | c | Surgery | | The surgeon saw first and second class passengers here. | doctor medical
+MANAGER | c | Restaurant manager’s cabin | Manager | Luigi Gatti ran the restaurant. | gatti
+ENG2 | c | Engineers’ cabin | Engineers | The engineers lived beside the engine casing, one deck above the machinery. | crew bell
+CHIEFENG | c | Chief engineer’s cabin | Chief engineer | Joseph Bell was chief engineer. A telephone joined this room to the engine room. | bell
+CHIEFENGLAV | c | Chief engineer’s lavatory | Lavatory | | bell toilet
+E-LAV | c | Engineers’ lavatory | Lavatory | | toilet
+ENGMESS | c | Engineers’ mess | | | dining
+ENGPANTRY | c | Engineers’ pantry | Pantry | |
+ENGOFFICE | c | Engineers’ office | Office | |
+CELLLAV | t | Small lavatories | - | The lettering on the 1911 plan is hard to read here. | toilet
+
+# ---- kitchens and stores on the working decks
+GALLEY | c | *First and second class galley | Galley | Two great ranges with a frontage of 96 feet, and 19 ovens, cooked for both dining saloons. | kitchen
+GALLEYPASS | p | Galley passage | Passage | | kitchen corridor
+SERVEPASS | c | *First class pantry serving passage | Pantry | Plates came past here on their way from the galley to the dining saloon. | service kitchen
+RESTPANTRY | c | Restaurant pantry | Pantry | | kitchen
+RESTSCULLERY | c | Restaurant scullery and galley | Restaurant galley | The restaurant had a kitchen of its own, joined to the main galley by a spiral stair. | kitchen
+SCULLERY | c | Scullery | | Pans and dishes were washed here. | kitchen washing
+LARDER | o | Larder | | | kitchen food
+LARDERSMALL | o | Small cold larder | - | | kitchen food
+PANTRYSMALL | c | Small pantry | Pantry | | kitchen
+VEGPREP | c | Vegetable preparing room | Vegetables | Fitted with machines for peeling potatoes and slicing. | kitchen
+BAKEHOUSE | c | Bakehouse | | Electric dough mixers and water-tube ovens turned out Vienna bread. | bakery bread
+BAKER | c | Baker’s shop | Baker | | bakery bread joughin
+BAKERY | c | Third class bakery | Bakery | | bread steerage
+BREAD | o | Bread room | Bread | | bakery
+BUTCHER | c | Butcher’s shop | Butcher | | meat
+CHEFOFFICE | c | Chef’s office | Chef | | kitchen
+SALADS | c | Salad room | Salads | | kitchen
+CHINA | o | China room | China | | crockery plates
+GLASS | o | Glass room | Glass | | crockery
+SILVER | o | Silver room | Silver | The ship carried about 10,000 pieces of silver plate. | cutlery
+PLATE | o | Plate room | Plate | The ship carried about 10,000 pieces of silver plate. | cutlery silver
+KNIVES | c | Knife room | Knives | Knives were cleaned here by machine. | cutlery
+COLDSTORE | o | Cold larder | Cold | | refrigerator
+COOLROOM | o | Cold larder | Cold | | refrigerator
+HOIST | o | Stores hoist | Hoist | It brought food up from the store rooms, more than 33 feet below. | lift elevator
+COAL | o | Coal for the galley | Coal | The ranges burned coal, so the kitchens had bunkers of their own. | fuel
+PRINTER | c | Printer’s room | Printer | Menus were printed on board. | press newspaper bulletin
+POTATOES | o | Potato store | Potatoes | | vegetables
+POTATOWASH | c | Potato washing place | Potato washing | | vegetables
+STOREENTRY | p | Stores entrance | Stores entry | Provisions came aboard here. | loading
+STOREPASS | p | Stores passage | Passage | | corridor
+STORE | o | Store | | |
+DKSTORE | o | Deck store | Store | |
+GALSTORE | o | Galley store | Store | |
+STOREFWD | o | Store in the bow | Store | |
+ELECSTORE | o | Electrical store | Electric store | | lamps
+FANSTORE | o | Fan store | - | |
+LINEN | o | Linen room | Linen | Clean sheets, towels and table linen. | laundry
+LINENDRY | o | Linen drying room | Linen drying | | laundry
+LINENCORR | p | Linen room passage | Passage | | laundry corridor
+SOILEDLINEN | o | Soiled linen room | Soiled linen | There was no laundry on board. Linen was washed ashore. | laundry
+DRYROOM | c | Drying room | Drying | Wet clothes were hung here in the warmth of the boiler casing. | clothes
+DOCTORS | c | Room marked ‘D.R.’ | - | Most likely a drying room, in the warmth of the casing. The 1911 plan gives only the letters. | drying
+CLOSETS3 | s | Room marked ‘3 L’ | - | Beside the second class lavatories. The lettering on the 1911 plan is hard to read. | toilet closet
+LOCKER | ~ | Locker | - | |
+WINEROOM | o | Restaurant wine room | Wine | | drink cellar
+
+# ---- hospitals on D Deck
+HOSPITALINF | ~ | Isolation hospital | Isolation | Kept apart for infectious cases. | hospital sick medical infectious
+HOSPITALCORR | p | Hospital passage | Passage | | corridor
+ATTENDANTH | c | Hospital attendant’s room | Attendant | | nurse medical
+
+# ---- machinery
+BOILERROOM1 | m | *Boiler room 1 | | Five single-ended boilers, meant for steam in harbour as much as at sea. | stokehold furnace boilers
+BOILERROOM2 | m | *Boiler room 2 | | Five double-ended boilers. Each had six furnaces, three at either end. | stokehold furnace boilers
+BOILERROOM3 | m | *Boiler room 3 | | Five double-ended boilers. Each had six furnaces, three at either end. | stokehold furnace boilers
+BOILERROOM4 | m | *Boiler room 4 | | Five double-ended boilers. Each had six furnaces, three at either end. | stokehold furnace boilers
+BOILERROOM5 | m | *Boiler room 5 | | Five double-ended boilers. Water came in at its forward end on the night of 14 April 1912. | stokehold furnace boilers
+BOILERROOM6 | m | *Boiler room 6 | | Four double-ended boilers. The iceberg opened this room to the sea on the night of 14 April 1912. | stokehold furnace boilers
+BOILERUPPER | m | *Upper part of a boiler room | Boiler room | The boilers were nearly 16 feet across, so the rooms stand open from the tank top past this deck. | stokehold furnace boilers
+ENGINEROOM | m | *Reciprocating engine room | Engine room | Two four-cylinder engines of about 15,000 horse power each drove the outer screws. | engines
+ENGINEUPPER | m | *Upper part of the engine room | Engine room | The engines rose through several decks. | engines
+TURBINEROOM | m | *Turbine engine room | Turbine room | A Parsons turbine of 16,000 horse power, driven by steam the other engines had finished with, turned the centre screw. | engines parsons
+TURBINEUPPER | m | *Upper part of the turbine room | Turbine room | | engines parsons
+DYNAMOROOM | m | *Electric engine room | Dynamos | Four 400 kilowatt dynamos made the ship’s electric light and power. | dynamo generator electricity power
+DYNAMOUPPER | m | Space over the dynamos | | | generator electricity
+SWITCHBOARD | m | Switchboard gallery | Switchboard | The main switchboard for the whole ship stood on this gallery above the dynamos. | electricity power
+DYNAMO | m | Emergency dynamo room | Emergency dynamos | Two small dynamos, well above the water line, for lighting if the main ones failed. | generator electricity
+TUNNEL | m | Shaft tunnel | | The propeller shafts ran aft through here, and a man could walk beside them. | propeller screw
+STEERING | m | *Steering gear room | Steering gear | Two steam engines, one working and one ready to take over, turned the rudder. | rudder quadrant
+WORKSHOP | m | *Engineers’ workshop | Workshop | Lathes and other machine tools for repairs at sea. | tools
+ENGSTORE | o | Engineers’ store | | |
+OILTANKS | m | Engine oil tanks | Oil tanks | | lubricating
+ENGTANKS | m | Engineers’ tanks | Tanks | | water
+FANTANK | m | Fan and tank | - | | ventilation
+BRINE | m | Brine tank room | Brine tanks | Cold brine was pumped round pipes in the store rooms to chill them. | refrigerating
+BRINEPUMP | m | Brine pump room | Brine pumps | | refrigerating
+CO2ROOM | m | Refrigerating plant, evaporators | Evaporators | Part of the carbonic acid plant that kept the food stores cold. | co2 refrigerating
+CASING | m | Casing | | A steel shaft through the decks for smoke, air and light. | funnel uptake
+CASINGLINING | m | Air space round the casing | - | | funnel
+ENGCASING | m | Turbine engine casing | Turbine casing | | funnel
+FAN | m | Fan room | Fan | Electric fans drove fresh air down to the rooms and stokeholds. | ventilation
+TRUNK | m | Air trunk | Trunk/- | A shaft carrying air between the decks. | ventilation
+VENT | m | Ventilator | - | | ventilation air
+AIRSHAFT | m | Narrow air space | - | The 1911 plan leaves these strips between the cabins without a name. | ventilation expansion joint
+LIGHTAIR | m | Light and air shaft | - | It let daylight and air down to the rooms below. | ventilation skylight
+LAVSMALL | m | Light and air shaft | - | It let daylight and air down to the rooms below. | ventilation skylight
+RESTGALLEYLAV | m | Light and air shaft to the galley | Light and air | It let daylight and air down to the main galley on D Deck. | ventilation skylight
+PIPE | m | Pipe casing | - | |
+OPENING | m | Deck gear | - | Winches, ladders and ventilators drawn on the open deck. | winch
+SPIRAL | c | Galley spiral stair | - | A winding stair inside the casing, joining the restaurant galley to the main galley below. | staircase
+STAFFSTAIR | c | Stewards’ stairs | Stairs | | staircase
+STAIRWELL | ~ | Stairs | - | | staircase
+LANDING | m | Light and air shaft | - | | ventilation
+CRANE | m | Electric crane | - | For baggage, mails and cargo. | cargo
+CRANESTEP | p | Steps to the well deck | - | | ladder
+HATCH | o | Cargo hatch | Hatch | | hold
+ASHPLACE | m | Ash place | | In port, ashes from the stokeholds were hoisted up here. | cinders
+ASHEJECTOR | m | Ash ejector | - | At sea, ash was mixed with water and thrown clear of the ship’s side by pumps. | cinders
+DISCHARGE | m | Discharge recess | - | Cooling water from the condensers left the ship here. | condenser
+WTDOOR | m | Watertight door lobby | - | Between boiler room 6 and the firemen’s passage. | bulkhead
+VOID | m | Empty space | - | | cofferdam void
+
+# ---- food stores, mails and cargo
+COLDPASS | p | Cold stores passage | Passage | | refrigerator corridor
+COLDBEEF | o | Beef store | Beef | Her list of stores gives 75,000 pounds of fresh meat. | cold refrigerator meat
+COLDMUTTON | o | Mutton store | Mutton | Each kind of food had its own cold room, kept at its own temperature. | cold refrigerator meat
+COLDPOULTRY | o | Poultry and game store | Poultry | Her list of stores gives 25,000 pounds of poultry and game. | cold refrigerator meat
+COLDMEAT | o | Meat and poultry store | Meat | Each kind of food had its own cold room, kept at its own temperature. | cold refrigerator
+COLDBACON | o | Bacon store | Bacon | Each kind of food had its own cold room, kept at its own temperature. | cold refrigerator ham cheese
+COLDFISH | o | Fish store | Fish | Her list of stores gives 11,000 pounds of fresh fish. | cold refrigerator
+COLDEGGS | o | Egg store | Eggs | Her list of stores gives 40,000 fresh eggs. | cold refrigerator
+COLDMILK | o | Milk and butter store | Milk | Each kind of food had its own cold room, kept at its own temperature. | cold refrigerator dairy
+COLDFRUIT | o | Fruit store | Fruit | Her list of stores gives 36,000 oranges. | cold refrigerator
+COLDFLOWERS | o | Fruit and flower store | Fruit and flowers/Flowers | Flowers for the tables were kept cold until they were wanted. | cold refrigerator
+VEGETABLE | o | Vegetable store | Vegetables | | cold food
+POTATOSTORE | o | Potato and egg store | Potatoes | Her list of stores gives 40 tons of potatoes. | food
+THAWING | o | Thawing room | Thawing | Frozen meat was brought back slowly here before it went to the butcher. | cold
+ICE | o | Ice store | Ice | | cold
+ICECREAM | o | Ice cream store | Ice cream | | cold
+ICEMAKING | m | Ice making machine | Ice machine | | cold
+FLOUR | o | Flour store | Flour | | bakery
+BULKSTORE | o | Bulk store | Bulk store | | food
+GROCERY | o | Grocery store | Grocery | | food
+FRUITVEG | o | Fruit and vegetable store | Fruit and vegetables/Fruit | | food
+MINERALWATER | o | Mineral water store | Mineral water | | drink
+WINESPIRITS | o | Wine and spirit store | Wines and spirits/Wine | | drink cellar
+CHAMPAGNE | o | Champagne store | Champagne | | drink wine
+EMPTIES | o | Store for empties | Empties | | bottles
+STEWSTORES | o | Steward’s stores | | |
+COLDCARGO | o | Refrigerated cargo | Cold cargo | Chilled holds for meat and other perishable cargo. | hold
+PAINTSTORE | o | Paint store | Paint | |
+POSTOFFICE | c | *Post office | | Five clerks sorted the mails on the voyage. RMS stands for Royal Mail Ship. | mail sorting rms postal
+REGLETTERS | c | Registered letters room | Registered letters | | mail post postal
+MAILROOM | o | *Mail room | | Mail bags were stored here, below the post office. Water was in this room within minutes of the collision. | post postal rms
+F-BAGGAGE | o | First class baggage room | Baggage | | luggage trunks
+BAGGAGE | o | *First and second class baggage room | Baggage | | luggage trunks
+SPECIE | o | Specie room | Specie | A strong room for coin and bullion. | gold vault money
+CARGO | o | Cargo hold | Cargo | | hold freight
+COALBUNKER | m | Coal bunker | Coal | Bunkers ran across the ship at each end of the boiler rooms. | fuel
+FWTANK | m | Fresh water tank | Fresh water | | drinking
+PEAKTANK | m | Peak tank | | Water ballast at the very end of the ship. | ballast
+CHAIN | m | Chain locker | Chains | The anchor cables lay in here when they were hauled in. | anchor
+BLANK43 | ~ | Room with no name | - | The 1911 plan leaves this one without a name. | blank
+
+# ---- kinds that came with the corrected B Deck
+MAIDSROOM | f | Maid’s room | Maid | For a personal servant travelling with a first class family. | servant
+RESTRECEP | f | *Restaurant reception room | Reception room | Where people waited for their tables, round the foot of the after Grand Staircase. | foyer after staircase
+COATS | p | Way to the restaurant, with a recess for coats | Coats | | cloak passage
+RESTGALLEY | c | Restaurant galley and scullery | Restaurant galley/Galley | The restaurant had a kitchen of its own, joined to the main galley by a spiral stair. | kitchen
+CONFECTIONERY | c | Restaurant confectioner | Confectioner | | kitchen pastry
+FISH | o | Restaurant fish larder | Fish | | kitchen cold
+FRUIT | o | Restaurant fruit and flower store | Fruit and flowers/Fruit | | kitchen
+CHEFLARDER | o | Chef’s larder | Larder | | kitchen
+RESTCORR | p | Restaurant service passage | Passage | | corridor
+RESTOFFICE | c | Restaurant manager’s office | Office | Luigi Gatti ran the restaurant as a business of his own. | gatti
+
+# ---- rooms that need a name of their own. @ deck kind x y picks the room of that kind standing at that point, @ deck kind y from to picks by place along the ship.
+# Fields left empty keep what the kind has. These are readings of the 1911 plates, by place, so they still hold when the plans are traced again.
+@BOAT F2 -18 9 | | Stateroom Z | Z | Titanic had six staterooms on the Boat Deck, lettered T to Z. Olympic had none here in 1911. | boat deck cabin
+@BOAT F2 -19 20 | | Stateroom Y | Y | Titanic had six staterooms on the Boat Deck, lettered T to Z. Olympic had none here in 1911. | boat deck cabin
+@BOAT F2 -17 36 | | Stateroom X | X | Titanic had six staterooms on the Boat Deck, lettered T to Z. Olympic had none here in 1911. | boat deck cabin
+@BOAT F2 17 8 | | Stateroom W | W | Titanic had six staterooms on the Boat Deck, lettered T to Z. Olympic had none here in 1911. | boat deck cabin
+@BOAT F2 17 16 | | Stateroom U | U | Titanic had six staterooms on the Boat Deck, lettered T to Z. Olympic had none here in 1911. | boat deck cabin
+@BOAT F2 17 24 | | Stateroom T | T | Titanic had six staterooms on the Boat Deck, lettered T to Z. Olympic had none here in 1911. | boat deck cabin
+@BOAT OFFICER -17 43 | | Sixth officer’s cabin | Sixth officer
+@BOAT OFFICER -17 53 | | Fifth officer’s cabin | Fifth officer
+@BOAT OFFICER -17 62 | | Third officer’s cabin | Third officer
+@BOAT OFFICER -17 72 | | Second officer’s cabin | Second officer
+@BOAT OFFICER -17 82 | | First officer’s cabin | First officer
+@BOAT OFFICER -17 93 | | Chief officer’s cabin | Chief officer
+@BOAT OFFICER 17 56 | | Fourth officer’s cabin | Fourth officer
+@BOAT CAPTBATH 17 63 | | Captain’s bath room | Bath
+@BOAT LOCKER 1 39 | | Officers’ oilskin locker | Oilskins
+@BOAT OFFLAV 1 33 | | Officers’ bath room | Bath
+@BOAT STEWARD 7 36 | | Officers’ stewards’ cabin | Stewards | For the men who looked after the officers.
+@BOAT OFFPANTRY 14 -184 | | Pantry of the officers’ mess | Pantry
+@BOAT LOCKER y -170 -160 | p | Head of a companion stair | -
+@BOAT LOCKER y -360 -355 | m | Air trunk by the stairs | -
+@A LOCKER y -369 -357 | p | Ladder way | -
+@A SMOKING y -400 -200 | | *First class smoking room | Smoking room | Mahogany inlaid with mother of pearl, painted windows, and an open fireplace with Norman Wilkinson’s painting of Plymouth Harbour above it.
+@A BAR 0 -330 | | Bar of the smoking room and palm court | Bar | It stood between the two palm courts, with the smoking room in front of it.
+@C HOSPITAL y 180 200 | | Crew’s hospital | Hospital
+@C STEWARDESS 17 -296 | c | Stewardess’s cabin | Stewardess
+@C HATCH y -399 -388 | | Hatch beside the second class library | Hatch
+@D HATCH y -398 -387 | | Hatch beside the second class saloon | Hatch
+@E HATCH y -396 -384 | | Hatch | Hatch
+@F HATCH y -396 -384 | | Hatch | Hatch
+@G HATCH y -396 -384 | | Hatch to the cold stores | Hatch
+@* HATCH y 205 400 | | No. 1 cargo hatch | No. 1 hatch/Hatch
+@* HATCH y 165 205 | | No. 2 cargo hatch | No. 2 hatch/Hatch
+@* HATCH y 125 165 | | No. 3 hatch, to the bunkers | No. 3 hatch/Hatch
+@* HATCH y -457 -420 | | No. 5 cargo hatch | No. 5 hatch/Hatch
+@* HATCH y -500 -457 | | No. 6 cargo hatch | No. 6 hatch/Hatch
+@BOAT,A,B,C,D,E CASING y 30 110 | | Casing of the first funnel | First funnel | Smoke from boiler rooms 5 and 6 went up through every deck to the first funnel.
+@BOAT,A,B,C,D,E CASING y -100 -20 | | Casing of the second funnel | Second funnel | Smoke from boiler rooms 3 and 4 went up through every deck to the second funnel.
+@BOAT,A,B,C,D,E CASING y -195 -130 | | Casing of the third funnel | Third funnel | Smoke from boiler rooms 1 and 2 went up through every deck to the third funnel.
+@BOAT,A,B,C,D,E CASING y -262 -195 | | Engine casing | | A shaft above the reciprocating engines, with a skylight at the top.
+@BOAT,A,B,C,D,E CASING y -330 -262 | | Casing of the fourth funnel | Fourth funnel | The fourth funnel carried no boiler smoke. It aired the turbine room, and the galley chimney was built into it.
+@F CASING y 63 110 | | Casing over boiler room 6 | Casing
+@F CASING y 0 63 | | Casing over boiler room 5 | Casing
+@F CASING y -50 0 | | Casing over boiler room 4 | Casing
+@F CASING y -120 -50 | | Casing over boiler room 3 | Casing
+@F CASING y -170 -120 | | Casing over boiler room 2 | Casing
+@F CASING y -200 -170 | | Casing over boiler room 1 | Casing
+@F CASING y -272 -200 | | Casing over the reciprocating engines | Engine casing/Casing
+@F CASING y -340 -272 | | Casing over the turbine engine | Turbine casing/Casing
+@G CASING y 63 110 | | Upper part of boiler room 6 | Boiler room 6
+@G CASING y 0 63 | | Upper part of boiler room 5 | Boiler room 5
+@G CASING y -50 0 | | Upper part of boiler room 4 | Boiler room 4
+@G CASING y -120 -50 | | Upper part of boiler room 3 | Boiler room 3
+@G CASING y -170 -120 | | Upper part of boiler room 2 | Boiler room 2
+@G CASING y -202 -170 | | Upper part of boiler room 1 | Boiler room 1
+@G CASING y -272 -202 | | Upper part of the engine room | Engine room
+@G CASING y -340 -272 | | Upper part of the turbine room | Turbine room
+@O BOILERUPPER y 63 110 | | *Upper part of boiler room 6 | Boiler room 6
+@O BOILERUPPER y 0 63 | | *Upper part of boiler room 5 | Boiler room 5
+@O BOILERUPPER y -50 0 | | *Upper part of boiler room 4 | Boiler room 4
+@O BOILERUPPER y -120 -50 | | *Upper part of boiler room 3 | Boiler room 3
+@O BOILERUPPER y -170 -120 | | *Upper part of boiler room 2 | Boiler room 2
+@O BOILERUPPER y -210 -170 | | *Upper part of boiler room 1 | Boiler room 1
+@D SCULLERY -37 -234 | | First class pantry scullery | Scullery
+@D SCULLERY 37 -254 | | First class galley scullery | Scullery
+@D COAL -31 -269 | | Coke for the galley | Coke
+@D CHINA 14 -295 | | Second class china room | China
+@D GLASS 14 -284 | | Second class glass room | Glass
+@D CHINA 13 -224 | | First class china room | China
+@D GLASS 41 -224 | | First class glass room | Glass
+@D BAR -20 -316 | | Bar of the second class pantry | Bar
+@E ASSTPURSER 6 -400 | | Assistant purser’s cabin | Assistant purser
+@E ASSTPURSER -6 -400 | | Assistant purser’s office | Office
+@E STEWARD 14 -336 | | Two stewards’ cabin | Stewards
+@E STEWARD -41 -219 | | Two stewardesses’ cabin | Stewardesses
+@E CHEF -40 -301 | | Restaurant chef’s cabin | Chef
+@E STEWARDS4 -10 -200 | | Storekeepers’ cabin, four men | Storekeepers
+@E STEWARDS4 -1 -200 | | Engineers’ stewards’ cabin | Stewards
+@E STEWARDS8 -35 -185 | | Storekeepers’ cabin, eight men | Storekeepers
+@E STEWARDS8 -35 -178 | | Assistant stewards’ cabin, eight men | Stewards
+@E LOCKER 18 -444 | | Room marked ‘In St’ | - | The 1911 plan gives only these letters. Perhaps a store for instruments.
+@E LOCKER 7 -392 | | Service room | -
+@E LOCKER 6 -323 | | Service room | -
+@E LOCKER 30 -199 | | Service room | -
+@E MUSICIANS 30 -444 | | Musicians’ cabin | Musicians | The 1911 plan gives five of the band this room on the starboard side, with a smaller one beside it for the instruments.
+@F ENG2 -41 -261 | | Junior second engineer’s cabin | Second engineer
+@F ENG2 -40 -253 | | Third engineer’s cabin | Third engineer
+@F ENG2 -37 -244 | | Cabins of two fourth engineers and three electricians | Engineers
+@F ENG2 -41 -232 | | Two assistant fourth engineers’ cabin | Engineers
+@F ENG2 -32 -230 | | Two assistant engineers’ cabin | Engineers
+@F ENG2 -41 -220 | | Two fifth engineers’ cabin | Engineers
+@F ENG2 -32 -222 | | Two sixth engineers’ cabin | Engineers
+@F ENG2 -40 -211 | | Squash racket professional’s cabin | Squash professional | The plan letters it ‘2 Sq Rx’. Frederick Wright was the professional who looked after the court. | wright squash
+@F ENG2 -30 -210 | | Two assistant electricians’ cabin | Electricians
+@F ENG2 38 -258 | | Assistant second and third engineers’ cabin | Engineers
+@F ENG2 33 -258 | | Two engineers’ cabin | Engineers
+@F ENG2 38 -246 | | Cabins of three engineers’ writers and a third engineer | Engineers
+@F ENG2 34 -235 | | Two assistant second engineers’ cabin | Engineers
+@F ENG2 41 -235 | | Senior second engineer’s cabin | Second engineer
+@F ENG2 33 -221 | | Two assistant third engineers’ cabin | Engineers
+@F DRESSBOX y 14.5 23.4 | | Shower bath | -
+@G COLDBACON -5 -382 | | Bacon, ham and cheese store | Bacon and cheese
+@G COLDPOULTRY y -400 -300 | | Poultry and game store | Poultry
+@O CARGO y 169 221 | | Cargo hold, forward | Cargo | The builders meant motor cars to travel in one of the forward holds. | motor car renault automobile
+@O CARGO y -505 -449 | | Cargo hold, aft | Cargo
+@T CARGO y 117 163 | | No. 3 hold | | Marked for cargo or spare coal.
+@T CARGO y 163 221 | | No. 2 hold
+@T CARGO y 221 270 | | No. 1 hold
+@T TUNNEL 0 -420 | | Shaft tunnel, centre screw | Tunnel
+@T TUNNEL 0 -470 | | Shaft tunnel, centre screw | Tunnel
+@T TUNNEL -15 -420 | | Shaft tunnel, port screw | Tunnel
+@T TUNNEL 17 -420 | | Shaft tunnel, starboard screw | Tunnel
+
+# ---- who had which room. Each is in the witness's own evidence to the American inquiry, or (C-51, C-55, B-51) in every list of the staterooms since.
+= B-52 | ‘B-52 is the room I had,’ Mr Ismay told the American inquiry.
+= B-84 | Their steward woke Mr Guggenheim and his secretary here.
+= C-51 | Colonel Gracie wrote one of the best known accounts of the sinking.
+= E-8 | From the stairs near by, Mr and Mrs Chambers saw mail clerks wet to the knees.

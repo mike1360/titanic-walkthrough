@@ -1,0 +1,19 @@
+# The first class smoking room, and the pattern in its leather
+
+**What we had.** No photograph of Titanic's own smoking room is known to us. There are two very good ones of her sister Olympic from 1911, both in the public domain: William Rau's plate in the Library of Congress (https://hdl.loc.gov/loc.pnp/ds.10964), taken from the forward port corner, and Robert Welch's H1548 (https://commons.wikimedia.org/wiki/File:SmokeRoom.jpg), taken from starboard. *The Shipbuilder* of June 1911 gives the size, the style, a plan and a drawing of the windows. White Star's printed plan of Titanic of December 1911 gives every table and chair. The brochure of 1911, for both ships, gives the leather: "embossed leather of a delicate green".
+
+**How it was measured.** The plan gave the walls. A program then worked out where Rau and Welch had stood, and after that anything seen in both pictures could be measured. For the floor, twenty tiles were cut out of the photograph, laid flat and averaged until the pattern was clear. It is a square of 16 inches set on its corner, and red and blue change places from one to the next. The inlay, the schooner in the port window and two of the figures are traced from the photographs.
+
+**The leather.** At first we invented a pattern, and it looked good until it was laid beside the plate. It was much too small and too flat. The negative is so sharp that the real pattern can be followed on the back of the settee in front. A program found the same piece of pattern in 301 pairs of places. It straightened them, laid one to four repeats over each other and so gave one clean piece, about 12 by 13 1/2 inches. As a test the finished leather was searched for in the photograph again. It was found at 177 points.
+
+The first finished leather still looked like printed cloth, because we had given the pattern two shades of green. In the plate the pattern is a soft ridge that catches the lamps, and on the polished seats it almost disappears. So now there is one green, and the light on the relief does the rest. Picture 04 shows the stages: above, the photograph and the invented pattern; below, the photograph, the two greens and the leather as it is now.
+
+**What else went wrong.** Some points on the photograph had been read about 50 pixels off, so the fireplace would not fit. They were read again with marks on the picture. The first coals looked like glowing balls. The first settees had seams that are not in the photograph. The backs of the settees were nearly black on the page, because the light had been worked out for one that stands against a wall. Late in the work small pieces turned out to be missing on the page: above the mirrors, beside the painted windows and on top of the pillars. The page does not draw the back of a surface, and these had been built the wrong way round, although every finished picture looked right. A test that paints all backs magenta showed them at once.
+
+**What stays a guess.** All colours of the painted glass, six of its nine large pictures and those in the bays, the exact green, the table tops and lampshades. The painting over the fire is ours. Norman Wilkinson's "Plymouth Harbour" was lost with the ship.
+
+**Where the photographers stood** (feet from the middle of the ship, along the ship, above A Deck; direction 0 = bow, plus = port)
+- Rau: -26.65, -264.47, 5.82; direction -147.9, pitch .2; field 68.3 x 54.2 degrees; mean error 10 parts in 1900. Lens centre at .428 and .451 of width and height.
+- Welch H1548: 20.86, -279.09, 5.53; direction 152.4, pitch .7; field 71.1 x 56.6 degrees; floor points within 1 part in 1900, upright lines within 9. Lens centre at .540 and .509.
+
+**Three things to look for.** The small trays with three lobes under the corners of the card tables. The rows of brass nails along the edges of the leather. The floor: red and blue here, grey-green and brown on Olympic.

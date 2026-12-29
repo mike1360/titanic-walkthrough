@@ -1,0 +1,126 @@
+node_modules/
+dist/
+*.pid
+.DS_Store
+__pycache__/
+# working copies and backups
+web_next/
+web_v*/
+shots/
+blender/bak/
+blender/out/
+blender/*.blend*
+# large bake output, made again by the scripts
+blender/raw/
+blender/raw_lo/
+blender/raw_bak_ship/
+# reference pictures and saved articles: sources are listed, copies are not
+research/refs/*
+research/refs2/*
+!research/refs/sources.json
+!research/refs2/sources.json
+research/text/
+research/refs3/
+research/refs4/
+stills/
+research/main_v1.js
+# scans whose terms are not checked yet, see PHOTOS.md
+web/public/pics/b64.jpg
+web/public/pics/hoist.jpg
+web/public/pics/telegraph.jpg
+# drawn by blender/tex*.py
+blender/tex/
+blender/build0.py
+blender/build2.py
+blender/room0.py
+blender/room2.py
+blender/*.log
+# one-off helpers
+blender/patch*.py
+blender/cherub_v*.py
+blender/cmp.py
+blender/facing.py
+blender/vs.py
+blender/go.sh
+blender/ch.sh
+blender/probe.py
+blender/bake2.py
+# 1911 plates and everything drawn from them; the tracing scripts and room names are kept
+research/plans/*
+!research/plans/*.py
+!research/plans/decks.json
+!research/plans/fix.json
+!research/plans/lab/
+!research/plans/traced/
+research/pages/
+blender/GUIDE.md
+# made again by decks.py
+blender/plans/build/
+# working copy of the temporary folder
+keep/
+# page being tested before release
+web_stage/
+stage.log
+blender/mfix/
+blender/plans/build_*/
+# baked rooms and surfaces: archives in the GitHub release "assets", see assets.sh
+web/public/deck*/
+web/public/tex/
+web/public/cafe/
+web/public/library2/
+web/public/engine/
+web/public/reading/
+web/public/recep/
+web/public/saloon/
+blender/pv/
+
+# more baked rooms
+web/public/prom/
+web/public/promb/
+web/public/promc/
+web/public/stairs2/
+web/public/dlobby/
+web/public/afterstair/
+web/public/turbine/
+web/public/officers/
+web/public/boatdeck/
+web/public/gym/
+web/public/lounge/
+web/public/palm/
+web/public/ship/
+web/public/baths/
+web/public/boiler1/
+web/public/boiler2/
+web/public/boiler3/
+web/public/boiler4/
+web/public/boiler5/
+web/public/boiler6/
+web/public/dining2/
+web/public/dining3/
+web/public/restrecep/
+web/public/restaurant/
+web/public/smoking/
+web/public/smoke2/
+web/public/stair2a/
+web/public/stair2f/
+web/public/galley/
+web/public/palmp/
+web/public/general3/
+web/public/smoke3/
+web/public/stair3/
+web/public/open3/
+web/public/squash/
+web/public/dynamo/
+web/public/tunnels/
+web/public/holds/
+web/public/making/
+web/.lan/
+
+web/dist-ship/
+web/public/deep*/
+web/public/outfit/
+!web/public/making/
+
+web/public/b64/
+web/public/third/
+web/public/boiler/

@@ -1,0 +1,9 @@
+node_modules
+rooms
+body.mjs
+navmake.mjs
+nav.mjs
+package.json
+*.bin
+*.json
+*.jpg

@@ -1,0 +1,8 @@
+// Three strokes on the crow's nest bell, and the long grinding noise Olliver described. Made here, not recorded.
+let ax = null; export const sound = { on: true }
+const ctx = () => { try { ax ??= new AudioContext(); if (ax.state === 'suspended') ax.resume(); return ax } catch { return null } }
+export const wakeSound = () => { if (sound.on) ctx() }
+export function bell(n = 3) { if (!sound.on) return; const a = ctx(); if (!a) return; for (let i = 0; i < n; i++) { const t = a.currentTime + .05 + i * .62; for (const [f, g, d] of [[1, .13, 2.6], [2.0, .07, 1.9], [2.76, .06, 1.2], [5.4, .03, .5], [.5, .05, 3]]) { const o = a.createOscillator(), v = a.createGain(); o.frequency.value = 742 * f; v.gain.setValueAtTime(0, t); v.gain.linearRampToValueAtTime(g, t + .004); v.gain.exponentialRampToValueAtTime(.0001, t + d); o.connect(v).connect(a.destination); o.start(t); o.stop(t + d + .1) } } }
+let gr = null
+export function grind(on, hard) { if (!on) { if (gr) { const t = ax.currentTime; gr.g.gain.cancelScheduledValues(t); gr.g.gain.setTargetAtTime(0, t, .35); gr.n.stop(t + 2); gr = null } return } if (gr || !sound.on) return; const a = ctx(); if (!a) return
+  const b = a.createBuffer(1, a.sampleRate * 3, a.sampleRate), d = b.getChannelData(0); let l = 0; for (let i = 0; i < d.length; i++) { l = l * .985 + (Math.random() * 2 - 1) * .12; d[i] = l * (.6 + .4 * Math.sin(i * .0009) * Math.sin(i * .00037)) } const n = a.createBufferSource(); n.buffer = b; n.loop = true; const f = a.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = hard ? 170 : 260; const g = a.createGain(); g.gain.value = 0; g.gain.setTargetAtTime(hard ? 1.1 : .55, a.currentTime, hard ? .05 : .5); n.connect(f).connect(g).connect(a.destination); n.start(); gr = { n, g } }

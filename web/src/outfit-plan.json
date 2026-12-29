@@ -1,0 +1,4648 @@
+{
+ "deckA1": [
+  {
+   "room_id": 39,
+   "name": "Service room",
+   "evidence": "Steward’s linen rack and a wall rack of cleaning supplies.",
+   "source": "Service outlines in blender/plans/edits. Fittings from furniture library, furn_stores.py",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "shelf_linen",
+     "pose": [
+      7.01,
+      90.58,
+      0,
+      -90
+     ],
+     "size": [
+      4,
+      1.5,
+      6.55
+     ],
+     "solid": true
+    },
+    {
+     "model": "polish",
+     "pose": [
+      8.23,
+      96.37,
+      2.48,
+      180
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 40,
+   "name": "Locker at the end of the passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish_wide",
+     "pose": [
+      -12.08,
+      113.935,
+      2.58,
+      180
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 41,
+   "name": "Locker at the end of the passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      30.565,
+      68.615,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 42,
+   "name": "Locker at the end of the passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      30.535,
+      92.445,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 43,
+   "name": "Locker at the end of the passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -30.245,
+      68.66,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 44,
+   "name": "Locker at the end of the passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -29.835,
+      92.965,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 52,
+   "name": "Locker at the end of the passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -30.715,
+      14.575,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 53,
+   "name": "Locker at the end of the passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      30.715,
+      14.525,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 54,
+   "name": "Locker at the end of the passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -30.365,
+      44.625,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 55,
+   "name": "Locker at the end of the passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      30.415,
+      44.3,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 56,
+   "name": "Locker at the end of the passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen_wide",
+     "pose": [
+      12.7,
+      113.915,
+      2.58,
+      180
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckA2": [
+  {
+   "room_id": 4,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish_small",
+     "pose": [
+      6.12,
+      -366.82,
+      2.58,
+      90
+     ],
+     "size": [
+      1.42,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 6,
+   "name": "Way into the bar from the palm court",
+   "evidence": "Shallow shelf of serving china at the bar end of the lobby.",
+   "source": "Service outlines in blender/plans/edits. Fittings from furniture library, furn_stores.py",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bar_china",
+     "pose": [
+      9.14,
+      -329.94,
+      0,
+      90
+     ],
+     "size": [
+      2.76,
+      1.15,
+      5.12
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 13,
+   "name": "Private bathroom of A-36",
+   "evidence": "High cistern, flush pipe and lavatory pan.",
+   "source": "blender/deckrooms.py / bath and wc",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "wc_f",
+     "pose": [
+      -27,
+      -236.07,
+      0,
+      0
+     ],
+     "size": [
+      1.46,
+      1.84,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 16,
+   "name": "Private bathroom of A-37",
+   "evidence": "High cistern, flush pipe and lavatory pan.",
+   "source": "blender/deckrooms.py / bath and wc",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "wc_f",
+     "pose": [
+      27,
+      -236.07,
+      0,
+      0
+     ],
+     "size": [
+      1.46,
+      1.84,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 24,
+   "name": "Lobby between the lounge and its bar",
+   "evidence": "Service dresser and crockery at the sides of the bar lobby.",
+   "source": "Service outlines in blender/plans/edits. Fittings from furniture library, furn_stores.py",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "sideboard",
+     "pose": [
+      11.86,
+      -165.85,
+      0,
+      -90
+     ],
+     "size": [
+      4,
+      1.69,
+      6.35
+     ],
+     "solid": true
+    },
+    {
+     "model": "crockery",
+     "pose": [
+      19.74,
+      -166.78,
+      0,
+      90
+     ],
+     "size": [
+      3.92,
+      1.46,
+      6.48
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckB1": [
+  {
+   "room_id": 19,
+   "name": "Wardrobe room of B-43",
+   "evidence": "Mahogany wardrobe against the inboard wall.",
+   "source": "blender/deckrooms.py / wardrobe",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ward_mah",
+     "pose": [
+      15.97,
+      25.67,
+      0,
+      -90
+     ],
+     "size": [
+      2.21,
+      1.76,
+      6.6
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 45,
+   "name": "Wardrobe room of B-42",
+   "evidence": "Mahogany wardrobe against the inboard wall.",
+   "source": "blender/deckrooms.py / wardrobe",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ward_mah",
+     "pose": [
+      -15.97,
+      25.67,
+      0,
+      90
+     ],
+     "size": [
+      2.21,
+      1.76,
+      6.6
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 54,
+   "name": "Locker under the window",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      44.94,
+      14.4,
+      0.52,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 55,
+   "name": "Locker under the window",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      44.58,
+      44.65,
+      0.52,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 56,
+   "name": "Locker under the window",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      44.18,
+      71.955,
+      0.52,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 58,
+   "name": "Locker under the window",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -44.94,
+      14.4,
+      0.52,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 59,
+   "name": "Locker under the window",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -44.58,
+      44.65,
+      0.52,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 60,
+   "name": "Locker under the window",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -44.18,
+      71.955,
+      0.52,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 69,
+   "name": "Service room",
+   "evidence": "Towel rack and cleaning supplies in a shallow service bay.",
+   "source": "Service outlines in blender/plans/edits. Fittings from furniture library, furn_stores.py",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen_wide",
+     "pose": [
+      4.02,
+      90.79,
+      3.21,
+      -90
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    },
+    {
+     "model": "polish",
+     "pose": [
+      6.12,
+      89.25,
+      2.27,
+      0
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckB2": [
+  {
+   "room_id": 8,
+   "name": "Private promenade of the starboard parlour suite",
+   "evidence": "Natural cane chairs, round tables, a settee and two loungers. Potted foliage at the ends. Half-timbered framing and grey-buff roughcast.",
+   "source": "research/MATERIALS-FIRST.md §3.3 / [BULL], blender/rooms/palm.py and prom.py / research/MATERIALS-FIRST.md §3.3 / [BULL], [MARS3], [SB] p.90",
+   "confidence": "Cane chairs, tables and loungers documented. Arrangement and plants interpretive. Framing material documented, colour and arrangement inferred",
+   "placements": [
+    {
+     "model": "tableq",
+     "pose": [
+      42,
+      -44,
+      0,
+      0
+     ],
+     "size": [
+      2.88,
+      2.9,
+      2.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairq",
+     "pose": [
+      42.2,
+      -47.15,
+      0,
+      8
+     ],
+     "size": [
+      2.3,
+      1.95,
+      3.04
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairu",
+     "pose": [
+      42.35,
+      -40.81,
+      0,
+      163
+     ],
+     "size": [
+      2.4,
+      2,
+      2.66
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairv",
+     "pose": [
+      38.88,
+      -44,
+      0,
+      -87
+     ],
+     "size": [
+      2.3,
+      1.95,
+      2.96
+     ],
+     "solid": true
+    },
+    {
+     "model": "tableq",
+     "pose": [
+      42,
+      -67,
+      0,
+      0
+     ],
+     "size": [
+      2.88,
+      2.9,
+      2.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairq",
+     "pose": [
+      42.2,
+      -70.15,
+      0,
+      8
+     ],
+     "size": [
+      2.3,
+      1.95,
+      3.04
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairu",
+     "pose": [
+      42.35,
+      -63.81,
+      0,
+      163
+     ],
+     "size": [
+      2.4,
+      2,
+      2.66
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairv",
+     "pose": [
+      38.88,
+      -67,
+      0,
+      -87
+     ],
+     "size": [
+      2.3,
+      1.95,
+      2.96
+     ],
+     "solid": true
+    },
+    {
+     "model": "settleb",
+     "pose": [
+      33.15,
+      -74.0,
+      0,
+      -89
+     ],
+     "size": [
+      6.23,
+      1.95,
+      3.14
+     ],
+     "solid": true
+    },
+    {
+     "model": "palmc",
+     "pose": [
+      43.24,
+      -76.4,
+      0,
+      0
+     ],
+     "size": [
+      3.73,
+      2.1,
+      5.87
+     ],
+     "solid": true
+    },
+    {
+     "model": "palmd",
+     "pose": [
+      43.4,
+      -31,
+      0,
+      180
+     ],
+     "size": [
+      3.66,
+      2.08,
+      5.7
+     ],
+     "solid": true
+    },
+    {
+     "model": "lounger",
+     "pose": [
+      42.27,
+      -52.4,
+      0,
+      8
+     ],
+     "size": [
+      4.58,
+      1.88,
+      3.2
+     ],
+     "solid": true
+    },
+    {
+     "model": "lounger",
+     "pose": [
+      42.27,
+      -58.2,
+      0,
+      -8
+     ],
+     "size": [
+      4.58,
+      1.88,
+      3.2
+     ],
+     "solid": true
+    },
+    {
+     "model": "tableq",
+     "pose": [
+      42.8,
+      -55.3,
+      0,
+      0
+     ],
+     "size": [
+      2.88,
+      2.9,
+      2.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": [],
+   "trim": {
+    "model": "frame_s",
+    "pose": [
+     38.7625,
+     -53.805,
+     0.02,
+     0
+    ],
+    "size": [
+     13.796,
+     48.05,
+     8.23
+    ]
+   }
+  },
+  {
+   "room_id": 17,
+   "name": "Private promenade of the port parlour suite",
+   "evidence": "Natural cane chairs, round tables, a settee and two loungers. Potted foliage at the ends. Half-timbered framing and grey-buff roughcast.",
+   "source": "research/MATERIALS-FIRST.md §3.3 / [BULL], blender/rooms/palm.py and prom.py / research/MATERIALS-FIRST.md §3.3 / [BULL], [MARS3], [SB] p.90",
+   "confidence": "Cane chairs, tables and loungers documented. Arrangement and plants interpretive. Framing material documented, colour and arrangement inferred",
+   "placements": [
+    {
+     "model": "tableq",
+     "pose": [
+      -42,
+      -44,
+      0,
+      0
+     ],
+     "size": [
+      2.88,
+      2.9,
+      2.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairq",
+     "pose": [
+      -42.2,
+      -47.15,
+      0,
+      -8
+     ],
+     "size": [
+      2.3,
+      1.95,
+      3.04
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairu",
+     "pose": [
+      -42.35,
+      -40.81,
+      0,
+      -163
+     ],
+     "size": [
+      2.4,
+      2,
+      2.66
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairv",
+     "pose": [
+      -38.88,
+      -44,
+      0,
+      87
+     ],
+     "size": [
+      2.3,
+      1.95,
+      2.96
+     ],
+     "solid": true
+    },
+    {
+     "model": "tableq",
+     "pose": [
+      -42,
+      -67,
+      0,
+      0
+     ],
+     "size": [
+      2.88,
+      2.9,
+      2.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairq",
+     "pose": [
+      -42.2,
+      -70.15,
+      0,
+      -8
+     ],
+     "size": [
+      2.3,
+      1.95,
+      3.04
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairu",
+     "pose": [
+      -42.35,
+      -63.81,
+      0,
+      -163
+     ],
+     "size": [
+      2.4,
+      2,
+      2.66
+     ],
+     "solid": true
+    },
+    {
+     "model": "chairv",
+     "pose": [
+      -38.88,
+      -67,
+      0,
+      87
+     ],
+     "size": [
+      2.3,
+      1.95,
+      2.96
+     ],
+     "solid": true
+    },
+    {
+     "model": "settleb",
+     "pose": [
+      -33.15,
+      -74.0,
+      0,
+      89
+     ],
+     "size": [
+      6.23,
+      1.95,
+      3.14
+     ],
+     "solid": true
+    },
+    {
+     "model": "palmc",
+     "pose": [
+      -43.24,
+      -76.4,
+      0,
+      0
+     ],
+     "size": [
+      3.73,
+      2.1,
+      5.87
+     ],
+     "solid": true
+    },
+    {
+     "model": "palmd",
+     "pose": [
+      -43.4,
+      -31,
+      0,
+      -180
+     ],
+     "size": [
+      3.66,
+      2.08,
+      5.7
+     ],
+     "solid": true
+    },
+    {
+     "model": "lounger",
+     "pose": [
+      -42.27,
+      -52.4,
+      0,
+      -8
+     ],
+     "size": [
+      4.58,
+      1.88,
+      3.2
+     ],
+     "solid": true
+    },
+    {
+     "model": "lounger",
+     "pose": [
+      -42.27,
+      -58.2,
+      0,
+      8
+     ],
+     "size": [
+      4.58,
+      1.88,
+      3.2
+     ],
+     "solid": true
+    },
+    {
+     "model": "tableq",
+     "pose": [
+      -42.8,
+      -55.3,
+      0,
+      0
+     ],
+     "size": [
+      2.88,
+      2.9,
+      2.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": [],
+   "trim": {
+    "model": "frame_p",
+    "pose": [
+     -38.7625,
+     -53.805,
+     0.02,
+     0
+    ],
+    "size": [
+     13.796,
+     48.05,
+     8.23
+    ]
+   }
+  },
+  {
+   "room_id": 79,
+   "name": "Service room",
+   "evidence": "Linen press, service china and tied bundles by the pantry.",
+   "source": "Service outlines in blender/plans/edits. Fittings from furniture library, furn_stores.py",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "shelf_linen",
+     "pose": [
+      1.8,
+      -144.1,
+      0,
+      -90
+     ],
+     "size": [
+      4,
+      1.5,
+      6.55
+     ],
+     "solid": true
+    },
+    {
+     "model": "crockery",
+     "pose": [
+      4.83,
+      -145.44,
+      0,
+      0
+     ],
+     "size": [
+      3.92,
+      1.46,
+      6.48
+     ],
+     "solid": true
+    },
+    {
+     "model": "stores",
+     "pose": [
+      8.11,
+      -145.81,
+      2.89,
+      0
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckC1": [
+  {
+   "room_id": 18,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      13.775,
+      203.395,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckC2": [
+  {
+   "room_id": 71,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -45.29,
+      23.0,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 72,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      45.29,
+      23.0,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 73,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -45.03,
+      46.475,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 74,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      45.03,
+      46.35,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 75,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -44.46,
+      70.875,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 76,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      44.46,
+      70.725,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 77,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -43.605,
+      95.375,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 78,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      43.62,
+      95.075,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 79,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -42.645,
+      119.45,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 80,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      42.645,
+      119.325,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckC3": [
+  {
+   "room_id": 37,
+   "name": "Purser's office",
+   "evidence": "Plate safe with recessed door, pinstriping, dial, exposed hinges and spoked locking handle.",
+   "source": "blender/deckrooms.py / office safe footprint",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "safe",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "room_id": 94,
+   "name": "Enquiry office",
+   "evidence": "Plate safe with recessed door, pinstriping, dial, exposed hinges and spoked locking handle.",
+   "source": "blender/deckrooms.py / office safe footprint",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "safe",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "room_id": 102,
+   "name": "Locker at the end of the passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -45.375,
+      -16.85,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 106,
+   "name": "Locker at the end of the passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -45.375,
+      -1.9125,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 108,
+   "name": "Locker at the end of the passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      45.415,
+      -1.8675,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckC4": [
+  {
+   "room_id": 47,
+   "name": "Service passage",
+   "evidence": "Steward’s press with folded linen and a separate housekeeping rack.",
+   "source": "Service outlines in blender/plans/edits. Fittings from furniture library, furn_stores.py",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "shelf_linen",
+     "pose": [
+      14.43,
+      -312.2,
+      0,
+      -90
+     ],
+     "size": [
+      4,
+      1.5,
+      6.55
+     ],
+     "solid": true
+    },
+    {
+     "model": "polish_wide",
+     "pose": [
+      17.44,
+      -309.92,
+      2.37,
+      180
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 48,
+   "name": "Service passage",
+   "evidence": "Steward’s press with folded linen and a separate housekeeping rack.",
+   "source": "Service outlines in blender/plans/edits. Fittings from furniture library, furn_stores.py",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "shelf_linen",
+     "pose": [
+      -14.55,
+      -312.38,
+      0,
+      90
+     ],
+     "size": [
+      4,
+      1.5,
+      6.55
+     ],
+     "solid": true
+    },
+    {
+     "model": "polish_wide",
+     "pose": [
+      -17.56,
+      -310.1,
+      2.37,
+      180
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 58,
+   "name": "Lavatory",
+   "evidence": "High cistern, flush pipe and lavatory pan.",
+   "source": "blender/deckrooms.py / bath and wc",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "wc_f",
+     "pose": [
+      44.17,
+      -292.2,
+      0,
+      90
+     ],
+     "size": [
+      1.46,
+      1.84,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckD2": [
+  {
+   "room_id": 12,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      43.285,
+      94.65,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 13,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      44.125,
+      67.45,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 14,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      44.565,
+      40.515,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 15,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      42.115,
+      122.085,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 21,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -44.715,
+      40.9,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 22,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -44.115,
+      67.625,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 23,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -43.215,
+      94.95,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 24,
+   "name": "Locker at the end of the cross passage",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -41.765,
+      122.275,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckD3": [
+  {
+   "room_id": 7,
+   "name": "Emergency dynamos",
+   "evidence": "A pair of 30 kW emergency generating sets with reciprocating steam engines, copper commutators, flywheels and instrument board.",
+   "source": "research/MATERIALS-OTHER.md §§6.4–6.5 / [BOT-E], [SB] p.108",
+   "confidence": "Two 30 kW sets documented. Mechanical details, colour and position interpretive",
+   "placements": [
+    {
+     "model": "dynamo",
+     "pose": [
+      -4.4,
+      -299.74,
+      0,
+      0
+     ],
+     "size": [
+      7.05,
+      3.18,
+      5.74
+     ],
+     "solid": true
+    },
+    {
+     "model": "dynamo",
+     "pose": [
+      3.35,
+      -299.74,
+      0,
+      0
+     ],
+     "size": [
+      7.05,
+      3.18,
+      5.74
+     ],
+     "solid": true
+    },
+    {
+     "model": "switchboard",
+     "pose": [
+      -9.4,
+      -296.31,
+      0,
+      -90
+     ],
+     "size": [
+      4.12,
+      1.09,
+      6.88
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 9,
+   "name": "Galley coal",
+   "evidence": "Iron fuel bins, broken coal and a long-handled shovel.",
+   "source": "research/MATERIALS-OTHER.md §§5.2, 6.9 / galley fuel handling",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "coal",
+     "pose": [
+      32.6,
+      -239.68,
+      0,
+      180
+     ],
+     "size": [
+      4.36,
+      2.98,
+      4.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "coal_low",
+     "pose": [
+      38,
+      -239.68,
+      0,
+      180
+     ],
+     "size": [
+      4.36,
+      2.98,
+      4.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "coal",
+     "pose": [
+      43.3,
+      -239.68,
+      0,
+      180
+     ],
+     "size": [
+      4.36,
+      2.98,
+      4.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "coal_low",
+     "pose": [
+      43.3,
+      -244.37,
+      0,
+      0
+     ],
+     "size": [
+      4.36,
+      2.98,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 23,
+   "name": "Galley coke",
+   "evidence": "Iron fuel bins, broken coke and a long-handled shovel.",
+   "source": "research/MATERIALS-OTHER.md §§5.2, 6.9 / galley fuel handling",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "coke",
+     "pose": [
+      -31.2,
+      -272.25,
+      0,
+      0
+     ],
+     "size": [
+      4.36,
+      2.98,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 27,
+   "name": "Cold store",
+   "evidence": "Meat hooks and hanging provisions on a galvanised rail beneath the ceiling. Shelved provisions in the aft bay. Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36–37] / blender/tex_fc.py / provision stencils / research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Rail type documented, contents and placement interpretive",
+   "placements": [
+    {
+     "model": "meatrail",
+     "pose": [
+      17.88,
+      -223.65,
+      1.98,
+      -90
+     ],
+     "size": [
+      4,
+      0.65,
+      5.62
+     ],
+     "solid": true
+    },
+    {
+     "model": "cold_shelf",
+     "pose": [
+      19.69,
+      -226.52,
+      0,
+      0
+     ],
+     "size": [
+      2.7,
+      1.2,
+      6.55
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "room_id": 28,
+   "name": "Hoist",
+   "evidence": "Riveted guides with an overhead sheave, load chain and hook.",
+   "source": "research/MATERIALS-OTHER.md / [HOIST]",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "hoist",
+     "pose": [
+      -30,
+      -329,
+      0,
+      0
+     ],
+     "size": [
+      3.54,
+      0.63,
+      7.35
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 29,
+   "name": "Lavatory",
+   "evidence": "High cistern, flush pipe and lavatory pan.",
+   "source": "blender/deckrooms.py / bath and wc",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "wc_t",
+     "pose": [
+      -44.0,
+      -315.93,
+      0,
+      -90
+     ],
+     "size": [
+      1.46,
+      1.84,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 40,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "room_id": 42,
+   "name": "Galley coal",
+   "evidence": "Iron fuel bins, broken coal and a long-handled shovel.",
+   "source": "research/MATERIALS-OTHER.md §§5.2, 6.9 / galley fuel handling",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "coal",
+     "pose": [
+      -43.95,
+      -270,
+      0,
+      -90
+     ],
+     "size": [
+      4.36,
+      2.98,
+      4.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "coal_low",
+     "pose": [
+      -35.9,
+      -269.75,
+      0,
+      90
+     ],
+     "size": [
+      4.36,
+      2.98,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckD4": [
+  {
+   "room_id": 62,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -40.985,
+      -435.71,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 63,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      25.08,
+      -419.345,
+      2.32,
+      180
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 64,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -42.205,
+      -408.05,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 65,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      39.325,
+      -461.04,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 66,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      40.825,
+      -434.605,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 67,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -22.735,
+      -404.57,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 68,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -39.535,
+      -461.915,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 69,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -24.725,
+      -419.795,
+      2.32,
+      180
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 70,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      42.035,
+      -407.665,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckE1": [
+  {
+   "room_id": 14,
+   "name": "Third class cabin",
+   "evidence": "Painted locker front with louvres and a brass catch above the seat.",
+   "source": "The Shipbuilder, Plate IV and Beveridge E Deck, L",
+   "confidence": "Probable locker. The access side and joinery are inferred.",
+   "placements": [],
+   "replacements": [],
+   "trim": {
+    "model": "stair_locker",
+    "pose": [
+     -24.67,
+     150.03,
+     2.78,
+     90
+    ],
+    "size": [
+     2.38,
+     0.26,
+     3.46
+    ]
+   }
+  },
+  {
+   "room_id": 27,
+   "name": "Bathroom",
+   "evidence": "Enamel bath and supply fittings sized to the bay. Existing towel pegs retained.",
+   "source": "blender/deckrooms.py / bath",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bath_short",
+     "pose": [
+      -10.33,
+      165.76,
+      0,
+      90
+     ],
+     "size": [
+      4.96,
+      1.86,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckE2": [
+  {
+   "room_id": 4,
+   "name": "Ash place",
+   "evidence": "Iron ash skips with lifting bails, shovels and wire slings at the handling station.",
+   "source": "research/MATERIALS-OTHER.md §§6.8, 6.9 / [SB] pp.47–49",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ash",
+     "pose": [
+      -27.1,
+      68,
+      0,
+      0
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "ash",
+     "pose": [
+      -27.1,
+      73.95,
+      0,
+      180
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 25,
+   "name": "Bathroom",
+   "evidence": "Enamel bath and supply fittings sized to the bay. Existing towel pegs retained.",
+   "source": "blender/deckrooms.py / bath",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bath_short",
+     "pose": [
+      -21.4,
+      78.78,
+      0,
+      -90
+     ],
+     "size": [
+      4.96,
+      1.86,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 26,
+   "name": "Store",
+   "evidence": "Lipped deal shelves with tins and tied parcels.",
+   "source": "blender/deckrooms.py / store",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "stores",
+     "pose": [
+      -21.475,
+      66.77,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 27,
+   "name": "Store",
+   "evidence": "Lipped deal shelves with tins and tied parcels.",
+   "source": "blender/deckrooms.py / store",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "stores_small",
+     "pose": [
+      9.13,
+      31.815,
+      2.32,
+      180
+     ],
+     "size": [
+      1.42,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 33,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -8.18,
+      110.658,
+      2.32,
+      180
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckE3": [
+  {
+   "room_id": 6,
+   "name": "Ash place",
+   "evidence": "Iron ash skips with lifting bails, shovels and wire slings at the handling station.",
+   "source": "research/MATERIALS-OTHER.md §§6.8, 6.9 / [SB] pp.47–49",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ash",
+     "pose": [
+      -27.1,
+      -103.39,
+      0,
+      0
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "ash",
+     "pose": [
+      -27.1,
+      -97.3,
+      0,
+      180
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 22,
+   "name": "Store",
+   "evidence": "Lipped deal shelves with tins and tied parcels.",
+   "source": "blender/deckrooms.py / store",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "stores",
+     "pose": [
+      44.845,
+      -91.14,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckE4": [
+  {
+   "room_id": 3,
+   "name": "Ash place",
+   "evidence": "Iron ash skips with lifting bails, shovels and wire slings at the handling station.",
+   "source": "research/MATERIALS-OTHER.md §§6.8, 6.9 / [SB] pp.47–49",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ash",
+     "pose": [
+      43.37,
+      -157.11,
+      0,
+      180
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    },
+    {
+     "model": "ash",
+     "pose": [
+      43.37,
+      -163.09,
+      0,
+      0
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckE5": [
+  {
+   "room_id": 30,
+   "name": "Store",
+   "evidence": "Lipped deal shelves with tins and tied parcels.",
+   "source": "blender/deckrooms.py / store",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "stores",
+     "pose": [
+      -36.35,
+      -264.055,
+      2.58,
+      0
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 31,
+   "name": "Store",
+   "evidence": "Lipped deal shelves with tins and tied parcels.",
+   "source": "blender/deckrooms.py / store",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "stores",
+     "pose": [
+      44.785,
+      -262.475,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 41,
+   "name": "Storekeeper",
+   "evidence": "Two-tier iron berth with bedding beside the existing washstand and locker.",
+   "source": "blender/deckrooms.py / berths",
+   "confidence": "Two berths on plan, fitted position interpretive",
+   "placements": [
+    {
+     "model": "bunk_iron",
+     "pose": [
+      -31.49,
+      -219.38,
+      0,
+      90
+     ],
+     "size": [
+      6.07,
+      1.94,
+      5.65
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckE6": [
+  {
+   "room_id": 39,
+   "name": "Bathroom",
+   "evidence": "Enamel bath and supply fittings sized to the bay. Existing towel pegs retained.",
+   "source": "blender/deckrooms.py / bath",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bath_short",
+     "pose": [
+      8.88,
+      -361.51,
+      0,
+      90
+     ],
+     "size": [
+      4.96,
+      1.86,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 41,
+   "name": "Bathroom",
+   "evidence": "Enamel bath and supply fittings sized to the bay. Existing towel pegs retained.",
+   "source": "blender/deckrooms.py / bath",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bath_short",
+     "pose": [
+      9.31,
+      -386.87,
+      0,
+      90
+     ],
+     "size": [
+      4.96,
+      1.86,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 54,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -24.005,
+      -371.12,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 55,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -7.655,
+      -366.74,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 72,
+   "name": "Assistant purser’s office",
+   "evidence": "Plate safe with recessed door, pinstriping, dial, exposed hinges and spoked locking handle.",
+   "source": "blender/deckrooms.py / office safe footprint",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "safe",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "room_id": 75,
+   "name": "Bathroom",
+   "evidence": "Enamel bath and supply fittings sized to the bay. Existing towel pegs retained.",
+   "source": "blender/deckrooms.py / bath",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bath_short",
+     "pose": [
+      9.13,
+      -376.88,
+      0,
+      90
+     ],
+     "size": [
+      4.96,
+      1.86,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 76,
+   "name": "Bathroom",
+   "evidence": "Enamel bath and supply fittings sized to the bay. Existing towel pegs retained.",
+   "source": "blender/deckrooms.py / bath",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bath_short",
+     "pose": [
+      7.43,
+      -371.79,
+      0,
+      0
+     ],
+     "size": [
+      4.96,
+      1.86,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckE7": [
+  {
+   "room_id": 33,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen_wide",
+     "pose": [
+      11.7,
+      -451.205,
+      2.32,
+      180
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckF1": [
+  {
+   "room_id": 29,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      24.62,
+      205.545,
+      2.32,
+      180
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 49,
+   "name": "Linen",
+   "evidence": "Linen press stocked with folded and rolled laundry.",
+   "source": "blender/deckrooms.py / linen",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "shelf_linen",
+     "pose": [
+      -18.1,
+      121.5,
+      0,
+      -90
+     ],
+     "size": [
+      4,
+      1.5,
+      6.55
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 59,
+   "name": "Linen",
+   "evidence": "Linen press stocked with folded and rolled laundry.",
+   "source": "blender/deckrooms.py / linen",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "shelf_linen",
+     "pose": [
+      -18.1,
+      129.05,
+      0,
+      -90
+     ],
+     "size": [
+      4,
+      1.5,
+      6.55
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckF2": [
+  {
+   "room_id": 42,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen_wide",
+     "pose": [
+      19.355,
+      117.005,
+      2.58,
+      180
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 46,
+   "name": "Ash place of boiler room No. 6",
+   "evidence": "Iron ash skips with lifting bails, shovels and wire slings at the handling station.",
+   "source": "research/MATERIALS-OTHER.md §§6.8, 6.9 / [SB] pp.47–49",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ash",
+     "pose": [
+      -30.63,
+      64.1,
+      0,
+      0
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 49,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -18.285,
+      41.575,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 50,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -18.285,
+      45.3,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 51,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      10.785,
+      79.125,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 53,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -10.835,
+      79.225,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 54,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -10.835,
+      94.4,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 55,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      10.785,
+      63.825,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 56,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      10.785,
+      94.45,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 58,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish_wide",
+     "pose": [
+      -18.285,
+      37.55,
+      2.58,
+      90
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckF3": [
+  {
+   "room_id": 5,
+   "name": "Hot air plant of the Turkish baths",
+   "evidence": "Sirocco centrifugal fan and ducted hot-air heating bank for the Turkish baths.",
+   "source": "research/MATERIALS-OTHER.md / Turkish baths and blender/deckrooms.py / fan",
+   "confidence": "Hot air plant on plan. Equipment and position interpretive",
+   "placements": [
+    {
+     "model": "sirocco",
+     "pose": [
+      23.53,
+      -46.8,
+      0,
+      -90
+     ],
+     "size": [
+      4.33,
+      3.17,
+      4.95
+     ],
+     "solid": true
+    },
+    {
+     "model": "heater",
+     "pose": [
+      25.32,
+      -52.9,
+      0,
+      0
+     ],
+     "size": [
+      6.45,
+      2.65,
+      6.81
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 7,
+   "name": "Ash place of boiler room No. 3",
+   "evidence": "Iron ash skips with lifting bails, shovels and wire slings at the handling station.",
+   "source": "research/MATERIALS-OTHER.md §§6.8, 6.9 / [SB] pp.47–49",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ash",
+     "pose": [
+      -43.18,
+      -107.76,
+      0,
+      0
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 8,
+   "name": "Ash place of boiler room No. 2",
+   "evidence": "Iron ash skips with lifting bails, shovels and wire slings at the handling station.",
+   "source": "research/MATERIALS-OTHER.md §§6.8, 6.9 / [SB] pp.47–49",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ash",
+     "pose": [
+      43.77,
+      -167.86,
+      0,
+      0
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 9,
+   "name": "Ash place of boiler room No. 4",
+   "evidence": "Iron ash skips with lifting bails, shovels and wire slings at the handling station.",
+   "source": "research/MATERIALS-OTHER.md §§6.8, 6.9 / [SB] pp.47–49",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "ash",
+     "pose": [
+      43.38,
+      -5.26,
+      0,
+      0
+     ],
+     "size": [
+      3.3,
+      1.81,
+      4.42
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckF4": [
+  {
+   "room_id": 33,
+   "name": "Engineers’ bathroom",
+   "evidence": "Enamel bath and supply fittings sized to the bay. Existing towel pegs retained.",
+   "source": "blender/deckrooms.py / bath",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bath_plain",
+     "pose": [
+      -30.44,
+      -252.82,
+      0,
+      90
+     ],
+     "size": [
+      5.61,
+      2.22,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 34,
+   "name": "Cold box of the butcher’s shop",
+   "evidence": "Meat hooks and hanging provisions on a galvanised rail beneath the ceiling.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36–37]",
+   "confidence": "Rail type documented, contents and placement interpretive",
+   "placements": [
+    {
+     "model": "meatrail",
+     "pose": [
+      24.98,
+      -202.2,
+      1.98,
+      -90
+     ],
+     "size": [
+      4,
+      0.65,
+      5.62
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckF5": [
+  {
+   "room_id": 43,
+   "name": "Bathroom",
+   "evidence": "Enamel bath and supply fittings sized to the bay. Existing towel pegs retained.",
+   "source": "blender/deckrooms.py / bath",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "bath_plain",
+     "pose": [
+      -5.27,
+      -391.09,
+      0,
+      180
+     ],
+     "size": [
+      5.61,
+      2.22,
+      7.15
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 47,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -45.095,
+      -287.715,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 48,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      42.885,
+      -360.45,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 49,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      43.555,
+      -345.27,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 50,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -43.665,
+      -351.79,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 51,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -44.785,
+      -321.535,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 52,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      44.885,
+      -299.585,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 70,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -43.015,
+      -364.12,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 71,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -9.035,
+      -390.55,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 73,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -44.965,
+      -300.0,
+      2.32,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 74,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen_wide",
+     "pose": [
+      -9.035,
+      -386.25,
+      2.58,
+      90
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 76,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -41.615,
+      -385.425,
+      2.58,
+      -90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 77,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      41.015,
+      -385.425,
+      2.32,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckF6": [
+  {
+   "room_id": 42,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen_wide",
+     "pose": [
+      7.15,
+      -498.955,
+      2.58,
+      0
+     ],
+     "size": [
+      3.12,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 43,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      15.52,
+      -403.015,
+      2.32,
+      180
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 44,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      36.995,
+      -428.095,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 67,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      -21.475,
+      -403.885,
+      2.32,
+      180
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 68,
+   "name": "Locker",
+   "evidence": "Folded linen and rolled towels on a shallow deal rack.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "linen",
+     "pose": [
+      -17.775,
+      -403.885,
+      2.58,
+      180
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckG3": [
+  {
+   "room_id": 2,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 11
+    }
+   ]
+  },
+  {
+   "room_id": 3,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "room_id": 4,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 12
+    }
+   ]
+  },
+  {
+   "room_id": 6,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "room_id": 7,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 14
+    }
+   ]
+  },
+  {
+   "room_id": 8,
+   "name": "Refrigerating machinery",
+   "evidence": "Refrigeration service bay with chilled pipe returns, a valved pump and an instrument board.",
+   "source": "research/MATERIALS-OTHER.md §6.6 / [SB] pp.66–67",
+   "confidence": "Interpretive ancillary fittings. Principal refrigerating engines located separately",
+   "placements": [
+    {
+     "model": "brine_pump",
+     "pose": [
+      -21.71,
+      -349.26,
+      0,
+      0
+     ],
+     "size": [
+      5.8,
+      2.81,
+      4.67
+     ],
+     "solid": true
+    },
+    {
+     "model": "switchboard",
+     "pose": [
+      -24.94,
+      -337.56,
+      0,
+      -90
+     ],
+     "size": [
+      4.12,
+      1.09,
+      6.88
+     ],
+     "solid": true
+    },
+    {
+     "model": "cooling",
+     "pose": [
+      -18.57,
+      -341.3,
+      0,
+      90
+     ],
+     "size": [
+      7.1,
+      1.22,
+      6.5
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 9,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 9
+    }
+   ]
+  },
+  {
+   "room_id": 10,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 8
+    }
+   ]
+  },
+  {
+   "room_id": 12,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 3
+    }
+   ]
+  },
+  {
+   "room_id": 13,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 5
+    }
+   ]
+  },
+  {
+   "room_id": 15,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 6
+    }
+   ]
+  },
+  {
+   "room_id": 16,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 4
+    }
+   ]
+  },
+  {
+   "room_id": 18,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 15
+    }
+   ]
+  },
+  {
+   "room_id": 19,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 2
+    }
+   ]
+  },
+  {
+   "room_id": 20,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 13
+    }
+   ]
+  },
+  {
+   "room_id": 21,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 17
+    }
+   ]
+  },
+  {
+   "room_id": 22,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 16
+    }
+   ]
+  },
+  {
+   "room_id": 23,
+   "name": "Cold store",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 10
+    }
+   ]
+  },
+  {
+   "room_id": 24,
+   "name": "Stores hoist",
+   "evidence": "Riveted guides with an overhead sheave, load chain and hook.",
+   "source": "research/MATERIALS-OTHER.md / [HOIST]",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "hoist",
+     "pose": [
+      -31.35,
+      -323.08,
+      0,
+      180
+     ],
+     "size": [
+      3.54,
+      0.63,
+      7.35
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 28,
+   "name": "Brine tank room",
+   "evidence": "Riveted brine tank with sight gauge, valve manifold and guarded pipe return.",
+   "source": "research/MATERIALS-OTHER.md §§5.6, 6.6 / [SB] p.67",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "brine_tank",
+     "pose": [
+      -38.63,
+      -266.6,
+      0,
+      90
+     ],
+     "size": [
+      7.41,
+      3.23,
+      6.55
+     ],
+     "solid": true
+    },
+    {
+     "model": "cooling",
+     "pose": [
+      -44.51,
+      -265.75,
+      0,
+      -90
+     ],
+     "size": [
+      7.1,
+      1.22,
+      6.5
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 29,
+   "name": "Oil tanks of the engines",
+   "evidence": "Engine oil storage with fill pipes, riveted tank seams, drain valves and level glasses.",
+   "source": "blender/deckrooms.py / lamps and plan room name",
+   "confidence": "Engine oil tanks on plan. Sizes, count and hardware interpretive",
+   "placements": [
+    {
+     "model": "oil_tank",
+     "pose": [
+      -30.77,
+      -268.73,
+      0,
+      90
+     ],
+     "size": [
+      7.25,
+      2.94,
+      6.07
+     ],
+     "solid": true
+    },
+    {
+     "model": "oil_tank",
+     "pose": [
+      -30.77,
+      -258.17,
+      0,
+      90
+     ],
+     "size": [
+      7.25,
+      2.94,
+      6.07
+     ],
+     "solid": true
+    },
+    {
+     "model": "oil_tank",
+     "pose": [
+      -32.89,
+      -226.21,
+      0,
+      180
+     ],
+     "size": [
+      7.25,
+      2.94,
+      6.07
+     ],
+     "solid": true
+    },
+    {
+     "model": "oil_tank",
+     "pose": [
+      -43.49,
+      -229.45,
+      0,
+      -90
+     ],
+     "size": [
+      7.25,
+      2.94,
+      6.07
+     ],
+     "solid": true
+    },
+    {
+     "model": "oil_drum",
+     "pose": [
+      -37.92,
+      -252.02,
+      0,
+      -90
+     ],
+     "size": [
+      2.32,
+      2.14,
+      4.54
+     ],
+     "solid": true
+    },
+    {
+     "model": "oil_drum",
+     "pose": [
+      -37.92,
+      -247.39,
+      0,
+      -90
+     ],
+     "size": [
+      2.32,
+      2.14,
+      4.54
+     ],
+     "solid": true
+    },
+    {
+     "model": "oil_drum",
+     "pose": [
+      -37.92,
+      -242.61,
+      0,
+      -90
+     ],
+     "size": [
+      2.32,
+      2.14,
+      4.54
+     ],
+     "solid": true
+    },
+    {
+     "model": "oil_drum",
+     "pose": [
+      -37.92,
+      -236.46,
+      0,
+      -90
+     ],
+     "size": [
+      2.32,
+      2.14,
+      4.54
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 31,
+   "name": "Passage of the provision stores",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 7
+    }
+   ]
+  }
+ ],
+ "deckG4": [
+  {
+   "room_id": 52,
+   "name": "Locker",
+   "evidence": "Housekeeping rack with brushes, tins and dusters.",
+   "source": "blender/deckrooms.py / locker",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "polish",
+     "pose": [
+      33.565,
+      -424.465,
+      2.58,
+      90
+     ],
+     "size": [
+      1.77,
+      0.665,
+      2.25
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ],
+ "deckO2": [
+  {
+   "room_id": 4,
+   "name": "Brine pump room",
+   "evidence": "Brine circulation pumps with duplex cylinders, shared flanged valve headers and pressure dials.",
+   "source": "research/MATERIALS-OTHER.md §§5.6, 6.6 / [SB] p.67",
+   "confidence": "Interpretive fittings and placement",
+   "placements": [
+    {
+     "model": "brine_pump",
+     "pose": [
+      -41.42,
+      -243.35,
+      0,
+      0
+     ],
+     "size": [
+      5.8,
+      2.81,
+      4.67
+     ],
+     "solid": true
+    },
+    {
+     "model": "brine_pump",
+     "pose": [
+      -32.26,
+      -243.35,
+      0,
+      0
+     ],
+     "size": [
+      5.8,
+      2.81,
+      4.67
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  },
+  {
+   "room_id": 6,
+   "name": "Champagne",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "room_id": 13,
+   "name": "Refrigerated cargo, starboard",
+   "evidence": "Insulated pine door with iron straps, hinge pins and lever latch.",
+   "source": "research/MATERIALS-OTHER.md §5.6 / [TTSM ch.36]",
+   "confidence": "Construction documented. Hardware details interpretive",
+   "placements": [],
+   "replacements": [
+    {
+     "model": "door_cold",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "room_id": 14,
+   "name": "Carbonic acid evaporator room",
+   "evidence": "Insulated evaporator banks, guarded zinc coils and brine return manifolds.",
+   "source": "research/MATERIALS-OTHER.md §§5.6, 6.6 / [SB] p.67",
+   "confidence": "Evaporators at orlop level documented. Casing and pipe routes interpretive",
+   "placements": [
+    {
+     "model": "evaporator",
+     "pose": [
+      -32.28,
+      -252,
+      0,
+      90
+     ],
+     "size": [
+      7.25,
+      3.18,
+      6.62
+     ],
+     "solid": true
+    },
+    {
+     "model": "evaporator",
+     "pose": [
+      -32.28,
+      -259.87,
+      0,
+      90
+     ],
+     "size": [
+      7.25,
+      3.18,
+      6.62
+     ],
+     "solid": true
+    },
+    {
+     "model": "evaporator",
+     "pose": [
+      -32.28,
+      -267.78,
+      0,
+      90
+     ],
+     "size": [
+      7.25,
+      3.18,
+      6.62
+     ],
+     "solid": true
+    },
+    {
+     "model": "cooling",
+     "pose": [
+      -39.68,
+      -251.77,
+      0,
+      -90
+     ],
+     "size": [
+      7.1,
+      1.22,
+      6.5
+     ],
+     "solid": true
+    },
+    {
+     "model": "cooling",
+     "pose": [
+      -39.68,
+      -259.5,
+      0,
+      -90
+     ],
+     "size": [
+      7.1,
+      1.22,
+      6.5
+     ],
+     "solid": true
+    },
+    {
+     "model": "cooling",
+     "pose": [
+      -39.68,
+      -267.13,
+      0,
+      -90
+     ],
+     "size": [
+      7.1,
+      1.22,
+      6.5
+     ],
+     "solid": true
+    }
+   ],
+   "replacements": []
+  }
+ ]
+}

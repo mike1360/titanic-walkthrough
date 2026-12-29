@@ -1,0 +1,690 @@
+{
+ "hero": [
+  "boatdeck",
+  1
+ ],
+ "spaces": {
+  "deckB2": "Stateroom B-51",
+  "boatdeck": "The Boat Deck",
+  "prom": "The A Deck promenade",
+  "decks_cabins": "From a printed plan to a deck of cabins"
+ },
+ "kinds": {
+  "photograph": "Photographs",
+  "colour picture": "Colour pictures of the time",
+  "drawing": "Drawings",
+  "plan": "Plans",
+  "inquiry": "The 1912 inquiries and court papers",
+  "book": "Books",
+  "article": "Articles",
+  "surviving object": "Things that survive",
+  "wreck": "The wreck",
+  "video still": "Film",
+  "web page": "Web pages"
+ },
+ "rooms": [
+  [
+   "First class",
+   [
+    [
+     "stairs2",
+     "The Grand Staircase",
+     "Boat Deck to D Deck"
+    ],
+    [
+     "dlobby",
+     "The hall by the lifts",
+     "D Deck"
+    ],
+    [
+     "recep",
+     "The reception room",
+     "D Deck"
+    ],
+    [
+     "saloon",
+     "The dining saloon",
+     "D Deck"
+    ],
+    [
+     "lounge",
+     "The lounge",
+     "A Deck"
+    ],
+    [
+     "reading",
+     "The reading and writing room",
+     "A Deck",
+     [
+      "reading"
+     ],
+     [
+      "reading",
+      "reading_flat"
+     ]
+    ],
+    [
+     "smoking",
+     "The smoking room",
+     "A Deck"
+    ],
+    [
+     "palm",
+     "The starboard verandah",
+     "A Deck"
+    ],
+    [
+     "palmp",
+     "The port side verandah",
+     "A Deck"
+    ],
+    [
+     "afterstair",
+     "The after staircase",
+     "A Deck to C Deck"
+    ],
+    [
+     "restrecep",
+     "The restaurant reception room",
+     "B Deck"
+    ],
+    [
+     "restaurant",
+     "The à la carte restaurant",
+     "B Deck"
+    ],
+    [
+     "cafe",
+     "The Café Parisien",
+     "B Deck"
+    ],
+    [
+     "suites",
+     "The decorated staterooms",
+     "B and C Decks",
+     [
+      "suites",
+      "staterooms"
+     ],
+     [
+      "staterooms"
+     ],
+     [
+      "deckB2"
+     ]
+    ],
+    [
+     "gym",
+     "The gymnasium",
+     "Boat Deck"
+    ],
+    [
+     "baths",
+     "The Turkish baths and swimming bath",
+     "F Deck"
+    ],
+    [
+     "squash",
+     "The squash racquet court",
+     "F and G Decks"
+    ]
+   ]
+  ],
+  [
+   "Second class",
+   [
+    [
+     "stair2f",
+     "The staircase and lift",
+     "Boat Deck to F Deck"
+    ],
+    [
+     "stair2a",
+     "The after staircase",
+     "B Deck to G Deck"
+    ],
+    [
+     "dining2",
+     "The dining saloon",
+     "D Deck"
+    ],
+    [
+     "library2",
+     "The library",
+     "C Deck"
+    ],
+    [
+     "smoke2",
+     "The smoking room",
+     "B Deck"
+    ]
+   ]
+  ],
+  [
+   "Third class",
+   [
+    [
+     "general3",
+     "The general room",
+     "C Deck"
+    ],
+    [
+     "smoke3",
+     "The smoking room",
+     "C Deck"
+    ],
+    [
+     "dining3",
+     "The dining saloon",
+     "F Deck"
+    ],
+    [
+     "stair3",
+     "The main stairs",
+     "C Deck to E Deck"
+    ],
+    [
+     "open3",
+     "The open space",
+     "D Deck"
+    ]
+   ]
+  ],
+  [
+   "Officers and crew",
+   [
+    [
+     "officers",
+     "The officers’ quarters",
+     "Boat Deck"
+    ],
+    [
+     "marconi",
+     "The wireless rooms",
+     "Boat Deck"
+    ],
+    [
+     "galley",
+     "The great kitchen",
+     "D Deck"
+    ],
+    [
+     "boilers",
+     "The six boiler rooms",
+     "Tank top"
+    ],
+    [
+     "engine",
+     "The engine room",
+     "Tank top"
+    ],
+    [
+     "turbine",
+     "The turbine room",
+     "Tank top"
+    ],
+    [
+     "dynamo",
+     "The electric engine room",
+     "Orlop"
+    ],
+    [
+     "tunnels",
+     "The tunnels",
+     "Tank top"
+    ],
+    [
+     "holds",
+     "The holds",
+     "Below the orlop"
+    ]
+   ]
+  ],
+  [
+   "On deck",
+   [
+    [
+     "boatdeck",
+     "The Boat Deck and its lifeboats",
+     "Boat Deck"
+    ],
+    [
+     "hull",
+     "The ship’s side",
+     "Outside",
+     [
+      "hull"
+     ],
+     [
+      "hull"
+     ],
+     [
+      "boatdeck:5"
+     ]
+    ],
+    [
+     "prom",
+     "The A Deck promenade",
+     "A Deck"
+    ],
+    [
+     "promb",
+     "The open stretches of B Deck",
+     "B Deck"
+    ],
+    [
+     "promc",
+     "The children’s corridor",
+     "C Deck"
+    ]
+   ]
+  ],
+  [
+   "The whole ship",
+   [
+    [
+     "decks_cabins",
+     "From a printed plan to a deck of cabins",
+     "Every deck",
+     [
+      "decks_cabins"
+     ],
+     [
+      "decks"
+     ]
+    ],
+    [
+     "joining",
+     "Joining the rooms into one ship",
+     "Every deck"
+    ],
+    [
+     "light",
+     "The light on the walls",
+     "Every room"
+    ]
+   ]
+  ]
+ ],
+ "named_only": [
+  "boatdeck",
+  "light",
+  "staterooms_extra"
+ ],
+ "captions": {
+  "boatdeck/lines_captain.jpg": [
+   "Measured",
+   "Lines of the model over the photograph of Captain Smith and Purser McElroy"
+  ],
+  "boatdeck/lines_port.jpg": [
+   "Measured",
+   "Lines of the model over Barker’s photograph, port side"
+  ],
+  "boatdeck/lines_starboard.jpg": [
+   "Measured",
+   "Lines of the model over Barker’s photograph, starboard side"
+  ],
+  "boatdeck/after_captain.jpg": [
+   "Final",
+   "The photograph of Captain Smith and the same place in the model"
+  ],
+  "boatdeck/after_port.jpg": [
+   "Final",
+   "Barker’s photograph and the model, port side"
+  ],
+  "boatdeck/after_starboard.jpg": [
+   "Final",
+   "Barker’s photograph and the model, starboard side"
+  ],
+  "boatdeck/davit_now.jpg": [
+   "Final",
+   "The Welin davit, after the maker’s drawing of 1910"
+  ],
+  "light/panelling_D4_before.jpg": [
+   "Before",
+   "Grey streaks beside the panelling on D Deck"
+  ],
+  "light/panelling_D4_after.jpg": [
+   "After",
+   "The same wall when the hidden points take their light from the nearest place one can see"
+  ],
+  "light/door_E87_before.jpg": [
+   "Before",
+   "The door of E-87, much too grey"
+  ],
+  "light/door_E87_after.jpg": [
+   "After",
+   "The same door"
+  ],
+  "light/cabins_before_now.jpg": [
+   "Before and after",
+   "Cabins in the first light and in the repaired one"
+  ],
+  "staterooms/B2_six_rooms_trial.jpg": 0,
+  "staterooms/B51_photo_and_model.jpg": 0,
+  "staterooms/sheet_2314.jpg": 0,
+  "smoke2/08_the_metal_ball.jpg": [
+   "Piece",
+   "The metal ball on the newel post"
+  ],
+  "stair2a/06_steps_to_g_deck.jpg": [
+   "Final",
+   "The steps down to G Deck"
+  ],
+  "stair2a/05_purser_from_the_photographers_place.jpg": [
+   "Final",
+   "The purser’s office from the photographer’s place"
+  ],
+  "stair2a/04_c_deck_hall.jpg": [
+   "Final",
+   "The hall on C Deck"
+  ],
+  "stair2a/07_window_in_the_deck_house.jpg": [
+   "Final",
+   "The window in the deck house"
+  ],
+  "afterstair/06_lower_rail_corrected_from_photograph.jpg": [
+   "Mistake",
+   "The lower hand rail, corrected on Christmas morning from the photograph of the bronze boy"
+  ],
+  "reading_flat/photo_above_old_model.jpg": [
+   "Mistake",
+   "The fireplace wall of the photograph laid flat, above our first version"
+  ],
+  "reading_flat/photo_with_model_lines.jpg": [
+   "Measured",
+   "Lines of the model over the flattened photograph"
+  ],
+  "reading_flat/new_fireplace_and_clock.jpg": [
+   "Final",
+   "The fireplace and clock, built again"
+  ],
+  "reading_flat/clock_and_brackets.jpg": [
+   "Measured",
+   "The clock and the brackets of the shelf"
+  ],
+  "restaurant/05_welchs_photograph_and_our_room.jpg": [
+   "Final",
+   "Welch’s photograph and our room"
+  ],
+  "palm/02_same_corner_three_photographs.jpg": [
+   "Measured",
+   "One corner in three photographs"
+  ],
+  "palm/05_final_overlay.jpg": [
+   "Final",
+   "The press photograph laid over the model"
+  ],
+  "palm/05_final_page.jpg": [
+   "Final",
+   "The room on the page"
+  ],
+  "palmp/05_final_page.jpg": [
+   "Final",
+   "The room on the page"
+  ],
+  "palmp/05_final_loc.jpg": [
+   "Final",
+   "The Library of Congress photograph and the model"
+  ],
+  "palmp/05_final_rau.jpg": [
+   "Final",
+   "Rau’s photograph and the model"
+  ],
+  "baths/06_pool_against_titanics_own_photograph.jpg": [
+   "Final",
+   "The swimming bath beside the photograph of 1912"
+  ],
+  "dlobby/04_mistake_lifts_before_and_after.jpg": [
+   "Mistake",
+   "The lifts on the Promenade Deck, before and after"
+  ],
+  "dlobby/04_mistake_e_deck_before_and_after.jpg": [
+   "Mistake",
+   "Where the lifts end on E Deck: a blank wall, and the gates that belong there"
+  ],
+  "decks/04_mistake_maids_saloon_before_and_after.jpg": [
+   "Mistake",
+   "The maids’ and valets’ saloon: our guess, and the tables White Star printed"
+  ],
+  "decks/04_mistake_bathroom_before_and_after.jpg": [
+   "Mistake",
+   "A first class bathroom, before and after the plan of December 1911"
+  ],
+  "cafe/04_mistake_before_and_after.jpg": [
+   "Mistake",
+   "The Café Parisien before and after its ceiling and furniture were measured"
+  ],
+  "cafe/05_final_two_photographs_and_the_model.jpg": [
+   "Final",
+   "The model beside both photographs: March 1912 above, May 1912 below"
+  ]
+ },
+ "method": [
+  {
+   "title": "Begin with the printed plan",
+   "text": "The builder’s plates were printed in *The Shipbuilder* in 1911, and White Star drew its own plan of Titanic’s first class that December. Every wall, door, window and berth on them was traced and turned into feet. That gave some two thousand rooms and passages, each in its place, before a single one had a colour.",
+   "pics": [
+    "decks/02_measured_gaps_and_boxes_E_deck.jpg"
+   ],
+   "room": "decks_cabins"
+  },
+  {
+   "title": "Find where the photographer stood",
+   "text": "Steps, posts and lamps have known places. Where they fall in an old photograph tells you where the camera was, how high, and which way it looked. After that, anything in the picture can be measured. Here the lines of the model lie over William Rau’s photograph of Olympic’s staircase.",
+   "pics": [
+    "stairs2/02_measured_model_lines_on_the_photograph.jpg"
+   ],
+   "room": "stairs2"
+  },
+  {
+   "title": "Unroll the picture",
+   "text": "Once the camera is known, a floor, a wall or the back of a chair can be laid flat, as if seen straight on. Then you can count the tiles, follow the pattern of a carpet, or measure how often a damask repeats.",
+   "pics": [
+    "dining2/02_measured_floor_laid_flat.jpg",
+    "recep/02_measured_carpet_seen_from_above.jpg"
+   ],
+   "room": "dining2"
+  },
+  {
+   "title": "Write each piece as a small program",
+   "text": "Nothing here was sculpted by hand or taken from another model. A chair is a list of turned legs, bent rails and woven strands, written once and set down many times. The free program Blender turns the list into shapes.",
+   "pics": [
+    "recep/03_first_cane_chair.jpg",
+    "smoke2/08_the_metal_ball.jpg"
+   ],
+   "room": "recep"
+  },
+  {
+   "title": "Draw the cloth, the wood and the tiles",
+   "text": "Pile, weave, grain and glaze are pictures we drew ourselves, mostly by program, from the measured pattern. The colour comes from surviving pieces, from written descriptions or from White Star’s colour prints. Where nothing says what the colour was, the card in the room says so.",
+   "pics": [
+    "staterooms/05_final_cloths.jpg"
+   ],
+   "room": "suites"
+  },
+  {
+   "title": "Let the light in",
+   "text": "Blender follows the light of every lamp and porthole as it bounces through a room, and writes down how bright each spot of each wall is: 14 to 16 points for every foot. That takes four to thirteen minutes for a stretch of deck. The page only looks it up, so an ordinary laptop can show it.",
+   "pics": [
+    "light/cabins_before_now.jpg"
+   ],
+   "room": "light"
+  },
+  {
+   "title": "Lay the photograph over it, and correct",
+   "text": "This is the step that finds the mistakes. The photograph goes over the model from the same spot, and whatever does not fall together gets measured again. Several rooms went round this loop more than once.",
+   "pics": [
+    "reading/05_final_rau_and_model.jpg"
+   ],
+   "room": "reading"
+  }
+ ],
+ "mistakes": [
+  {
+   "title": "The camera that agreed with us",
+   "text": "Two photographs of the Boat Deck were first fitted to our own model. Both looked nearly right, and they contradicted each other: the same davit stood in two places. The lesson: never ask the model where the photographer stood if the model is what you want to check. Solved together, the two pictures also showed that our funnels were six and a half feet too tall.",
+   "pics": [
+    "boatdeck/lines_port.jpg",
+    "boatdeck/lines_starboard.jpg"
+   ],
+   "room": "boatdeck"
+  },
+  {
+   "title": "A gymnasium from the wrong ship",
+   "text": "Our first gymnasium followed a photograph of Olympic’s. Titanic’s own, taken in March 1912, shows other machines: a rowing machine for two, no punch bag, no tall frame with weights. The room was made again.",
+   "pics": [
+    "gym/03_first_version_after_olympic.jpg",
+    "gym/05_final_photograph_and_model_from_the_same_place.jpg"
+   ],
+   "room": "gym"
+  },
+  {
+   "title": "Pillars seven feet out of place",
+   "text": "The promenade came from the plans and looked right. Then Francis Browne’s photograph, taken on board in April 1912, was laid over it and showed eight faults on one side alone: thin columns up to seven feet off, a round pillar missing, the lounge windows too low.",
+   "pics": [
+    "prom/04_mistake_port_side_before_and_after.jpg"
+   ],
+   "room": "prom"
+  },
+  {
+   "title": "The couches that were nearly a foot too high",
+   "text": "In the one photograph of Titanic’s cooling room, the border of the tiles was the only ruler. We read its repeat as 18 inches. The couches came out nearly a foot too high, and the camera stood inside a wall. Surviving tiles are 6 inches long and four make one repeat. With 24 inches, both fell into place.",
+   "pics": [
+    "baths/02_measured_photograph.jpg"
+   ],
+   "room": "baths"
+  },
+  {
+   "title": "Leather we made up",
+   "text": "The first settees in the smoking room had a pattern of our own invention. The photographs show another, and it could be measured.",
+   "pics": [
+    "smoking/04_mistake_invented_leather.jpg",
+    "smoking/02_measured_leather_repeat.jpg"
+   ],
+   "room": "smoking"
+  },
+  {
+   "title": "One long seat that was three booths",
+   "text": "Behind the arches of the second class smoking room we built one long seat. An enlargement showed little walls of leather between them.",
+   "pics": [
+    "smoke2/03_mistake_one_long_seat.jpg"
+   ],
+   "room": "smoke2"
+  },
+  {
+   "title": "Fifty-five lamps, and there were twenty-five",
+   "text": "Marks drawn on every beam of the enlarged photograph showed one small lamp, a second one thirty feet further on, and nothing between.",
+   "pics": [
+    "dining3/04_mistake_too_many_lamps.jpg"
+   ],
+   "room": "dining3"
+  },
+  {
+   "title": "A room built twice",
+   "text": "The starboard verandah was right in its feeling and wrong in its measures. When its twin on the port side was built, a newspaper photograph turned out to fit only this side, and its arches did not stand where ours stood.",
+   "pics": [
+    "palm/03_first_version_beside_the_photograph.jpg",
+    "palm/05_final_overlay.jpg"
+   ],
+   "room": "palm"
+  },
+  {
+   "title": "Beds in the doorways",
+   "text": "The doors of the first version came from the builder’s plate and were up to four feet off the gaps in White Star’s plan. A test visitor walked the ship and found 83 doors nobody could use.",
+   "pics": [
+    "decks/04_mistake_and_repair_C117_to_C121_no_room_beside_the_berth.jpg"
+   ],
+   "room": "decks_cabins"
+  },
+  {
+   "title": "The carving that came through the hymn book",
+   "text": "On the first walk through the second class dining saloon, the sky showed through the oak, half the long table cloths were missing, and the carving of the piano stuck out through the hymn book.",
+   "pics": [
+    "dining2/04_mistake_carving_through_the_hymn_book.jpg",
+    "dining2/04_mistake_sky_through_the_oak.jpg"
+   ],
+   "room": "dining2"
+  },
+  {
+   "title": "A carpet like a leopard",
+   "text": "The photograph of the lounge hardly shows a pattern in the carpet at all. Ours had to become just as quiet.",
+   "pics": [
+    "lounge/04_mistake_carpet_like_a_leopard.jpg"
+   ],
+   "room": "lounge"
+  },
+  {
+   "title": "Sky under the floor",
+   "text": "Through the wells of the air pumps, at the very bottom of the ship, one saw blue sky.",
+   "pics": [
+    "turbine/04_mistake_blue_sky_under_the_floor.jpg"
+   ],
+   "room": "turbine"
+  },
+  {
+   "title": "Furnaces without a fire",
+   "text": "The furnace doors stood open and nothing burned: a flat plate covered the mouths of the furnaces from behind.",
+   "pics": [
+    "boilers/04_mistake_no_fire.jpg",
+    "boilers/05_final_room5_stokehold.jpg"
+   ],
+   "room": "boilers"
+  },
+  {
+   "title": "Holes only a visitor could see",
+   "text": "The page draws a surface from its front side only; our still pictures draw both. So everything looked whole until we walked in. In the restaurant reception about 470 parts were facing the wrong way: the ceiling had black gaps, and the letters B DECK lacked strokes. A small program now looks at every part from where a visitor stands.",
+   "pics": [
+    "restrecep/04_mistake_holes_seen_only_on_the_page.jpg"
+   ],
+   "room": "restrecep"
+  },
+  {
+   "title": "The door that stood open",
+   "text": "Francis Browne photographed a passenger beside Titanic’s gymnasium on 11 April 1912. Behind him the gymnasium’s own door stands open. Ours was shut, a few inches out of place, with glass in it and no sill. The photograph shows dark panelled wood, hinged on the forward side, over a sill about eight inches high. The lamp beside the windows was wrong too: a flat disc, where the picture has a deep white cowl that opens to the stern.",
+   "pics": [
+    "gym/04_mistake_door_photograph_before_after.jpg"
+   ],
+   "room": "gym"
+  },
+  {
+   "title": "Lifts that went nowhere",
+   "room": "dlobby",
+   "pics": [
+    "dlobby/04_mistake_lifts_before_and_after.jpg",
+    "dlobby/04_mistake_e_deck_before_and_after.jpg"
+   ],
+   "text": "At first the three lifts were only scenery. Their gates were black, and on E Deck, where they ended, there was a blank wall. *The Shipbuilder* of 1911 shows their front on D Deck and describes the cages, the seats and the folding gates. Now you can walk into a cage, choose a deck and ride down to E Deck."
+  },
+  {
+   "title": "The sheet from December 1911",
+   "room": "decks_cabins",
+   "pics": [
+    "decks/04_mistake_maids_saloon_before_and_after.jpg",
+    "decks/04_mistake_bathroom_before_and_after.jpg"
+   ],
+   "text": "White Star printed a plan of Titanic’s first class in December 1911. We found a sharp copy of it late. It showed that most of our 81 first class baths lay the wrong way round, that some washrooms were mirror images, and that the maids and valets ate at six long tables, where we had guessed round ones."
+  },
+  {
+   "title": "The couch with crooked corners",
+   "room": "baths",
+   "pics": [
+    "baths/08_before_after.jpg"
+   ],
+   "text": "The cooling room looked right beside its only photograph. A couch gave us away: measured in the picture, its corner came out at 70 degrees, and no upholsterer makes that. We had bent the camera until our plan fitted. Left to find its own place from 580 lines, the camera moved into the doorway, three and a half feet nearer the bow. Then the posts, the beams and the dressing rooms had to follow it."
+  },
+  {
+   "title": "A ceiling hung by eye",
+   "room": "cafe",
+   "pics": [
+    "cafe/04_mistake_before_and_after.jpg"
+   ],
+   "text": "The café’s ceiling had the right parts in the wrong places. Two photographs of Titanic’s own café, from March and May 1912, look the same way down the room. Solved together they put the beams 3 feet apart and gave their height to a quarter of an inch. They also showed two rows of lamps that take turns, tables of wood where we had cane, and fewer chairs than the plan draws."
+  },
+  {
+   "title": "Forty-six cards to mend",
+   "pics": [],
+   "text": "Before the last release every one of the 749 history cards was checked against its sources once more, and 46 things had to be corrected. Charles Joughin, the baker, swore that he took his drink first and threw the deck chairs overboard afterwards. Our card had it the other way round. The perfume maker’s nephew was really the husband of his niece."
+  }
+ ]
+}

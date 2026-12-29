@@ -1,0 +1,2938 @@
+[
+{
+"section": "deckC5",
+"room": 0,
+"at": [
+5.5,
+-527.0,
+4.4
+],
+"name": "Two engines, one at work",
+"text": "Each of these two steam engines was strong enough to steer the ship alone. One worked while the other stood by. Both rest on sliding beds, and with the screws along the forward edge the crew could move one into gear with the toothed quadrant and draw the other out. Each has three cylinders 17 inches wide. We found no record of which engine was at work in April 1912. That the starboard one stands drawn back is our guess.",
+"grade": "P",
+"source": "The Shipbuilder, special number, June 1911, pp. 121 to 124, Figs. 139 and 140",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckC5",
+"room": 0,
+"at": [
+13.4,
+-546.6,
+5.15
+],
+"name": "From the wheel to the rudder",
+"text": "No rope or chain ran from the bridge to this room. The wheel there pressed on a mixture of water and glycerine in thin pipes, and more than 600 feet away the pressure moved a small ram here on the floor. That is the telemotor, one beside each engine. Levers and shafts carried its movement to the steam valve, and the engine did the heavy work. On the docking bridge aft there was a second way to steer, by mechanical means alone.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 124; the liquid: “Titanic Steering Gear”, A Quiet Sea",
+"link": "https://www.aquietsea.org/pdfs/TITANIC%20STEERING%20GEAR.pdf"
+},
+{
+"section": "deckC5",
+"room": 0,
+"at": [
+-13.6,
+-548.6,
+5.9
+],
+"name": "Springs for the blows of the sea",
+"text": "The toothed quadrant measures 12 feet 10 inches from the middle of the rudder head to the tips of its teeth. It does not turn the rudder itself. Four heavy springs pass its pull on to two arms below it, and those are fixed to the rudder head. When a sea struck the rudder, the springs spared the teeth and the engine. The long bar on top is a spare tiller. If the whole gear failed, the warping capstans in this room could work it.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, pp. 122 to 124; size measured by us on Fig. 139",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckC1",
+"room": 0,
+"at": [
+-10.4,
+263.4,
+4.4
+],
+"name": "What lifted the anchors",
+"text": "The engines of the anchor windlass stand here, under the deck where the anchor chains lie. Each of the two great wheels with bronze rims turns an upright shaft, and on its upper end, out on the forecastle, sits the drum that gripped one chain. The chains then came down through these sloping pipes to their lockers. They were made of bar 3⅜ inches thick and weighed 96 tons together. We gave each pipe an opening, so that you can see the links. That is a guess.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 125; how such a windlass works: Bob Read, “The Structure and Function of Anchor Handling Equipment Aboard Titanic”",
+"link": "http://web.archive.org/web/20190519124633/http://www.titanic-cad-plans.com/wp-content/uploads/2010/06/Windlass-article.pdf"
+},
+{
+"section": "deckC1",
+"room": 0,
+"at": [
+-9.2,
+282.6,
+5.15
+],
+"name": "A rope for the third anchor",
+"text": "The anchor in the middle of the bow weighed 15½ tons, twice as much as each of the other two, and it had no chain. It had this wire hawser, 9½ inches round and 1,050 feet long, made by Bullivant of London and guaranteed to bear 280 tons. A test piece broke at 289. One of the windlass engines turned the drum through a worm. The wire went out through a pipe in the stem. How it got there from the drum we do not know.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 125",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckC1",
+"room": 0,
+"at": [
+3.4,
+239.7,
+5.9
+],
+"name": "A room without a photograph",
+"text": "No photograph of this room is known. We set out its machines from the deck plan of 1911 and from a copy of a builder’s plan, which show the wheels and cylinders from above. How they looked comes from drawings of the Mauretania’s gear, made by the same firm, Napier Brothers of Glasgow. The light brown paint follows the specification of the sister ship Britannic, as a modern researcher quotes it. The small drum in the middle is the fifth capstan, for lighter ropes.",
+"grade": "L",
+"source": "Bob Read, “Forward C Deck Machinery Room on Titanic”, 2022; The Shipbuilder, June 1911, p. 125, and the Mauretania number, 1907, pp. 148 to 151",
+"link": "http://web.archive.org/web/20221001023544/http://www.titanic-cad-plans.com/wp-content/uploads/2022/08/Machinery-Room-1.pdf"
+},
+{
+"section": "deckE5",
+"room": 4,
+"at": [
+16.79,
+-319.59,
+4.4
+],
+"name": "The second class barber",
+"text": "This room follows a photograph of the same shop on Olympic. It shows two white enamelled chairs in dark leather, a marble counter with basins set into it, a buttoned bench with drawers underneath, and glass cases of pipes and pocket books. The barber sold souvenirs too, so toys hang from a rail and pennants with the ship’s name run across the ceiling. No photograph of Titanic’s shop is known to us, so her pennants and lifebelts are copied from Olympic’s with the name changed. The green and cream of the floor come from surviving pieces of Olympic’s tile. The dark red of the bench is a guess.",
+"grade": "O",
+"source": "Photograph by Bedford Lemere & Co., National Maritime Museum, Greenwich, G10781",
+"link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20505",
+"pic": [
+"barber.jpg",
+"Olympic’s second class barber’s shop, on E Deck. Photograph by Bedford Lemere & Co."
+]
+},
+{
+"section": "deckA1",
+"room": 49,
+"at": [
+12.92,
+68.82,
+4.4
+],
+"name": "White walls, tiled floor",
+"text": "The passages of first class were painted white. Ramon Artagaveytia wrote so in a letter from the ship on 11 April 1912. The floor follows Olympic, where a Cunard observer in 1911 noted rubber cork linoleum and no carpet runner. Nobody wrote down the pattern. We laid pale twelve inch tiles with small dark corners, as in the gymnasium, because one specialist says the two were alike. The shades are a guess.",
+"grade": "O",
+"source": "Letter of Ramon Artagaveytia, 11 April 1912, translated by the auction house; Cunard report on Olympic, 1911, as quoted by later writers",
+"link": "https://www.barnebys.com/blog/a-letter-sent-from-the-titanic-goes-to-auction"
+},
+{
+"section": "deckA1",
+"room": 31,
+"at": [
+27.06,
+74.6,
+4.4
+],
+"name": "Flowered cotton under the bed",
+"text": "The gathered valance is drawn as cretonne, a stout printed cotton. Father Browne photographed a flowered one in A-37 on this ship on 11 April 1912: a close pattern, rather dark, with pale flowers. The Shipbuilder shows more of them in Olympic’s cabins, where full flowers stand among narrow dark leaves. The pictures are black and white and too small to copy flower for flower, so this one, repeating every eighteen inches, is drawn in their manner. Colours are a guess, and no maker is known.",
+"grade": "O",
+"source": "Photograph of cabin A-37 by Francis Browne, 11 April 1912; The Shipbuilder, June 1911, Figs. 100, 107, 109 to 111",
+"link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_cabin_A-37.png"
+},
+{
+"section": "deckA1",
+"room": 15,
+"at": [
+-18.12,
+20.55,
+4.4
+],
+"name": "A plain carpet from wall to wall",
+"text": "The Shipbuilder printed one photograph of a single room on Olympic’s A Deck. It shows a plain carpet, cut pile without a figure, fitted to the walls. The sofa here comes from the same picture. We read its cloth as moquette, a woollen pile fabric: a wreath round a basket between curling leaves, repeating every two feet. Titanic’s own A Deck rooms were carpeted too, a modern history says. The green, and every colour on the sofa, is a guess.",
+"grade": "O",
+"source": "The Shipbuilder, June 1911, p. 95, Fig. 107; Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 6, synopsis",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckA1",
+"room": 45,
+"at": [
+1.8,
+93.0,
+4.4
+],
+"name": "A lamp that waits for the door",
+"text": "Leonard Peskett, naval architect of the rival Cunard Line, sailed in Olympic in August 1911 and looked at everything. The closets were flushed by lifting a lever, he noted, and the lamp in each one came on by itself: closing the door pressed a button in the frame. The ware was by Doulton. The floor here follows octagonal tiles by Villeroy & Boch that survive from Olympic’s ladies’ lavatory. That Titanic’s gentlemen had the same floor is a guess.",
+"grade": "O",
+"source": "Leonard Peskett’s notes on Olympic, August 1911, in Mark Chirnside, “Did You Know About the Electric Lighting in the Toilets?”, 2026",
+"link": "https://markchirnside.co.uk/did-you-know-about-the-electric-lighting-in-the-toilets/"
+},
+{
+"section": "deckA1",
+"room": 23,
+"at": [
+-18.64,
+62.38,
+4.4
+],
+"name": "Marble, nickel and Doulton ware",
+"text": "The basin is glazed ware set into veined marble, on a wooden cabinet with panelled doors. A modern history describes the better first class rooms so, with nickel plated taps, and names two marbles: white with veins, as here, and St Anne’s, a dark grey one. It says too that basins raised from the wreck still show the mark of Doulton. Smaller rooms had a washstand that folded into its cabinet, called a compactom. The joinery here follows photographs of Olympic’s cabins.",
+"grade": "L",
+"source": "Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 3, synopsis; The Shipbuilder, June 1911, Figs. 100, 107",
+"link": "https://web.archive.org/web/20080721191407/http://titanic-theshipmagnificent.com/synopsis/chapter26-03/"
+},
+{
+"section": "deckB2",
+"room": 42,
+"at": [
+-34.81,
+-83.12,
+4.4
+],
+"name": "Silk with flowers in medallions",
+"text": "H. P. Mutters & Zoon of The Hague made this room, and a photograph of it survives. The walls are silk damask: oval medallions, each with a bunch of flowers, hung on ribbons and beads, repeating every six inches across and sixteen up. We took the pattern from the photograph of March 1912. A Hague newspaper named the paint, cream lacquer, and the furniture, satin mahogany with inlay, but not the colour of the silk. One specialist rules out pink, blue and green. Our gold is a guess.",
+"grade": "P",
+"source": "Photograph of B-58, Harland & Wolff, March 1912; De Nieuwe Courant, The Hague, 25 November 1910",
+"link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+},
+{
+"section": "deckD2",
+"room": 45,
+"at": [
+27.86,
+75.25,
+4.4
+],
+"name": "The pattern of Titanic’s own carpet",
+"text": "A carpet from Titanic’s cabins survives in small pieces, one kept by a worker at the shipyard, another by steward Frederick Dent Ray. It is wool, cut pile on a canvas back, woven in strips 27 inches wide and sewn together. Crosses of four leafy husks stand on a slanting lattice, nearly seven inches apart, with five small dots between them. We drew this carpet from the piece in the museum at Greenwich. The real one is green on green. Our blue is a guess, and no paper says which cabins had the pattern.",
+"grade": "P",
+"source": "Carpet from a Titanic stateroom, National Maritime Museum, Greenwich, ZBA3038; Bonhams, sale 19599, lot 2022",
+"link": "https://www.rmg.co.uk/collections/objects/rmgc-object-262679"
+},
+{
+"section": "deckD2",
+"room": 44,
+"at": [
+36.79,
+61.51,
+4.4
+],
+"name": "Folding berths over mahogany beds",
+"text": "In 2001 a robot camera went through these cabins on the wreck, from D-23 to D-37. The mahogany beds were still there, worn thin, and the upper berths had dropped on to them. The Shipbuilder calls those Pullman berths: hinged to the wall, shut up by day as here, let down for a second or third person. One cabin door still stood, with white paint on it. The joinery follows a three berth room on Olympic’s C Deck, photographed in 1911.",
+"grade": "P",
+"source": "Ken Marschall, “James Cameron’s Titanic Expedition 2001”, page 4; The Shipbuilder, June 1911, p. 91 and Fig. 109",
+"link": "https://web.archive.org/web/20100708001156/http://marconigraph.com:80/titanic/cameron/cameron4.html"
+},
+{
+"section": "deckD2",
+"room": 65,
+"at": [
+14.6,
+65.63,
+4.4
+],
+"name": "A star inside a belt",
+"text": "The bed cover is white damask, a cloth that shows its pattern only in the turn of the weave. In the middle is the company’s star inside a belt lettered White Star Line, with shells, leaf sprays and a key border round it. We redrew it from covers that survive. A collector who has handled them writes that first and second class used this kind from Olympic’s first voyage to the early 1930s. For Titanic it is likely, but no paper of 1912 says so.",
+"grade": "O",
+"source": "Jonathan Quayle, “White Star Line, RMS Olympic & Titanic era blankets”, Pursers Locker, 15 July 2018",
+"link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+},
+{
+"section": "deckD2",
+"room": 3,
+"at": [
+24.18,
+127.13,
+4.4
+],
+"name": "Horsehair on the chairs",
+"text": "The chair seat is drawn as horsehair: a cotton warp crossed with long hair from horses’ tails, which makes a stiff, glossy cloth that hardly wears out. The Shipbuilder’s photograph of a three berth room on Olympic shows a dark seat with rows of small light spots, and we copied those. Later writers name horsehair for the first class cabins. We found no paper of 1912 that does, and the picture could also show a printed cloth. The black is a guess.",
+"grade": "O",
+"source": "The Shipbuilder, June 1911, p. 96, Fig. 109; later accounts of the first class cabins for the word horsehair",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckD4",
+"room": 13,
+"at": [
+30.8,
+-466.4,
+4.4
+],
+"name": "Moquette on the sofa",
+"text": "The sofa is covered in moquette, a woollen pile cloth with part of its loops cut and part left whole. The Shipbuilder names it for the second class cabins of both ships. The pattern follows a photograph of Olympic’s cabin E-89: toothed palmettes on forked stems, baskets and garlands, a pale scribble over the whole ground. One repeat is 21 inches. The navy, cream and touch of red come from the company’s own coloured picture of such a cabin, a painter’s colours and not a sample.",
+"grade": "O",
+"source": "The Shipbuilder, June 1911, p. 100; photograph of Olympic’s E-89, National Maritime Museum, G10779; White Star Line brochure, 1911",
+"link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20503"
+},
+{
+"section": "deckD4",
+"room": 38,
+"at": [
+17.3,
+-448.5,
+4.4
+],
+"name": "A curtain for each berth",
+"text": "In second class each berth had its own curtain, on a rod with rings. This one is drawn after photographs of Olympic’s cabins E-89 and E-90: scaled pomegranates in a wavy band, curling petals, willow leaves on winding stems, one repeat every two feet. We made it a printed cotton, but the pictures cannot tell print from weave. The cream ground, red flowers and yellow green leaves come from the company’s coloured picture of a second class cabin.",
+"grade": "O",
+"source": "Photographs of Olympic’s cabins E-89 and E-90, National Maritime Museum, G10779 and G10780; White Star Line brochure, 1911",
+"link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504"
+},
+{
+"section": "deckD4",
+"room": 1,
+"at": [
+23.9,
+-539.7,
+4.4
+],
+"name": "Woven in red and cream, 1911",
+"text": "The cover on the berth is cotton, woven in red and cream. In the middle a belt and buckle lettered White Star Line runs round the company’s flag. Daisies and leaves fill a ground of fine stripes, inside two leaf borders. We redrew it from a cover with the date 1911 woven into its edge. Its owner believes it was made for Olympic and that Titanic had the same. No paper proves it. A photograph of a cabin on Olympic shows a darker cover with another pattern; the four berth cabins on F and G Deck have that one here.",
+"grade": "L",
+"source": "Jonathan Quayle, “White Star Line, RMS Olympic & Titanic era blankets”, Pursers Locker, 15 July 2018; Byron Company, photograph of a third class cabin on Olympic",
+"link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+},
+{
+"section": "deckD3",
+"room": 36,
+"at": [
+41.5,
+-288.4,
+4.4
+],
+"name": "Fifty four feet of hospital",
+"text": "The British inquiry put the hospital here, on the starboard side across from the second class pantry: a row of rooms for patients and their attendants, 54 feet long in all. How they were furnished nobody recorded. The white iron cots, the linen, the wool blankets and the glazed medicine cabinet are our guess. In the crew’s own hospital, forward on C Deck, a camera on the wreck found metal berths in 2001, each with a guard to keep a patient from rolling out.",
+"grade": "G",
+"source": "British inquiry report, 1912, “D Deck”; Ken Marschall, “James Cameron’s Titanic Expedition 2001”, page 3",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php"
+},
+{
+"section": "deckD2",
+"room": 17,
+"at": [
+-5.5,
+35.6,
+4.4
+],
+"name": "Wooden stalls that still stand",
+"text": "In 2001 a robot camera looked into the ladies’ lavatory beside D-35 on the wreck. The wooden stalls were still standing, and a gilt rosette still sat at the top corner of one. Our stalls follow a plumbing journal of 1911 that described Olympic’s: dark framing, obscured glass, wire mesh above. The octagonal floor tiles follow some that survive from a ladies’ lavatory on Olympic. That this room had the same floor is a guess. The stalls and basins stand where White Star’s plan of December 1911 draws them.",
+"grade": "P",
+"source": "Ken Marschall, “James Cameron’s Titanic Expedition 2001”, page 4; Modern Sanitation, December 1911; White Star Line first class plan, December 1911, shiphistory.org",
+"link": "https://web.archive.org/web/20100708001156/http://marconigraph.com:80/titanic/cameron/cameron4.html"
+},
+{
+"section": "deckD2",
+"room": 10,
+"at": [
+-0.6,
+104.9,
+4.4
+],
+"name": "A bath by the half hour",
+"text": "Most first class cabins had no bath of their own. A modern history says that passengers booked a public bath with the bath steward, half an hour at a time, and that these baths ran with salt water only. The list of the ship’s stores counts 7,500 bath towels. The tub with its rolled rim and the painted steel walls follow a photograph of a bath room on Olympic. The red and cream linoleum follows what explorers remember from private baths on the wreck; its exact drawing is a guess. Which way each tub lay comes from White Star’s own plan of December 1911.",
+"grade": "L",
+"source": "Beveridge and others, Titanic: The Ship Magnificent, vol. 2, chs. 2 and 7, synopses; photograph of a bath room on Olympic, Harland & Wolff H1530; White Star Line first class plan, December 1911, shiphistory.org",
+"link": "https://web.archive.org/web/20080721191407/http://titanic-theshipmagnificent.com/synopsis/chapter26-03/"
+},
+{
+"section": "deckD4",
+"room": 33,
+"at": [
+27.4,
+-407.8,
+4.4
+],
+"name": "White earthenware round the lamps",
+"text": "The Shipbuilder says many of the lamp fittings in the passenger rooms were majolica, a glazed earthenware, because it does not tarnish like metal. Photographs of Olympic’s second class entrance and smoking room show them: white, moulded in relief, with a bare globe and no shade. Ours are drawn from those. The plain red linoleum is a guess, for no picture shows the floor of a second class passage.",
+"grade": "O",
+"source": "The Shipbuilder, June 1911, p. 112; photographs of Olympic, National Maritime Museum, G10776 and G10778",
+"link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20500"
+},
+{
+"section": "deckD3",
+"room": 0,
+"at": [
+12.8,
+-198.1,
+4.4
+],
+"name": "Ten thousand pieces of plate",
+"text": "The restaurant’s plate, about 10,000 pieces with a great duck press, came from the Goldsmiths and Silversmiths Company of London. Spoons, forks and other small pieces, more than 21,000, came from Elkington of Birmingham. The Shipbuilder lists what stood in the pantries: hot closets, bain-maries, presses for entrées, silver coffee apparatus, automatic egg boilers, electric hot plates. It prints no picture of them. The cupboards, plate racks and hot press here are a guess at plain ship’s joinery.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, pp. 104, 105",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckE2",
+"room": 44,
+"at": [
+36.68,
+61.98,
+4.4
+],
+"name": "Cream wool with blue stripes",
+"text": "Under the white cover, at the head, is a wool blanket, cream with blue stripes. The stripes show in The Shipbuilder’s photograph of a single room on Olympic. A blanket that came from that ship, by the account of the dealer who has it, is cream too, with the letters W.S.L. and stripes in pale blue. It is later, about 1920. The list of Titanic’s stores counts 7,500 blankets and gives no colour, so the blue is a guess.",
+"grade": "O",
+"source": "The Shipbuilder, June 1911, p. 95, Fig. 107; Jonathan Quayle, Pursers Locker, 15 July 2018; list of the ship’s stores",
+"link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+},
+{
+"section": "deckE3",
+"room": 9,
+"at": [
+14.63,
+-71.71,
+4.4
+],
+"name": "A skirt of figured silk",
+"text": "The gathered skirt of this oak bed is drawn as a figured silk, with ribbons of leaves and sprays of flowers, two feet from one repeat to the next. It follows The Shipbuilder’s photograph of C-63 on Olympic, where the cloth has the gloss of silk and the bed cover is plain and pale, as here. The mahogany beds have a printed cotton instead. No paper names either cloth. The grey green is a guess, and so is the same silk on the sofa.",
+"grade": "O",
+"source": "The Shipbuilder, June 1911, p. 90, Fig. 99",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckE6",
+"room": 4,
+"at": [
+32,
+-418,
+4.4
+],
+"name": "Tiles that came ashore",
+"text": "Second class cabins had floors of linoleum tile, The Shipbuilder says. Tiles from Olympic survive: rubber and cork linoleum, each with a cross that has lily shaped ends and a round middle, light on dark and dark on light by turns. Some are green and cream, some red and cream. We laid the red ones, six inches square, because the company’s coloured picture of a second class cabin shows a brick red floor. That the cabins had the cross is a guess.",
+"grade": "O",
+"source": "Linoleum tile from Olympic’s second class, Titanic Historical Society, Indian Orchard; The Shipbuilder, June 1911, p. 100",
+"link": "https://www.titanicmuseum.org/artefacts/rms-olympic-second-class-linoleum-tile/"
+},
+{
+"section": "deckE4",
+"room": 11,
+"at": [
+13.55,
+-156.87,
+4.4
+],
+"name": "Carpet for a cabin sold either way",
+"text": "Rooms E-43 to E-88 could be sold as first or second class, whichever was wanted. A modern history says that they had carpet, where ordinary second class cabins had linoleum. This one is drawn after a photograph of cabin E-89 on Olympic: a dark net of small diamonds, a little more than an inch wide, with a four petalled flower in each. The picture is black and white. The dull red and fawn are a guess.",
+"grade": "O",
+"source": "Photograph of Olympic’s cabin E-89, 1911, public domain; Beveridge and others, Titanic: The Ship Magnificent, vol. 2, p. 395, as cited in Wikipedia",
+"link": "https://commons.wikimedia.org/wiki/File:2nd_Class_Cabin_E-89_of_the_Olympic.jpg"
+},
+{
+"section": "deckE2",
+"room": 15,
+"at": [
+-22.8,
+93.9,
+4.4
+],
+"name": "What one photograph shows",
+"text": "This cabin follows one photograph, taken on Olympic by the Byron Company of New York. It shows berths of dark polished wood with white metal catches, a pillow in a dark and white check, a sheet turned down over a dark cover with pale frames and leaves, and a plain floor without pattern. The basin is fixed, with a white china tank above it and one brass tap. The picture is black and white. The blue of the check and the red of the cover are guesses, and so is the part of the cover that the picture does not show. The red brown floor comes from the company’s coloured picture.",
+"grade": "O",
+"source": "Byron Company, New York, photograph of a third class cabin on Olympic; White Star Line brochure, 1911",
+"link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg"
+},
+{
+"section": "deckE2",
+"room": 0,
+"at": [
+-35.97,
+20.67,
+4.4
+],
+"name": "Galvanised berths for the crew",
+"text": "Hoskins & Sewell of Birmingham, who made the brass beds upstairs, also made the berths for the whole crew: iron, galvanised, in two tiers. The plan gives this room 42 stewards. What they slept on is not recorded. A modern history gives hair mattresses to the firemen and straw ones to the cheapest third class cabins, so the striped ticking and the grey wool blanket are a guess. So are the shape of the frames, the lockers, the table and the benches.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, pp. 100, 102; Beveridge and others, Titanic: The Ship Magnificent, vol. 2, chs. 9 and 10, synopses",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckE2",
+"room": 53,
+"at": [
+-14.0,
+62.0,
+4.4
+],
+"name": "Eight and a half feet wide",
+"text": "The British inquiry gives the width, about eight and a half feet, and the name, the working passage. The crew called it Scotland Road. It ran along the port side from the cross passage forward right to the stern, and third class used it too, to reach the stair to their dining rooms, twenty feet wide. Stewards, petty officers and engineers lived between it and the ship’s side, in 475 feet of rooms. No photograph of it is known, so the walls follow other passages on Olympic.",
+"grade": "P",
+"source": "British inquiry report, 1912, “E Deck”",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php"
+},
+{
+"section": "deckE3",
+"room": 43,
+"at": [
+-14.0,
+-52.0,
+4.4
+],
+"name": "Slotted doors, white boards",
+"text": "One photograph shows a passage on Olympic’s E Deck. The wall is white framing in tall narrow panels. The doors have upright slots at the top, a plain panel below and a small louvre at the foot, so that air could pass. We used that wall and those doors along the rooms on this side. Across the way is the steel of the boiler casing, painted white. The photograph does not say whose passage it was, so using it here is a guess.",
+"grade": "O",
+"source": "Photograph of a passage on Olympic’s E Deck, Wikimedia Commons",
+"link": "https://commons.wikimedia.org/wiki/File:E_Deck_corridor_Olympic.jpg"
+},
+{
+"section": "deckE5",
+"room": 35,
+"at": [
+-27.9,
+-262.0,
+4.4
+],
+"name": "Two hundred miles of cable",
+"text": "The electric cables ran through the ship along its main passages, more than 200 miles of them, The Shipbuilder says. They fed boxes of fuses, and from each box thin wires went to the lamps, motors and heaters nearby. The tray under the ceiling and the iron boxes on the wall stand for that. The journal pictures one such box. On the wreck, fallen pipes block part of this passage. Where the boxes hung here is a guess.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 111 and Fig. 127",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckE1",
+"room": 32,
+"at": [
+-32.1,
+161.2,
+4.4
+],
+"name": "Slate in third class, marble in first",
+"text": "A modern history gives the fittings. In third class the urinals stood between slabs of oiled slate; first and second class had marble. The closets were white glazed fireclay stamped with the word leadless, and one of a pattern by Shanks has been seen in the field of wreckage. The white partitions, the row of basins on iron brackets and the plain floor are our guess, because no picture of a third class lavatory is known.",
+"grade": "L",
+"source": "Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 3, synopsis",
+"link": "https://web.archive.org/web/20080721191407/http://titanic-theshipmagnificent.com/synopsis/chapter26-03/"
+},
+{
+"section": "deckE1",
+"room": 0,
+"at": [
+14.2,
+175.0,
+4.4
+],
+"name": "No gates to the ceiling",
+"text": "The passages of third class were not closed by gates from floor to ceiling. The authors of the fullest modern history of the ship found no evidence for any. Folding lattice gates of the Bostwick kind marked a few points that third class passengers were not to pass. We have drawn none, because we do not know exactly where they stood. The white walls and slotted doors follow a photograph from Olympic’s E Deck; the red brown floor is a guess.",
+"grade": "L",
+"source": "Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 28, synopsis",
+"link": "https://web.archive.org/web/20080720053230/http://titanic-theshipmagnificent.com/synopsis/chapter28-01/"
+},
+{
+"section": "deckF2",
+"room": 3,
+"at": [
+-29.5,
+13.1,
+4.4
+],
+"name": "Eighteen thousand sheets",
+"text": "The report of the inquiry puts the linen rooms here, in the same compartment as the swimming bath. The list of the ship’s stores gives the quantities: 15,000 single and 3,000 double sheets, 15,000 pillow slips, 7,500 blankets, 3,600 bed covers, 45,000 napkins, 6,000 tablecloths and 25,000 fine towels. It does not say who wove them. The slatted shelves and the neat piles are our guess, for nobody described the rooms.",
+"grade": "P",
+"source": "List of the ship’s stores, GG Archives; British inquiry report, 1912, “F Deck”",
+"link": "https://www.ggarchives.com/OT/Titanic/04-Provisions.html"
+},
+{
+"section": "deckF2",
+"room": 2,
+"at": [
+-25.0,
+29.6,
+4.4
+],
+"name": "No laundry on board",
+"text": "The washing was not done at sea. Used sheets, towels and table linen waited in this room and went ashore at Southampton, to the laundries that worked for the liners, by the account of a collector of White Star linen. That may be why the list of stores is so long: 18,000 sheets, 45,000 napkins, 25,000 fine towels. The place of the room comes from the plan. The sacks are a guess.",
+"grade": "L",
+"source": "Jonathan Quayle, Pursers Locker, 15 July 2018; list of the ship’s stores, GG Archives",
+"link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+},
+{
+"section": "deckF2",
+"room": 5,
+"at": [
+-35.3,
+102.4,
+4.4
+],
+"name": "Springs for third class",
+"text": "The berths of third class had springs. The Shipbuilder names the mattress, the Orex, made of springs and chain by Hoskins & Sewell of Birmingham for every third class berth on both ships. Rooms were for two, four, six, eight or ten people, and this is one for ten. The dark polished wood and the check pillow follow a photograph of a cabin on Olympic, the red and cream cover one that survives. That this room looked the same is a guess.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 100",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckF5",
+"room": 8,
+"at": [
+41.0,
+-305.7,
+4.4
+],
+"name": "A basin that tips up",
+"text": "The washstand is mahogany, as The Shipbuilder says of the furniture in second class. Its china basin tips up into the cabinet when nobody needs it. Photographs of Olympic’s cabins E-89 and E-90 show such a stand, with a mirror and racks for a carafe and glasses. On Titanic’s wreck white basins of this kind lie among the first class cabins of the top deck. This narrower stand, without the flap of the larger one, is our guess for smaller rooms.",
+"grade": "O",
+"source": "Photographs of Olympic’s cabins E-89 and E-90, National Maritime Museum, G10779 and G10780; Ken Marschall, 2001, page 3",
+"link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504"
+},
+{
+"section": "deckF4",
+"room": 1,
+"at": [
+41.0,
+-175.1,
+4.4
+],
+"name": "A galley for third class",
+"text": "Third class had its own galley here, beside its dining rooms, with pantries and a large bakery. The Shipbuilder thought that a first class chef of some years before would have envied it. Henry Wilson & Co. of Liverpool supplied all the cooking gear in both ships. No picture of this galley is known, so the form of the range, the copper pans, the white tiles and the ribbed floor are a guess.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 104",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckF3",
+"room": 2,
+"at": [
+-27.2,
+-45.7,
+4.4
+],
+"name": "One of fifteen steel walls",
+"text": "The wall across the after end of this room stands on the line of a watertight bulkhead, one of fifteen in the ship. Forward they rose to E Deck, aft to D Deck, The Shipbuilder says. The twelve doors at the bottom, between boilers and engines, could be let go from the bridge with one switch and closed in 25 to 30 seconds. Doors higher up were worked by hand. The plan gives this room to fifteen cooks. How the rivets and stiffeners stood on this wall is a guess.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 25; British inquiry report, 1912, “Structure”",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepStructure.php"
+},
+{
+"section": "deckF3",
+"room": 1,
+"at": [
+7.2,
+-129.4,
+4.4
+],
+"name": "Fans called Sirocco",
+"text": "At least sixty four electric fans aired the passenger and crew quarters, The Shipbuilder says, of the Sirocco type made by Davidson of Belfast. Some blew gently warmed air into the passages and cabins; others drew the stale air out of lavatories, galleys and pantries. This room stands beside the boiler casing, where the plan marks a fan. The drum shaped housing, the motor and the grey paint are our guess at such a machine.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, pp. 49, 105, 106",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckF4",
+"room": 8,
+"at": [
+28.8,
+-243.5,
+4.4
+],
+"name": "A floor spread wet",
+"text": "The floor is bare composition, spread wet over the steel and left to set. The Shipbuilder names it: Harding’s Litosilo, used on every deck that was not open to the weather. Elsewhere linoleum and carpet lie on top of it. On the wreck it has come loose and stands up in broken slabs. No paper gives its colour in a crew passage. Later writers call it orange red, and our red brown is a guess.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 22; Ken Marschall, “James Cameron’s Titanic Expedition 2001”, page 4",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckG4",
+"room": 2,
+"at": [
+-28.4,
+-431.9,
+4.4
+],
+"name": "A white cover in relief",
+"text": "The white bed cover is cotton with its pattern woven in relief: a belt round a star, fans, leaves and stepped bands. It follows a company cover that survives, and a photograph of cabin E-90 on Olympic shows a faint raised figure of the same kind on the lower berth. Under it is a spring mattress with a name, the Tapex, which Hoskins & Sewell of Birmingham fitted to every berth of first and second class on both ships, The Shipbuilder says.",
+"grade": "O",
+"source": "Photograph of Olympic’s cabin E-90, National Maritime Museum, G10780; The Shipbuilder, June 1911, p. 100; Jonathan Quayle, Pursers Locker, 2018",
+"link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504"
+},
+{
+"section": "deckG3",
+"room": 2,
+"at": [
+31.3,
+-378.8,
+4.4
+],
+"name": "Cold rooms for beef and mutton",
+"text": "Beef and mutton had separate cold rooms, and so had poultry, fish, milk, fruit, vegetables, bacon and cheese. J. & E. Hall of Dartford made the machines, which cooled brine for the pipes on the walls. All those pipes were galvanised. The list of stores gives 75,000 pounds of fresh meat. A modern history adds walls of polished pine and slats to guard the pipes. The rail, the hooks and the muslin round the meat are our guess.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 67; list of the ship’s stores; Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 12, synopsis",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckG1",
+"room": 38,
+"at": [
+-12.5,
+188.0,
+4.4
+],
+"name": "Twenty six rooms",
+"text": "On Olympic this part of G Deck was one open space with 164 berths. Titanic had 26 closed rooms here instead, for 106 people, by the report of the British inquiry. How the rooms were fitted it does not say. The white walls and slotted doors follow a photograph from Olympic’s E Deck, and the red brown floor the company’s coloured picture of a third class cabin.",
+"grade": "P",
+"source": "British inquiry report, 1912, “G Deck”; The Shipbuilder, June 1911, p. 69",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php"
+},
+{
+"section": "deckG1",
+"room": 47,
+"at": [
+-20.21,
+155.22,
+4.4
+],
+"name": "First class baggage",
+"text": "The inquiry’s report names this compartment: the first class baggage room, next to the post office and the racquet court. More baggage lay on the orlop deck below. Which trunks stood here nobody can say. The shapes are ordinary ones of the time, drawn by us: brown leather with straps, painted canvas with wooden slats, brass corners and locks. Not one is copied from a trunk known to have been on board.",
+"grade": "P",
+"source": "British inquiry report, 1912, “G Deck”",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php"
+},
+{
+"section": "deckO1",
+"room": 0,
+"at": [
+22.1,
+189.4,
+4.4
+],
+"name": "What the manifest says",
+"text": "Newspapers of the time put the cargo at about 1,400 tons, worth about 420,000 dollars. The manifest, printed in New York a week after the loss, names the goods firm by firm: 100 bales of walnuts, 75 cases of anchovies, 12 cases of cotton lace, three of silk goods, eleven of feathers, and 76 cases of dragon’s blood, which is a red resin. Where each lot was stowed is not known. The cases and the way they are stacked are a guess.",
+"grade": "P",
+"source": "Cargo manifest, New York Times, 21 April 1912, p. 5, as reprinted by GG Archives",
+"link": "https://www.ggarchives.com/OT/Titanic/04-Provisions.html"
+},
+{
+"section": "deckO2",
+"room": 1,
+"at": [
+-29.2,
+-367.5,
+4.4
+],
+"name": "The names on the cases",
+"text": "Three names on these cases belong to firms that did supply the ship. C. G. Hibbert & Co. had their bottled beer photographed in 1912 under boards with the name Titanic, and used the picture as an advertisement. Oakley & Watling had their business in the High Street of Southampton. Palethorpes advertised with the sausages they had put on board. In the photograph the names hang on boards and the cases are plain. Names stencilled on the wood are our guess.",
+"grade": "L",
+"source": "Photograph of beer for Titanic, C. G. Hibbert & Co., 1912, GG Archives; Mary Taylor, Hampshire HistBites, 13 April 2022; Titanic Voices, p. 51, as quoted by later writers",
+"link": "https://www.ggarchives.com/OT/Titanic/04-Provisions.html"
+},
+{
+"section": "deckO2",
+"room": 6,
+"at": [
+-22.7,
+-343.1,
+4.4
+],
+"name": "A cool room for champagne",
+"text": "Champagne had a cool room to itself. The Shipbuilder lists it beside separate ones for mineral water and for wines and spirits. The stores for the voyage came to 1,500 bottles of wine, 850 of spirits, 15,000 of mineral water and 20,000 of beer and stout. Which houses the champagne came from the list does not say. The shelves and what stands on them are a guess; the pine of the walls is reported by a modern history only.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, p. 67; list of the ship’s stores, GG Archives",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckO1",
+"room": 4,
+"at": [
+1.4,
+218.2,
+4.4
+],
+"name": "One stair down, one stair up",
+"text": "Two spiral stairs stand side by side here. Firemen used one to go down to the boilers and the other to come up, leading fireman Charles Hendrickson told the British inquiry. They run from D Deck to a tunnel just above the bottom of the ship, so that the men could reach the boiler rooms without crossing any passenger deck. In 2001 a camera looked down both on the wreck and saw the steps winding out of sight under silt. The form of treads and rails is a guess.",
+"grade": "P",
+"source": "Testimony of Charles Hendrickson, British inquiry, 1912; British inquiry report, “D Deck”; Ken Marschall, 2001, page 4",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq05Hendrickson03.php"
+},
+{
+"section": "deckE2",
+"room": 54,
+"at": [
+0.0,
+14.5,
+4.4
+],
+"name": "Where the lifts began",
+"text": "The three first class lifts started here. The builders’ plan of 1911 draws them side by side, opening on this passage. From here up to the Promenade Deck was a climb of 37 feet 6 inches, and it took a little over twenty seconds. Wait at a gate and a cage comes. No picture of this landing is known, so its plain white front is our guess.",
+"grade": "P",
+"source": "The Shipbuilder, June 1911, plan of E Deck and pp. 106 to 107",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckE2",
+"room": 15,
+"at": [
+-26.6,
+93.2,
+5.6
+],
+"name": "Four berths",
+"text": "Most of third class on Titanic slept in cabins, not in the open dormitories of older ships. Four strangers might share a room of this size.\n\nOf 706 people in third class, 178 were saved.",
+"grade": "O",
+"source": "Byron Company, New York, photograph of a third class cabin on Olympic, about 1911; British inquiry report, 1912",
+"link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+"pic": [
+"third.jpg",
+"A third class cabin on Olympic, about 1911, by the Byron Company of New York."
+],
+"why": "The cabin follows a photograph taken on Olympic. No photograph of one of Titanic’s is known to us."
+},
+{
+"section": "deckE2",
+"room": 15,
+"at": [
+-24.7,
+95.3,
+2.7
+],
+"name": "The washstand",
+"text": "A china tank on the wall fed the basin below through a small tap. Everyone in the cabin shared it.",
+"grade": "O",
+"source": "Byron Company, New York, photograph of a third class cabin on Olympic, about 1911",
+"link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+"pic": [
+"third.jpg",
+"The tank, basin and folded towels."
+],
+"why": "Every part, down to the plug on its chain, can be seen in the photograph."
+},
+{
+"section": "deckE2",
+"room": 15,
+"at": [
+-24.3,
+96.0,
+4.95
+],
+"name": "Folded towels",
+"text": "Someone took the trouble to fold the towels into fans and stand them in the glasses, perhaps for the photographer.",
+"grade": "O",
+"source": "Byron Company, New York, photograph of a third class cabin on Olympic, about 1911",
+"link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+"pic": [
+"third.jpg",
+"Towels fanned out in the glasses."
+],
+"why": "Copied from the photograph. Whether passengers found their cabins like this is not known."
+},
+{
+"section": "deckE2",
+"room": 15,
+"at": [
+-27.4,
+91.6,
+2.35
+],
+"name": "Checked pillows",
+"text": "Each berth has a checked pillow, a white sheet and a dark patterned cover.",
+"grade": "O",
+"source": "Byron Company, New York, photograph of a third class cabin on Olympic, about 1911",
+"link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+"pic": [
+"third.jpg",
+"Checked pillows and white sheets."
+],
+"why": "The checks, the folded sheet and the cover are in the photograph; it is black and white, so the colours of the checks and of the cover are a guess. We laid the two corners of the cover that can be seen flat by calculation and drew them again. The middle of its pattern is ours."
+},
+{
+"section": "deckA2",
+"room": 12,
+"at": [
+-27.04,
+-242.13,
+4.4
+],
+"name": "Thomas Andrews, the builder",
+"text": "Thomas Andrews, 39, led the shipyard men who came along to put small faults right. The printed passenger list gives him no cabin. We know A-36 from his steward, Henry Etches, who brought fruit and tea at seven each morning and saw rolled plans beside the bed. Etches said he was working all the time. He was lost.",
+"grade": "P",
+"source": "Testimony of steward Henry Etches, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq09Etches01.php"
+},
+{
+"section": "deckA1",
+"room": 2,
+"at": [
+-24.17,
+8.79,
+4.4
+],
+"name": "The Dodge family",
+"text": "Dr Washington Dodge, 52, of San Francisco, his wife Ruth and their son Washington, 4, are on the printed list in A-34. Mother and son left in boat 5. The doctor stood back from boat 13 until dining steward Frederick Ray pushed him in and followed. All three were saved.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave, 1912; Frederick Ray, US Senate inquiry",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111263"
+},
+{
+"section": "deckA2",
+"room": 15,
+"at": [
+27.04,
+-242.13,
+4.4
+],
+"name": "Father Browne and his camera",
+"text": "Francis Browne, 32, was training to be a priest. An uncle gave him a ticket as far as Queenstown, and his photographs of those two days show rooms and people we would never have seen. The number A-37 comes from later writers. Steward Etches said one of the two cabins here was empty, which fits: Browne left on 11 April.",
+"grade": "L",
+"source": "Biography of Francis Browne; Henry Etches, US Senate inquiry; the list of 1912 does not name him",
+"link": "https://en.wikipedia.org/wiki/Francis_Browne"
+},
+{
+"section": "deckA1",
+"room": 30,
+"at": [
+27.62,
+98.49,
+4.4
+],
+"name": "James Clinch Smith’s piece of ice",
+"text": "The printed list puts James Clinch Smith, 56, in A-7. A later study found signs that he was moved to a better room. After the collision his friend Colonel Gracie met him by the stairs. Mr Smith opened his hand and showed him a flat piece of ice, a souvenir to take home. He was lost.",
+"grade": "L",
+"source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+"link": "https://www.gutenberg.org/ebooks/67584"
+},
+{
+"section": "deckA1",
+"room": 29,
+"at": [
+27.5,
+86.6,
+4.4
+],
+"name": "Edith Rosenbaum and her musical pig",
+"text": "Edith Rosenbaum, a fashion writer, remembered a large cabin near the front, with a bath and a window on the promenade. Researchers name A-11; the printed list leaves her out. Steward Wareham fetched her toy pig, a present from her mother that played a tune when its tail was turned. She was saved in boat 11. The steward was lost.",
+"grade": "L",
+"source": "Her own account; the cabin number is from later researchers",
+"link": "http://www.paullee.com/titanic/ERussell.php"
+},
+{
+"section": "deckA1",
+"room": 13,
+"at": [
+-26.86,
+62.43,
+4.4
+],
+"name": "Travelling as Mr and Mrs Morgan",
+"text": "Sir Cosmo Duff Gordon, 49, and his wife Lucy, 48, a famous dressmaker, are on the printed list as Mr and Mrs Morgan, in A-16 and A-20. She wrote of pink curtains and an electric heater. They were saved in boat 1, which left with twelve people in it and had room for forty.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave, 1912",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111265"
+},
+{
+"section": "deckA1",
+"room": 26,
+"at": [
+27.26,
+62.25,
+4.4
+],
+"name": "Two names for one cabin",
+"text": "George Rheims, 36, swore in 1913 that his cabin was A-21. The printed list gives one berth in it to John Brady, 41, so the two may have shared. After the shock Mr Rheims met his brother-in-law, Joseph Loring, at the top of the stairs. He was saved from the half flooded boat A. The other two were lost.",
+"grade": "P",
+"source": "Sworn deposition of George Rheims, 14 November 1913",
+"link": "https://www.titanicinquiry.org/lol/depositions/rheims01.php"
+},
+{
+"section": "deckA1",
+"room": 16,
+"at": [
+19.07,
+50.46,
+4.4
+],
+"name": "Algernon Barkworth’s locked door",
+"text": "Algernon Barkworth, 47, from Hessle in Yorkshire, is listed in A-23. He told a newspaper at home that when he came back a second time his door was locked. He jumped, swam, and got on to the upturned boat B. Cabins were being locked against thieves, a steward told Colonel Gracie.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; story from the Hull Daily Mail, 1912",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+},
+{
+"section": "deckA1",
+"room": 11,
+"at": [
+-26.93,
+50.65,
+4.4
+],
+"name": "Washington Roebling’s last visit",
+"text": "Washington Roebling, 31, was a nephew of the chief engineer of the Brooklyn Bridge. He is listed in A-24. Elizabeth Shutes wrote that he came to her cabin, took her and young Margaret Graham upstairs, saw them into boat 3 and stepped back on deck. He was lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Miss Shutes in Gracie’s book, 1913",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+},
+{
+"section": "deckA1",
+"room": 6,
+"at": [
+27.24,
+37.47,
+4.4
+],
+"name": "Edith Evans gave up her place",
+"text": "Edith Evans, 36, is listed in A-29. At the last boat she would not go before Caroline Brown, a lady in Colonel Gracie’s care. “You go first,” she said. “You are married and have children.” Mrs Brown was saved. Miss Evans could not get in after her. She was one of four women in first class who were lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+"link": "https://www.gutenberg.org/ebooks/67584"
+},
+{
+"section": "deckB2",
+"room": 9,
+"at": [
+-19.3,
+-40.69,
+4.4
+],
+"name": "Bruce Ismay’s suite",
+"text": "Bruce Ismay, 49, was the head of the White Star Line. “B-52 is the room I had,” he told the Senate. In London he was less sure and said 52 or 56, and a steward remembered 48 or 50. Researchers give him the whole port suite, B-52, B-54 and B-56. He was saved in boat C.",
+"grade": "P",
+"source": "Testimony of Bruce Ismay, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq01Ismay01.php"
+},
+{
+"section": "deckB2",
+"room": 0,
+"at": [
+19.3,
+-40.69,
+4.4
+],
+"name": "Mrs Cardeza’s fourteen trunks",
+"text": "Charlotte Cardeza, 58, and her son Thomas, 36, had B-51, B-53 and B-55, with her maid Anna Ward and his valet Gustave Lesueur. Her claim for the things she lost fills nearly twenty pages: fourteen trunks, four suitcases and three crates. All four people were saved in boat 3.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; her claim, US National Archives",
+"link": "https://docsteach.org/document/claim-of-charlotte-d-m-cardeza/"
+},
+{
+"section": "deckB3",
+"room": 55,
+"at": [
+-37.62,
+-240.33,
+4.4
+],
+"name": "The Carter family",
+"text": "William Carter, 36, his wife Lucile and their children Lucile, 13, and William, 11, had B-96 and B-98. Their steward, Henry Etches, said that the valet, Alexander Cairns, slept in 96, the inside cabin. Mrs Carter and the children were saved in boat 4 and Mr Carter in boat C. Mr Cairns was lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Henry Etches, US Senate inquiry",
+"link": "https://www.titanicinquiry.org/USInq/AmInq09Etches01.php"
+},
+{
+"section": "deckB3",
+"room": 42,
+"at": [
+-35.81,
+-193.39,
+4.4
+],
+"name": "Benjamin Guggenheim and his secretary",
+"text": "Benjamin Guggenheim, 46, and Victor Giglio, 24, are listed in B-84. Steward Etches woke them and put a lifebelt on Mr Guggenheim. “This will hurt,” he said. Etches told him there was plenty of time and to put on some clothes, and came back for him a few minutes later. Both men were lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Henry Etches, US Senate inquiry",
+"link": "https://www.titanicinquiry.org/USInq/AmInq09Etches01.php"
+},
+{
+"section": "deckB1",
+"room": 16,
+"at": [
+41.34,
+7.03,
+4.4
+],
+"name": "B-49 or B-47? The Bishops",
+"text": "Dickinson Bishop, 25, and his wife Helen, 19, are listed in B-49. Mrs Bishop told the Senate B-47. A steward laughed and said that the ship had “only struck a little piece of ice”, so they went back to bed. A man from a cabin nearby woke them again. They were saved in boat 7, the first to leave.",
+"grade": "G",
+"source": "Passenger list carried by steward Herbert Cave against Helen Bishop, US Senate inquiry",
+"link": "https://www.titanicinquiry.org/USInq/AmInq11BishopH01.php"
+},
+{
+"section": "deckB1",
+"room": 37,
+"at": [
+-40.05,
+77.87,
+4.4
+],
+"name": "Captain Crosby and his family",
+"text": "Edward Crosby, 70, was a shipping man from Milwaukee. His wife Catherine swore that they had cabin 22 and their daughter Harriette 26. When the engines stopped he dressed, went to look, and came back to say: “You will lie there and drown.” The two women were saved. Captain Crosby was lost.",
+"grade": "P",
+"source": "Affidavit of Catherine Crosby, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq18Crosby01.php"
+},
+{
+"section": "deckB1",
+"room": 5,
+"at": [
+40.52,
+50.49,
+4.4
+],
+"name": "Léontine Aubart and her maid",
+"text": "The singer Léontine Aubart, 24, is on the printed list as Mrs Aubert, “and Maid”. The maid had a name too: Emma Sägesser, also 24. The two women were saved in boat 9. Miss Aubart was travelling with Benjamin Guggenheim, whose cabin was B-84.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave, 1912",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+},
+{
+"section": "deckB1",
+"room": 23,
+"at": [
+26.8,
+120.61,
+4.4
+],
+"name": "Miss Allen and her cousin",
+"text": "Elisabeth Allen, 29, shared B-5 with her cousin Georgette Madill, 16. Her aunt, Mrs Robert, had B-3 next door. The aunt’s maid, Emilie Kreuchen, came to the door that night: “Miss Allen, the baggage room is full of water.” Soon the maid’s own cabin, on E Deck, was flooded. All four were saved in boat 2.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Miss Allen in Gracie’s book, 1913",
+"link": "https://www.gutenberg.org/ebooks/67584"
+},
+{
+"section": "deckB1",
+"room": 0,
+"at": [
+18.87,
+35.27,
+4.4
+],
+"name": "The architect with the pockets",
+"text": "Edward Kent, 58, an architect from Buffalo, is listed in B-37. He was one of the small circle of friends round the writer Helen Candee. When she had to leave without luggage, she gave him a tiny portrait of her mother and a flask to keep, because he had pockets. He was lost. Both things were found.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; biography of Helen Candee",
+"link": "https://en.wikipedia.org/wiki/Helen_Churchill_Candee"
+},
+{
+"section": "deckB1",
+"room": 27,
+"at": [
+-28.08,
+35.13,
+4.4
+],
+"name": "Major Archibald Butt",
+"text": "Archibald Butt, 46, was military aide to Presidents Roosevelt and Taft. The printed list gives him B-38. Colonel Gracie saw him in the smoking room late that night. Mrs Douglas, leaving in boat 2, saw him standing near by on deck with his friend Clarence Moore. Both men were lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Mahala Douglas, US Senate inquiry",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111263"
+},
+{
+"section": "deckB2",
+"room": 26,
+"at": [
+35.02,
+-107.28,
+4.4
+],
+"name": "The Ryersons on their way home",
+"text": "Arthur and Emily Ryerson booked late, so the printed list leaves them out. She remembered large cabins very far aft on B Deck; researchers name B-57, B-59, B-63 and B-66. At the boat someone tried to stop their son John. “Of course, that boy goes with his mother; he is only 13,” said his father, who was lost.",
+"grade": "G",
+"source": "Affidavit of Emily Ryerson, US Senate inquiry; numbers from later researchers",
+"link": "https://www.titanicinquiry.org/USInq/AmInq16Ryerson01.php"
+},
+{
+"section": "deckB2",
+"room": 34,
+"at": [
+33.43,
+-132.0,
+4.4
+],
+"name": "Charles Hays trusted the ship",
+"text": "Charles Hays, 55, was president of the Grand Trunk Railway of Canada. He is listed in B-69, his daughter and son-in-law, the Davidsons, in B-71. Major Peuchen showed him the ice and said the ship was leaning over. “You can not sink this boat,” said Mr Hays. The two men were lost, the women of the family were saved.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Arthur Peuchen, US Senate inquiry",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264"
+},
+{
+"section": "deckB3",
+"room": 29,
+"at": [
+-41.5,
+-156.15,
+4.4
+],
+"name": "B-76 or B-78? A shut door",
+"text": "William Spencer, 57, his wife Marie and their maid are listed in B-76 and B-80. Steward Etches told of number 78: the door stayed shut, he banged on it with both hands, and a lady called: “Tell me what the trouble is.” He thought the name began with S. The two women were saved. Mr Spencer was lost.",
+"grade": "G",
+"source": "Passenger list carried by steward Herbert Cave against Henry Etches, US Senate inquiry",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+},
+{
+"section": "deckB1",
+"room": 36,
+"at": [
+-27.53,
+81.38,
+4.4
+],
+"name": "At table with Thomas Andrews",
+"text": "Albert and Vera Dick of Calgary are listed in B-20. They ate at Thomas Andrews’s table and remembered how he spoke of his wife, his little girl and his home. After the collision, Mr Dick recalled, he was there at once and said he was going below to look. The Dicks were saved in boat 3.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Albert Dick in Bullock’s book, 1912",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111263"
+},
+{
+"section": "deckB2",
+"room": 66,
+"at": [
+-7.67,
+-84.49,
+4.4
+],
+"name": "Two stewardesses share a cabin",
+"text": "Kate Gold, 42, and Annie Martin, 33, shared a cabin on B Deck near Mr Ismay’s rooms, Mrs Gold told the Daily Mirror in 1912. A steward came to wake them. “Don’t pull my leg at this time of night,” she answered. Both were saved in boat 11. We chose this room because the plan marks it for a stewardess.",
+"grade": "L",
+"source": "Kate Gold in the Daily Mirror, 30 April 1912, as quoted by Paul Lee",
+"link": "http://www.paullee.com/titanic/Isham.php"
+},
+{
+"section": "deckB3",
+"room": 64,
+"at": [
+-40.61,
+-265.98,
+4.4
+],
+"name": "The people of the restaurant",
+"text": "The restaurant had its own staff, about 69 people, most of them Italian or French. The manager was Luigi Gatti, 37, the chef Pierre Rousseau, 49. Only three were saved: the cashiers Ruth Bowker and Mabel Martin, and Paul Maugé, the chef’s secretary. You can find his cabin on E Deck.",
+"grade": "P",
+"source": "Crew lists; testimony of Paul Maugé, British inquiry, 1912",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq19Mauge01.php"
+},
+{
+"section": "deckC2",
+"room": 41,
+"at": [
+-28.0,
+60.65,
+4.4
+],
+"name": "The Allison family",
+"text": "Hudson and Bess Allison of Montreal had C-22 and C-26 with Loraine, 2, baby Trevor, a maid and a nurse. The nurse, Alice Cleaver, took Trevor into boat 11. Mrs Allison would not leave without her husband, a fellow passenger said. Both parents and little Loraine were lost. Trevor was saved.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+},
+{
+"section": "deckC2",
+"room": 60,
+"at": [
+37.5,
+64.59,
+4.4
+],
+"name": "The Fortune family",
+"text": "Mark Fortune, 64, from Winnipeg, was travelling home with his wife Mary, his grown daughters Ethel, Alice and Mabel, and his son Charles, 19. The printed list gives them C-23, C-25 and C-27. The four women were saved in boat 10. Father and son stayed on the ship and were lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave, 1912",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264"
+},
+{
+"section": "deckC2",
+"room": 34,
+"at": [
+-37.31,
+28.49,
+4.4
+],
+"name": "Mrs White and her electric cane",
+"text": "Ella White, 55, had a bad foot and told the Senate that she never left C-32 until the night of the collision. She felt the shock as if the ship “went over about a thousand marbles”. Marie Young, 36, shared the cabin. In boat 8 their only light was the electric lamp in Mrs White’s walking stick.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Ella White, US Senate inquiry",
+"link": "https://www.titanicinquiry.org/USInq/AmInq12White01.php"
+},
+{
+"section": "deckC2",
+"room": 52,
+"at": [
+37.18,
+17.18,
+4.4
+],
+"name": "Where did the Countess sleep?",
+"text": "Noël, Countess of Rothes, 33, and her cousin Gladys Cherry, 30, shared a cabin, but which one? The printed list says C-37, a New York newspaper of 1912 says B-77, and researchers think they were moved to C-77. In boat 8 the Countess took the tiller. Both were saved, and so was the maid, Roberta Maioni.",
+"grade": "G",
+"source": "Passenger list carried by steward Herbert Cave against later sources",
+"link": "https://en.wikipedia.org/wiki/No%C3%ABl_Leslie,_Countess_of_Rothes"
+},
+{
+"section": "deckC2",
+"room": 16,
+"at": [
+14.85,
+68.54,
+4.4
+],
+"name": "Miss Isham, seen by no one",
+"text": "Ann Isham, 50, had C-49. Her family wrote to Colonel Gracie in C-51, next door, to ask about her, but he had never seen his neighbour on the whole voyage. He found nobody who could say where she was that night. She was one of four women in first class who were lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+"link": "https://www.gutenberg.org/ebooks/67584"
+},
+{
+"section": "deckC2",
+"room": 17,
+"at": [
+13.25,
+59.94,
+4.4
+],
+"name": "Colonel Archibald Gracie",
+"text": "Archibald Gracie, 54, told the Senate that he had C-51. On his last Sunday he played racquets, swam in the warm salt water bath, ate a hearty breakfast and went to church in the dining saloon. He went down with the ship, came up again, and spent the night on the upturned boat B. He wrote a book about it.",
+"grade": "P",
+"source": "Testimony and book of Archibald Gracie, 1912 and 1913",
+"link": "https://www.titanicinquiry.org/USInq/AmInq11Gracie02.php"
+},
+{
+"section": "deckC2",
+"room": 20,
+"at": [
+-14.64,
+90.35,
+4.4
+],
+"name": "B-52 or C-52? Hugh Woolner",
+"text": "Hugh Woolner, 45, is in C-52 on the printed list. In the record of the Senate he says B-52, but that was Mr Ismay’s number, so it is surely a slip. He and Mauritz Björnström-Steffansson, 28, whom he had met on board, jumped into boat D while it was being lowered. Both were saved.",
+"grade": "L",
+"source": "Passenger list carried by steward Herbert Cave against Hugh Woolner, US Senate inquiry",
+"link": "https://www.titanicinquiry.org/USInq/AmInq10Woolner01.php"
+},
+{
+"section": "deckC2",
+"room": 21,
+"at": [
+-15.25,
+78.07,
+4.4
+],
+"name": "Margaret Hays and her small dog",
+"text": "Margaret Hays, 24, is listed in C-54. She kept her Pomeranian with her and took it along in boat 7. Afterwards she looked after two little French boys at her house, because she spoke their language and nobody knew who they were. Their mother came for them in May. Researchers put their cabin on F Deck.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; biography of Michel Navratil",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264"
+},
+{
+"section": "deckC3",
+"room": 2,
+"at": [
+31.62,
+-38.16,
+4.4
+],
+"name": "Ida and Isidor Straus",
+"text": "Isidor Straus, 67, one of the owners of Macy’s in New York, and Ida, 63, had C-55 and C-57. Steward Crawford saw her send her maid, Ellen Bird, into boat 8 and then go back to him. “We have been living together for many years, and where you go I go.” Both were lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Alfred Crawford, US Senate inquiry",
+"link": "https://www.titanicinquiry.org/USInq/AmInq01Crawford01.php"
+},
+{
+"section": "deckC3",
+"room": 0,
+"at": [
+-31.31,
+-38.02,
+4.4
+],
+"name": "The Astors: a cabin without proof",
+"text": "John Jacob Astor, 47, was one of the richest men of his time. He and Madeleine, 18, are missing from the printed list. C-62 and C-64 come from later researchers; we found no paper of 1912 that names the rooms. Mrs Astor’s nurse, Caroline Endres, is listed in C-45. Mrs Astor was saved in boat 4. He was lost.",
+"grade": "G",
+"source": "Biography of Madeleine Astor; the numbers are from later researchers",
+"link": "https://en.wikipedia.org/wiki/Madeleine_Astor"
+},
+{
+"section": "deckC3",
+"room": 13,
+"at": [
+34.75,
+-111.75,
+4.4
+],
+"name": "A honeymoon from Madrid",
+"text": "Víctor Peñasco, 24, and Josefa, 22, from Madrid, were on their honeymoon. They had been in Paris when they decided to take the Titanic, their maid Fermina Oliva remembered. The printed list gives them C-65. Josefa and Fermina were saved in boat 8. Víctor was lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Fermina Oliva, interview of 1959",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+},
+{
+"section": "deckC3",
+"room": 44,
+"at": [
+14.95,
+-106.87,
+4.4
+],
+"name": "Fermina Oliva and Saint Joseph",
+"text": "Fermina Oliva, 39, was the maid of the Peñascos in C-65. The printed list gives her C-109; a modern one says C-105. At 87 she remembered that she had been sewing and had just lain down when the ship stopped. She took only the picture of Saint Joseph from above her bed. She was saved in boat 8.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; her interview of 1959",
+"link": "http://www.paullee.com/titanic/DonaFerminaOlivaOcana.php"
+},
+{
+"section": "deckC3",
+"room": 9,
+"at": [
+-34.24,
+-81.0,
+4.4
+],
+"name": "Jack Thayer and his parents",
+"text": "John Thayer, 49, of the Pennsylvania Railroad, his wife Marian and their son Jack, 17, are on the printed list without a number. Researchers give them C-68 and C-70. Mrs Thayer was saved in boat 4. Jack jumped near the end and got on to the upturned boat B. His father was lost.",
+"grade": "L",
+"source": "Biography of Jack Thayer; the list of 1912 names the family without a cabin",
+"link": "https://en.wikipedia.org/wiki/Jack_Thayer"
+},
+{
+"section": "deckC3",
+"room": 14,
+"at": [
+-42.23,
+-164.47,
+4.4
+],
+"name": "The Wideners’ dinner for the captain",
+"text": "George Widener, 50, and Eleanor, 50, from Philadelphia, are listed in C-80 and C-82. On the last evening they gave a dinner in the restaurant for Captain Smith. Daisy Minahan, at a table near by, saw him say good night before a quarter to ten. Mrs Widener was saved in boat 4. Her husband and their son Harry were lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Daisy Minahan, US Senate inquiry",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111267"
+},
+{
+"section": "deckC4",
+"room": 21,
+"at": [
+35.73,
+-237.11,
+4.4
+],
+"name": "Mrs Harris and the cream cake",
+"text": "Renée Harris, 35, slipped on a piece of cream cake on the stairs that Sunday and broke her arm. Dr Frauenthal, a passenger, set it in her cabin. Later she and her husband Henry, 45, were playing cards here when she saw her dresses sway in the closet. Then the ship stopped. She was saved, he was not.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; her own account",
+"link": "http://www.paullee.com/titanic/IHarris.php"
+},
+{
+"section": "deckC4",
+"room": 2,
+"at": [
+-37.81,
+-205.63,
+4.4
+],
+"name": "Walter and Mahala Douglas",
+"text": "Walter Douglas, 50, and Mahala, 48, of Minneapolis had C-86. Going to their cabin that Sunday they both remarked that the ship “was going faster than she ever had”. At boat 2 she asked him to come along. “No; I must be a gentleman,” he said. She and the maid, Berthe Leroy, were saved.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Mahala Douglas, US Senate inquiry",
+"link": "https://www.titanicinquiry.org/USInq/AmInq15Douglas01.php"
+},
+{
+"section": "deckC4",
+"room": 11,
+"at": [
+40.79,
+-280.0,
+4.4
+],
+"name": "C-87 or C-89? W. T. Stead",
+"text": "The journalist W. T. Stead, 62, is on the printed list without a number. His steward, Andrew Cunningham, told the Senate that Mr Stead had C-89 and the Clarks C-87. The list gives C-89 to the Clarks, so researchers turn the two round. Cunningham helped him with his lifebelt. Mr Stead was lost.",
+"grade": "G",
+"source": "Andrew Cunningham, US Senate inquiry, against the printed list",
+"link": "https://www.titanicinquiry.org/USInq/AmInq09Cunningham01.php"
+},
+{
+"section": "deckC3",
+"room": 28,
+"at": [
+14.44,
+-65.96,
+4.4
+],
+"name": "Three sisters",
+"text": "Charlotte Appleton, 53, Malvina Cornell, 55, and Caroline Brown, 59, shared C-101. They were coming home from the funeral of a fourth sister in England. Colonel Gracie, a friend of the family, had offered to look after them. In the crowd they lost each other, but all three were saved, two in boat 2 and one in boat D.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+},
+{
+"section": "deckC3",
+"room": 22,
+"at": [
+-13.14,
+-36.61,
+4.4
+],
+"name": "Major Peuchen climbs down a rope",
+"text": "Arthur Peuchen, 52, from Toronto, told the Senate that he had C-104. Boat 6 was already on its way down when it proved to be short of sailors. “I am a yachtsman, and can handle a boat with an average man,” he told the officer, and climbed down a rope into it. He was saved.",
+"grade": "P",
+"source": "Testimony of Arthur Peuchen, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq04Peuchen01.php"
+},
+{
+"section": "deckC3",
+"room": 31,
+"at": [
+-13.37,
+-45.27,
+4.4
+],
+"name": "The perfume maker’s samples",
+"text": "Adolphe Saalfeld, 47, was a perfume maker from Manchester. His niece’s husband came on board at Southampton and wrote that the cabin was very large, nearly a living room, with a sofa and an electric fan. Mr Saalfeld was saved, his case of samples was not. It was found on the sea bed in 2000, some of it still sweet.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; letter of Paul Danby, 10 April 1912",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+},
+{
+"section": "deckC4",
+"room": 25,
+"at": [
+13.63,
+-266.65,
+4.4
+],
+"name": "Jacques and May Futrelle",
+"text": "Jacques Futrelle, 37, wrote detective stories, and May, 35, was a writer too. The printed list leaves them out; C-123 comes from later researchers. Mrs Harris in C-83 remembered a room opposite hers, and this one is a few steps along on the other side. May Futrelle was saved. Jacques was lost.",
+"grade": "L",
+"source": "Renée Harris’s account; the number is from later researchers",
+"link": "http://www.paullee.com/titanic/IHarris.php"
+},
+{
+"section": "deckC4",
+"room": 27,
+"at": [
+19.09,
+-274.83,
+4.4
+],
+"name": "Miss Shutes smells the ice",
+"text": "Elizabeth Shutes, 40, was the governess of Margaret Graham, 19. The printed list puts her in C-125. She could not sleep, she wrote, because the air smelled “as if it came from a clammy cave”, like an ice cave she knew in Switzerland. She put on the electric stove and lay waiting. Both were saved in boat 3.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Miss Shutes in Gracie’s book, 1913",
+"link": "https://www.gutenberg.org/ebooks/67584"
+},
+{
+"section": "deckC3",
+"room": 33,
+"at": [
+-13.95,
+-174.79,
+4.4
+],
+"name": "Norman Craig, who stayed ashore",
+"text": "The printed list still gives a berth in C-132 to Norman Craig, a Member of Parliament. He cancelled so late that his name was already in print, and early newspaper reports counted him among the lost. A passenger list shows who had booked. It does not always show who sailed.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; biography of Norman Craig",
+"link": "https://en.wikipedia.org/wiki/Norman_Craig"
+},
+{
+"section": "deckC4",
+"room": 26,
+"at": [
+-13.45,
+-293.54,
+4.4
+],
+"name": "Karl Behr follows Helen Newsom",
+"text": "Karl Behr, 26, a tennis player, booked on the Titanic because Helen Newsom, 19, was coming home on her. He is listed in C-148, she in D-47, her mother and stepfather, the Beckwiths, in D-35. All four left in boat 5. Karl and Helen were married in March 1913.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; biography of Karl Behr",
+"link": "https://en.wikipedia.org/wiki/Karl_Behr"
+},
+{
+"section": "deckC3",
+"room": 37,
+"at": [
+42.42,
+-8.76,
+4.4
+],
+"name": "Hugh McElroy, chief purser",
+"text": "Hugh McElroy, 37, was the chief purser and Reginald Barker, 40, his assistant. That night steward Ray saw them both here, with the clerks busy at the safe, putting things into bags. Steward Etches saw Mr McElroy outside among the ladies, asking them to go back and put on lifebelts. Both pursers and their clerks were lost.",
+"grade": "P",
+"source": "Frederick Ray and Henry Etches, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq09Ray01.php"
+},
+{
+"section": "deckC4",
+"room": 9,
+"at": [
+-16.39,
+-228.94,
+4.4
+],
+"name": "August Weikman, the barber",
+"text": "“I was sitting in my barber shop,” August Weikman, 51, told the Senate about the moment of the collision. He went down to G Deck and heard that water was coming into the baggage room. Later he helped with the boats until a wave washed him overboard. He was saved on boat A. His assistant, Arthur White, was not.",
+"grade": "P",
+"source": "Affidavit of August Weikman, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq15Weikman01.php"
+},
+{
+"section": "deckC4",
+"room": 73,
+"at": [
+2.37,
+-321.63,
+4.4
+],
+"name": "Dr Simpson and a little whisky",
+"text": "John Simpson, 37, was the assistant surgeon. Stewardess Mary Sloan wrote home that he came to tell her the mails were afloat, and took her and Miss Marsden to his room for a little whisky and water. Was she afraid? She was not. “Well spoken like a true Ulster girl,” he said. He was lost.",
+"grade": "P",
+"source": "Letter of stewardess Mary Sloan, 27 April 1912",
+"link": "http://www.paullee.com/titanic/msloane.php"
+},
+{
+"section": "deckC4",
+"room": 40,
+"at": [
+20.73,
+-321.71,
+4.4
+],
+"name": "Dr O’Loughlin, the ship’s surgeon",
+"text": "William O’Loughlin, 62, was the senior surgeon. Henry Harper, in D-33, told him that night that the ship had hit an iceberg. The doctor went to find out and came back: “They tell me the trunks are floating around in the hold.” To stewardess Mary Sloan he said: “Child, things are very bad.” He was lost.",
+"grade": "P",
+"source": "Letter of Mary Sloan, 27 April 1912; Harper’s Weekly, 27 April 1912, as quoted by Paul Lee",
+"link": "http://www.paullee.com/titanic/msloane.php"
+},
+{
+"section": "deckC4",
+"room": 0,
+"at": [
+13.41,
+-230.01,
+4.4
+],
+"name": "The table of maids and valets",
+"text": "Ladies’ maids and valets had this dining room of their own. White Star’s printed plan of December 1911 draws it just so: six long tables across the room, round seats on both sides, a settee at each end and a sideboard on the inner wall.\n\nThe printed list often calls them just “and Maid” or “and Manservant”. Ellen Bird, Berthe Leroy, Roberta Maioni and Fermina Oliva were saved. John Farthing, Edwin Keeping, Victor Robbins and Sante Righini were lost. We do not know who ate here on which day.",
+"grade": "L",
+"source": "Deck plans; passenger list carried by steward Herbert Cave; crew and passenger lists; White Star Line, first class plan of Titanic, December 1911 (the tables)",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+},
+{
+"section": "deckC1",
+"room": 9,
+"at": [
+4.43,
+222.8,
+4.4
+],
+"name": "“Making water fast”",
+"text": "John Hutchinson, 28, and John Maxwell, 29, were the ship’s joiner and carpenter. After the collision Fourth Officer Boxhall met the carpenter on the ladder to the bridge. He was looking for the captain, because the ship was making water fast. The joiner warned the men up here that the racket court was filling. Both were lost.",
+"grade": "P",
+"source": "Joseph Boxhall, British inquiry; Samuel Hemming, US Senate inquiry",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq13Boxhall01.php"
+},
+{
+"section": "deckC1",
+"room": 8,
+"at": [
+24.67,
+247.26,
+4.4
+],
+"name": "Samuel Hemming, the lamp trimmer",
+"text": "Samuel Hemming, 43, slept here with the storekeeper, John Foley. He heard air hissing out of the tank in the bow. The joiner looked in, then the boatswain: “Turn out, you fellows, you haven’t half an hour to live. That is from Mr. Andrews. Keep it to yourselves.” Hemming worked at the boats almost to the end, swam, and was pulled into boat 4.",
+"grade": "P",
+"source": "Testimony of Samuel Hemming, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq07Hemming01.php"
+},
+{
+"section": "deckC1",
+"room": 2,
+"at": [
+-29.37,
+225.76,
+4.4
+],
+"name": "Ice in the seamen’s mess",
+"text": "Frank Osman, 27, was waiting outside this mess room for one bell. He heard three, the lookout’s warning, and then the collision. Ice fell on the deck close by. Another seaman, Frank Evans, was reading at a table when a mate walked in with a big lump: “Look what I found on the fore-well deck.” Both were saved.",
+"grade": "P",
+"source": "Frank Osman and Frank Evans, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq07Osman01.php"
+},
+{
+"section": "deckD2",
+"room": 2,
+"at": [
+-23.57,
+127.24,
+4.4
+],
+"name": "Milton Long, a friend for one evening",
+"text": "Milton Long, 29, from Springfield, Massachusetts, is listed in D-6. He and Jack Thayer, 17, met that evening and stayed together to the end, standing by the rail behind the bridge. Then both jumped. Jack was saved, Milton Long was lost. Within days Jack wrote to Milton’s father, Judge Long, to tell him how it had been.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Jack Thayer’s letter in Gracie’s book, 1913",
+"link": "https://www.gutenberg.org/ebooks/67584"
+},
+{
+"section": "deckD2",
+"room": 34,
+"at": [
+-36.72,
+88.64,
+4.4
+],
+"name": "The door that would not open",
+"text": "Martha Stephenson, 52, and her sister Elizabeth Eustis, 54, are listed in D-20. They wrote that a man near by could not open his cabin door, and that young Norris Williams broke it in with his shoulder. The steward was indignant about the damage to the beautiful ship. The sisters were saved in boat 4, Williams on boat A.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; the sisters’ account, as quoted by Paul Lee",
+"link": "http://www.paullee.com/titanic/Isham.php"
+},
+{
+"section": "deckD2",
+"room": 30,
+"at": [
+-36.92,
+61.88,
+4.4
+],
+"name": "Mrs Lines and Mary wait for word",
+"text": "Elizabeth Lines, 50, and her daughter Mary, 16, are listed in D-28. After the collision their steward told them to stay here, and they did. At about one o’clock Percival White from the cabin next door came down for lifebelts, found them still waiting and insisted that they come at once. They were saved in boat 9.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Mary Lines’s letter to Walter Lord",
+"link": "http://www.paullee.com/titanic/MLines.php"
+},
+{
+"section": "deckD2",
+"room": 29,
+"at": [
+-26.7,
+62.86,
+4.4
+],
+"name": "Percival White and his son Richard",
+"text": "Percival White, 54, and his son Richard, 21, are listed in D-26. More than forty years later Mary Lines from the cabin next door wrote that she and her mother owed their rescue to Mr White. He had come down to fetch lifebelts and made sure that they went up to the boats. The father and the son were lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Mary Lines’s letter to Walter Lord",
+"link": "http://www.paullee.com/titanic/MLines.php"
+},
+{
+"section": "deckD2",
+"room": 42,
+"at": [
+36.28,
+46.27,
+4.4
+],
+"name": "Henry Harper, his servant and his dog",
+"text": "Henry Sleeper Harper, 48, of the New York publishing family, is listed in D-33. He wrote that he saw the iceberg pass his porthole. He, his wife Myra, their Egyptian servant Hammad Hassab and a Pekingese dog called Sun Yat Sen were all saved in boat 3. Three small dogs are known to have come off the ship.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Harper’s Weekly, 27 April 1912, as quoted by Paul Lee",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264"
+},
+{
+"section": "deckD2",
+"room": 26,
+"at": [
+-36.57,
+35.13,
+4.4
+],
+"name": "Two sisters and their violins",
+"text": "Madeleine Newell, 31, and Marjorie, 23, had D-36 and their father Arthur, 58, had D-48. They had their violins with them and practised every evening. That night their father knocked at the door. The sisters were saved in boat 6. He was lost. Marjorie lived to be 103, the last survivor of first class.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; biography of Marjorie Newell Robb",
+"link": "https://en.wikipedia.org/wiki/Marjorie_Newell_Robb"
+},
+{
+"section": "deckD2",
+"room": 40,
+"at": [
+35.97,
+35.04,
+4.4
+],
+"name": "Mrs Warren meets Mr Andrews",
+"text": "Frank Warren, 63, and Anna, 60, of Portland, Oregon, are listed in D-37. They stood at the foot of the grand staircase on this deck when Thomas Andrews hurried past and up the stairs. Somebody asked if there was danger. He made no reply. Mrs Warren was saved in boat 5. Mr Warren was lost.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Mrs Warren in Gracie’s book, 1913",
+"link": "https://www.gutenberg.org/ebooks/67584"
+},
+{
+"section": "deckD2",
+"room": 62,
+"at": [
+-14.69,
+82.06,
+4.4
+],
+"name": "Harry Widener and his books",
+"text": "Harry Widener, 27, collected rare books. The printed list gives him D-44, one deck below his parents in C-80. He had written to a friend that they would come home on the maiden voyage of the Titanic. He was lost with his father. His mother gave Harvard the Widener Library in his memory.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; biography of Harry Elkins Widener",
+"link": "https://en.wikipedia.org/wiki/Harry_Elkins_Widener"
+},
+{
+"section": "deckD4",
+"room": 44,
+"at": [
+-28,
+-402,
+4.4
+],
+"name": "Lawrence Beesley in D-56",
+"text": "Lawrence Beesley, 34, a science teacher, had “a two-berth cabin to myself, D 56, quite close to the saloon”, the first in its passage. Our plan has no second class numbers, so this is the cabin that fits his words best. He was saved in boat 13 and wrote one of the best books about the ship.",
+"grade": "L",
+"source": "Lawrence Beesley, The Loss of the SS Titanic, 1912; the place is our own reading",
+"link": "https://www.gutenberg.org/ebooks/6675"
+},
+{
+"section": "deckD1",
+"room": 0,
+"at": [
+5.3,
+246.99,
+4.4
+],
+"name": "The way to the bunks",
+"text": "George Kemish, 22, a fireman, described the way home: through a tunnel, up about sixty steps to the 12 to 4 men, thirty more to the 4 to 8 men, and one more flight to his own watch, the 8 to 12. Fifty-three firemen went on with each watch. This room had 54 beds. He was saved in boat 9.",
+"grade": "L",
+"source": "Letter of George Kemish, 1955; deck plan",
+"link": "http://www.paullee.com/titanic/gkemish.php"
+},
+{
+"section": "deckE2",
+"room": 40,
+"at": [
+36.2,
+89.23,
+4.4
+],
+"name": "Norman and Bertha Chambers",
+"text": "Norman Chambers, 27, and Bertha, 32, had E-8. As far as he knew, nobody in first class slept further forward here. He heard “jangling chains whipping along the side of the ship”. At the end of their passage he met two mail clerks, wet to their knees, with registered mail, and saw water below. Both were saved in boat 5.",
+"grade": "P",
+"source": "Testimony of Norman Chambers, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq13Chambers01.php"
+},
+{
+"section": "deckE2",
+"room": 50,
+"at": [
+37.7,
+19.71,
+4.4
+],
+"name": "Margaret Brown, probably here",
+"text": "Margaret Brown, 44, from Denver, joined at Cherbourg and is not on the printed list. A modern list says B-4. Her own story fits a cabin on E Deck, and researchers name E-23. She helped to row boat 6 and wanted to go back for people in the water. Only after her death was she called “The Unsinkable Molly Brown”.",
+"grade": "G",
+"source": "Compiled data against her own account; the list of 1912 leaves her out",
+"link": "https://en.wikipedia.org/wiki/Margaret_Brown"
+},
+{
+"section": "deckE3",
+"room": 32,
+"at": [
+28.39,
+-56.58,
+4.4
+],
+"name": "Douglas Spedden, six years old",
+"text": "Douglas Spedden, 6, travelled with his parents Frederic and Daisy, his nurse Elizabeth Burns and the maid Helen Wilson. The printed list gives them E-34, E-36 and E-40. When it grew light in boat 3 he saw the icebergs: “Look at the beautiful north pole with no Santa Claus on it.” All five were saved.",
+"grade": "P",
+"source": "Passenger list carried by steward Herbert Cave; Mrs Spedden in Gracie’s book, 1913",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+},
+{
+"section": "deckE3",
+"room": 34,
+"at": [
+28.33,
+-71.9,
+4.4
+],
+"name": "E-36 or E-26? Laura Francatelli",
+"text": "Laura Francatelli, 30, was Lady Duff Gordon’s secretary. The printed list gives E-36 to Lady Duff Gordon’s maid, but also to the Spedden family; a later study says E-26. She wrote to a friend: “When I left my room the water was on my deck, coming along the corridor.” She was saved in boat 1.",
+"grade": "G",
+"source": "Passenger list carried by steward Herbert Cave against later research; her own letter",
+"link": "http://www.paullee.com/titanic/lfrancatelli.php"
+},
+{
+"section": "deckE3",
+"room": 8,
+"at": [
+14.42,
+-40.02,
+4.4
+],
+"name": "Frank Millet’s square window",
+"text": "The painter Frank Millet is in E-38 on the printed list. But on 11 April he wrote about “the best room I ever had in a ship”, with “a square window as big as the one in the studio”. The cabins here had round portholes, so perhaps he was given another one higher up. He was lost.",
+"grade": "G",
+"source": "Passenger list carried by steward Herbert Cave against Frank Millet’s letter of 11 April 1912",
+"link": "https://outhistory.org/exhibits/show/titanic/titanicbuttmillet"
+},
+{
+"section": "deckE4",
+"room": 35,
+"at": [
+40.98,
+-111.88,
+4.4
+],
+"name": "The Harders see the iceberg",
+"text": "George Harder, 25, and Dorothy, 21, had E-50. They were in bed but still awake. He heard a dull thump, felt the ship quiver, and through the closed porthole he saw the iceberg go by, 50 to 100 feet away and about as high as the top deck. They were saved in boat 5.",
+"grade": "P",
+"source": "Testimony of George Harder, US Senate inquiry, 1912",
+"link": "https://www.titanicinquiry.org/USInq/AmInq13Harder01.php"
+},
+{
+"section": "deckE6",
+"room": 14,
+"at": [
+36,
+-404,
+4.4
+],
+"name": "Three women in E-101",
+"text": "Edwina Troutt, 27, Nora Keane, 46, and Susan Webber, 37, shared E-101. Nora Keane was uneasy because she had left her crucifix behind. All three were saved. The number comes from later researchers. The plan has no numbers for these cabins, so this is only about the right place.",
+"grade": "L",
+"source": "Compiled passenger data; Edwina Troutt’s account; the place is our own reading",
+"link": "http://www.paullee.com/titanic/etroutt.php"
+},
+{
+"section": "deckE6",
+"room": 11,
+"at": [
+38,
+-377,
+4.4
+],
+"name": "Madeleine Mellinger’s doll",
+"text": "Madeleine Mellinger, 13, remembered two bunks, a wardrobe and a couch under the porthole, on the starboard side of E Deck. On Sunday night she lay in the upper bunk singing hymns, and put her doll in the little net on the wall. She and her mother Elizabeth were saved in boat 14. The doll stayed behind.",
+"grade": "L",
+"source": "Her own letters; she gives the deck and side but no number",
+"link": "http://www.paullee.com/titanic/Mellinger.php"
+},
+{
+"section": "deckE6",
+"room": 9,
+"at": [
+39,
+-363,
+4.4
+],
+"name": "Hilda Slayter and the wet paint",
+"text": "Hilda Slayter, 30, was shown to a cabin on D Deck where the paint was still wet. The steward asked if she would mind sharing one down here instead, on the starboard side of E Deck, with Fanny Kelly, a widow from Southampton. Miss Slayter was saved in boat 13. We do not know the number of either cabin.",
+"grade": "L",
+"source": "Her diary, as reported by Paul Lee",
+"link": "http://www.paullee.com/titanic/belowdecks.php"
+},
+{
+"section": "deckE6",
+"room": 0,
+"at": [
+-15.2,
+-351,
+4.4
+],
+"name": "Steward Hart brings his people up",
+"text": "John Hart, 31, looked after about 58 third class people in this part of the ship: women travelling alone and nine families. He woke them room by room. Later he led one group of about thirty up to boat 8, came back, and took 25 more to boat 15. An officer ordered him in with them. He was saved.",
+"grade": "P",
+"source": "Testimony of John Hart, British inquiry, 1912",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq09Hart01.php"
+},
+{
+"section": "deckE7",
+"room": 11,
+"at": [
+22,
+-497,
+4.4
+],
+"name": "Katie Gilnagh and the gate",
+"text": "Katie Gilnagh, 17, from County Longford, shared a room marked Q 161 with other Irish girls. A piper woke them. A man at a barrier would not let them pass, until Jim Farrell shouted: “Great God, man! Open the gate and let the girls through!” She was saved. He was lost. Section Q was here, at the stern.",
+"grade": "L",
+"source": "Her interview of 1955; John Hart, British inquiry, for section Q; the exact room is our own reading",
+"link": "http://www.paullee.com/titanic/kgilnagh.php"
+},
+{
+"section": "deckE7",
+"room": 34,
+"at": [
+-9.4,
+-479.6,
+4.4
+],
+"name": "The Goodwin family",
+"text": "Frederick and Augusta Goodwin were moving from London to Niagara Falls with Lillian, 16, Charles, 14, William, 13, Jessie, 12, Harold, 10, and baby Sidney. They were in third class. No list gives their cabin, so this card hangs in a corridor. All eight were lost. For years an unknown child lay in a grave in Halifax. It was Sidney.",
+"grade": "G",
+"source": "Passenger lists; identification of 2007; the cabin is not known",
+"link": "https://en.wikipedia.org/wiki/Sidney_Leslie_Goodwin"
+},
+{
+"section": "deckE1",
+"room": 42,
+"at": [
+-7.48,
+140.32,
+4.4
+],
+"name": "Scotland Road",
+"text": "“That is what we call, on the ship, Scotland Road,” the baker Charles Joughin told the inquiry about this wide working passage. That night stewards saw third class people come along it from the bow with their bags. Joughin met women who carried two each and “would not let go of them”.",
+"grade": "P",
+"source": "Testimony of Charles Joughin, British inquiry, 1912",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq06Joughin02.php"
+},
+{
+"section": "deckE1",
+"room": 1,
+"at": [
+-5.8,
+193.37,
+4.4
+],
+"name": "John Poingdestre’s boots",
+"text": "The seamen slept here. John Poingdestre, 27, had already helped to lower boats when he came back to put his boots on, about three quarters of an hour after the collision. A wooden wall between him and the third class broke, and he had to wade out, up to his waist in water. He was saved in boat 12.",
+"grade": "P",
+"source": "Testimony of John Poingdestre, British inquiry, 1912",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq04Poingdestre01.php"
+},
+{
+"section": "deckE1",
+"room": 2,
+"at": [
+6.42,
+251.35,
+4.4
+],
+"name": "George Cavell under the coal",
+"text": "George Cavell, 22, was a trimmer: he brought coal from the bunkers to the firemen. He was alone in a bunker when the ship struck. “The coal surrounded me before I knew where I was.” He dug himself out and came up to this deck. He was saved in boat 15. This is one of three rooms for 24 trimmers.",
+"grade": "L",
+"source": "Testimony of George Cavell, British inquiry, 1912; which of the three rooms was his is not known",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq05Cavell01.php"
+},
+{
+"section": "deckE2",
+"room": 5,
+"at": [
+-34.05,
+81.05,
+4.4
+],
+"name": "The men at the wheel",
+"text": "The quartermasters steered the ship in turns. Robert Hichens, 29, was at the wheel when she struck. George Rowe, 32, was alone at the stern and saw the ice pass; later he helped to fire the rockets. All seven quartermasters went away in the boats and were saved. This room had six berths.",
+"grade": "P",
+"source": "George Rowe, US Senate inquiry; crew lists; deck plan",
+"link": "https://www.titanicinquiry.org/USInq/AmInq07Rowe01.php"
+},
+{
+"section": "deckE4",
+"room": 4,
+"at": [
+-34.87,
+-198.12,
+4.4
+],
+"name": "Charles Joughin and the bread",
+"text": "Charles Joughin, 33, was the chief baker. He sent thirteen men up to the boats with four loaves each. Then he helped women into boat 10, came down here for a drink, and went back up to throw deck chairs overboard for people to hold on to. He was at the very stern when she went under, stayed alive in the water, and was saved.",
+"grade": "P",
+"source": "Testimony of Charles Joughin, British inquiry, 1912; deck plan",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq06Joughin01.php"
+},
+{
+"section": "deckE4",
+"room": 5,
+"at": [
+-29.07,
+-185.36,
+4.4
+],
+"name": "Samuel Rule and the silence",
+"text": "Samuel Rule, 58, a bathroom steward, slept in a room for eight on this side, next to the chef. He felt no shock. What woke him was “the stoppage of the engines”. His room mates looked after the linen, the smoking room, the lounge and the deck. Rule was saved in boat 15.",
+"grade": "P",
+"source": "Testimony of Samuel Rule, British inquiry, 1912; deck plan",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq06Rule01.php"
+},
+{
+"section": "deckE3",
+"room": 1,
+"at": [
+-41.0,
+-61.59,
+4.4
+],
+"name": "Herbert Cave’s passenger list",
+"text": "Herbert Cave, 34, served in the first class dining saloon and slept in one of these big rooms on E Deck. He was lost. The printed passenger list he carried has cabin numbers beside the names, and it is kept in Halifax. Most of the names we can give you at the cabin doors come from that one list.",
+"grade": "L",
+"source": "Nova Scotia Archives, RG 41; which of the big rooms was his is not known",
+"link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+},
+{
+"section": "deckE5",
+"room": 2,
+"at": [
+-30.6,
+-281.68,
+4.4
+],
+"name": "Paul Maugé had never been to sea",
+"text": "Paul Maugé, 25, was secretary to the chef of the restaurant and had never been on a ship before. He shared cabin 21, by the third class corridor on the port side, with three others. A steward told him to go back to sleep, and he did. Then an alarm bell rang. He was saved in boat 13.",
+"grade": "L",
+"source": "Testimony of Paul Maugé, British inquiry, 1912; the room is our own reading",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq19Mauge01.php"
+},
+{
+"section": "deckE5",
+"room": 33,
+"at": [
+-39.52,
+-321.55,
+4.4
+],
+"name": "The eight musicians",
+"text": "Wallace Hartley, 33, led the band: Theodore Brailey, Roger Bricoux, Fred Clarke, Jock Hume, Georges Krins, Percy Taylor and Jack Woodward. All eight travelled on one second class ticket, number 250654. The plan gives musicians two rooms on this deck. They played while the boats were filled, and none of them was saved.",
+"grade": "P",
+"source": "Ticket 250654; survivors’ accounts; deck plan",
+"link": "https://en.wikipedia.org/wiki/Musicians_of_the_Titanic"
+},
+{
+"section": "deckE2",
+"room": 12,
+"at": [
+14.84,
+39.1,
+4.4
+],
+"name": "Annie Robinson looks down the stairs",
+"text": "Annie Robinson, 40, a stewardess on this deck, went to see for herself. At the top of the mail room stairs lay two mail bags and a man’s Gladstone bag, and the water was six steps below her. Thomas Andrews told her: “Well, if you value your life put your belt on.” She was saved in boat 11.",
+"grade": "L",
+"source": "Testimony of Annie Robinson, British inquiry, 1912; which stewardesses’ room was hers is not known",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq11Robinson01.php"
+},
+{
+"section": "deckE3",
+"room": 14,
+"at": [
+24.96,
+-4.76,
+4.4
+],
+"name": "Two stewardesses of boat 16",
+"text": "Elizabeth Leather, 41, stayed in bed for half an hour or more, and then found that her ladies had already gone up. Violet Jessop, 24, was given somebody’s baby to hold as the boat went down. Both were saved in boat 16. No paper we found tells which stewardess slept where, so this is only a room of that kind.",
+"grade": "G",
+"source": "Elizabeth Leather, British inquiry; biography of Violet Jessop",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq11Leather01.php"
+},
+{
+"section": "deckE5",
+"room": 4,
+"at": [
+16.79,
+-319.59,
+5.15
+],
+"name": "Herbert Klein, barber",
+"text": "Herbert Klein, 33, was the barber for second class. The three barbers were not paid by the White Star Line. They got their meals and a bed, and lived on tips and on what they sold in the shop. Klein was lost. Only one of the three, August Weikman from the first class shop, was saved.",
+"grade": "P",
+"source": "Crew lists",
+"link": "https://en.wikipedia.org/wiki/Crew_of_the_Titanic"
+},
+{
+"section": "deckF4",
+"room": 15,
+"at": [
+40.92,
+-209.51,
+4.4
+],
+"name": "Joseph Bell, chief engineer",
+"text": "Joseph Bell had also taken the Olympic on her first voyage. Bruce Ismay met him on the main stairs soon after the collision and asked if the damage was serious. Mr Bell thought it was, but he trusted the pumps to keep her afloat. He and his engineers stayed with the machines and the lights. None of them was saved.",
+"grade": "P",
+"source": "Bruce Ismay, US Senate inquiry, 1912; biography of Joseph Bell; deck plan",
+"link": "https://www.titanicinquiry.org/USInq/AmInq01Ismay01.php"
+},
+{
+"section": "deckF4",
+"room": 11,
+"at": [
+-42.22,
+-242.26,
+4.4
+],
+"name": "Shepherd and Harvey in boiler room 5",
+"text": "Jonathan Shepherd, 32, and Herbert Harvey, 34, were engineers; their rooms were along these passages. Below in boiler room 5, full of steam, Shepherd fell into an open manhole and broke his leg. The fireman Frederick Barrett helped to carry him to the pump room. Then the water broke in. Barrett got out. The two engineers were lost.",
+"grade": "L",
+"source": "Testimony of Frederick Barrett, British inquiry; deck plan; which engineer had which room is not known",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq04Barrett01.php"
+},
+{
+"section": "deckF3",
+"room": 6,
+"at": [
+-37.19,
+-11.86,
+4.4
+],
+"name": "Maude Slocombe cleans the baths",
+"text": "Maude Slocombe, 30, worked in the Turkish baths. She remembered the mess the workmen had left, bottles and half eaten sandwiches in every drawer. She and John Crosbie cleaned for four days, and on Sunday the baths were ready at last. She and Annie Caton were saved in boat 11. The three men of the baths were lost.",
+"grade": "P",
+"source": "Her interview of 1955",
+"link": "http://www.paullee.com/titanic/mslocombe.php"
+},
+{
+"section": "deckF2",
+"room": 44,
+"at": [
+22.6,
+11.5,
+4.4
+],
+"name": "Joseph Wheat shuts two doors",
+"text": "Joseph Wheat, 30, assistant second steward, had seen the water below and came to the two watertight doors by the Turkish baths. He closed the inner one alone. The outer one had to be turned with a key from the deck above. Nobody had ordered it. “No, I did it on my own.” He was saved in boat 11.",
+"grade": "P",
+"source": "Testimony of Joseph Wheat, British inquiry, 1912",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq09Wheat01.php"
+},
+{
+"section": "deckF1",
+"room": 1,
+"at": [
+-2.72,
+261.32,
+4.4
+],
+"name": "William Taylor hears the bell",
+"text": "William Taylor, 28, was a fireman. There were three big rooms for them; we do not know which was his. An alarm bell rang outside the door. Ten minutes later somebody reported water in number 1 hatch. The men packed their bags and carried them to the mess room to wait for orders. He was saved in boat 15.",
+"grade": "L",
+"source": "Testimony of William Taylor, US Senate inquiry, 1912; deck plan",
+"link": "https://www.titanicinquiry.org/USInq/AmInq07Taylor01.php"
+},
+{
+"section": "deckF1",
+"room": 42,
+"at": [
+27.39,
+126.0,
+4.4
+],
+"name": "The five mail clerks",
+"text": "William Gwinn, John March and Oscar Woody came from the American post, John “Jago” Smith and James Williamson from the British. The plan gives mail clerks two rooms here. Maude Slocombe remembered Smith saying that he would leave the sea after this trip, because he had a girl in Portsmouth. All five were lost.",
+"grade": "P",
+"source": "US National Archives; Maude Slocombe’s interview of 1955; deck plan",
+"link": "https://prologue.blogs.archives.gov/2012/02/07/rms-titanic-letters-from-a-lost-liner/"
+},
+{
+"section": "deckF5",
+"room": 13,
+"at": [
+-40,
+-294,
+4.4
+],
+"name": "Two brothers without a name",
+"text": "Michel Navratil, 3, and Edmond, 2, travelled as the Hoffman boys. Their father had taken them from France without telling their mother. He put them into the last boat, D, and was lost. Nobody knew who they were until their mother saw a newspaper. Researchers give cabin F-2; the plan shows no number, so this is our best guess.",
+"grade": "L",
+"source": "Compiled passenger data; biography of Michel Navratil; the place is our own reading",
+"link": "https://en.wikipedia.org/wiki/Michel_Marcel_Navratil"
+},
+{
+"section": "deckF5",
+"room": 12,
+"at": [
+-40,
+-306,
+4.4
+],
+"name": "Ruth Becker goes back for blankets",
+"text": "Ruth Becker, 12, was coming from India with her mother Nellie, Marion, 4, and little Richard, 1. She went back to the cabin for blankets, missed boat 11, where the others were, and was saved in boat 13. There she gave the blankets to people who were cold. One list says F-4; a piece of the cabin plan says F-8.",
+"grade": "G",
+"source": "Compiled data against a surviving piece of the cabin plan, reported by Paul Lee",
+"link": "https://en.wikipedia.org/wiki/Ruth_Becker"
+},
+{
+"section": "deckF5",
+"room": 14,
+"at": [
+38,
+-367,
+4.4
+],
+"name": "Four women in F-33",
+"text": "Elizabeth Nye, 29, shared F-33 with Amelia Lemore, Selena Cook and Mildred Brown, the Allisons’ cook. The other three slept through the shock. Later she met them on the stairs; their door had been locked behind them. All four were saved. Her stewardess, who had fastened her lifebelt for her, was lost.",
+"grade": "L",
+"source": "Elizabeth Nye’s letter; number from compiled data; the place is our own reading",
+"link": "http://www.paullee.com/titanic/enye.php"
+},
+{
+"section": "deckF5",
+"room": 9,
+"at": [
+-40,
+-315,
+4.4
+],
+"name": "Eva Hart’s mother sits awake",
+"text": "Eva Hart, 7, was going to Canada with her parents. Her mother Esther was so uneasy that she sat up every night, sewing in an armchair, and so she felt the bump at once. Both were saved in boat 14. Benjamin Hart was lost. Eva remembered a cabin for four on the port side. No list gives the number.",
+"grade": "G",
+"source": "Eva Hart’s own interview; the place is only a room of the kind she described",
+"link": "http://www.paullee.com/titanic/EHart.php"
+},
+{
+"section": "deckF2",
+"room": 25,
+"at": [
+26,
+114,
+4.4
+],
+"name": "Olaus Abelseth in section G",
+"text": "Olaus Abelseth, 25, a farmer from South Dakota, told the Senate that he was in compartment G, two men to a room. Researchers name Adolf Humblen, 42, as the other and give the number 63. Abelseth woke his relatives and fetched two Norwegian girls from the stern. He swam to boat A and was saved. Mr Humblen was lost.",
+"grade": "L",
+"source": "Olaus Abelseth, US Senate inquiry; number from compiled data",
+"link": "https://www.titanicinquiry.org/USInq/AmInq13Abelseth01.php"
+},
+{
+"section": "deckF1",
+"room": 47,
+"at": [
+20,
+210,
+4.4
+],
+"name": "Eugene Daly and his pipes",
+"text": "Eugene Daly, 29, from Athlone, played his Irish pipes on deck as the ship left Queenstown. He said that he was “in compartment 23, Deck C”. Researchers read that as room 23 of section C, which lay down here. He brought two women up to the boats, and was saved himself on the upturned boat B.",
+"grade": "L",
+"source": "His own statement, 1912; the place is our own reading",
+"link": "https://williammurdoch.net/mystery02_witness_03_edaly.html"
+},
+{
+"section": "deckF1",
+"room": 16,
+"at": [
+28,
+135,
+4.4
+],
+"name": "The Kink family from Zürich",
+"text": "Anton Kink, 29, slept in the bow with the single men, in room 58 of section E, researchers say. His wife Luise, their daughter Luise, 4, and his sister Maria had a cabin at the stern, and he went to fetch them. He, his wife and the child were saved in boat 2. Maria and his brother Vinzenz were lost.",
+"grade": "L",
+"source": "Anton Kink in the Milwaukee Journal, 24 April 1912, as told by Paul Lee; the place is our own reading",
+"link": "http://www.paullee.com/titanic/belowdecks.php"
+},
+{
+"section": "deckF1",
+"room": 34,
+"at": [
+21.6,
+159.7,
+4.4
+],
+"name": "Daniel Buckley’s wet feet",
+"text": "Daniel Buckley, 21, from County Cork, jumped out of bed and found the floor wet. The others in the room laughed: “Get back into bed. You are not in Ireland now.” When he came back for a lifebelt, the water stood four steps up the last stairs. He was saved. He did not say which room it was.",
+"grade": "G",
+"source": "Testimony of Daniel Buckley, US Senate inquiry, 1912; the room is not known",
+"link": "https://www.titanicinquiry.org/USInq/AmInq13Buckley01.php"
+},
+{
+"section": "deckF6",
+"room": 47,
+"at": [
+-1,
+-480.2,
+4.4
+],
+"name": "Frankie Goldsmith and the boys",
+"text": "Frankie Goldsmith, 9, found a gang of English boys of his age in third class. They climbed the baggage cranes and went to look at the stokers at work. Frankie and his mother were saved in boat C, but not his father. Of the other boys only Willie Coutts, 9, was saved. No list gives the Goldsmiths’ cabin.",
+"grade": "G",
+"source": "Biography of Frank Goldsmith; the cabin is not known",
+"link": "https://en.wikipedia.org/wiki/Frank_John_William_Goldsmith"
+},
+{
+"section": "deckG1",
+"room": 1,
+"at": [
+31.9,
+124.09,
+4.4
+],
+"name": "The post office",
+"text": "More than 3,000 sacks of mail were on board, and five clerks sorted letters here all through the voyage. That night they dragged the registered mail up the stairs, one deck after another, while the water followed them. Norman Chambers met two of them, wet to their knees. They were last seen still working.",
+"grade": "P",
+"source": "US National Archives; Norman Chambers, US Senate inquiry, 1912",
+"link": "https://prologue.blogs.archives.gov/2012/02/07/rms-titanic-letters-from-a-lost-liner/"
+},
+{
+"section": "deckG1",
+"room": 2,
+"at": [
+-14.75,
+230.71,
+4.4
+],
+"name": "Charles Hendrickson, dead asleep",
+"text": "The leading firemen slept here. Charles Hendrickson, 28, on the port side, was “dead to the wide”, he said, until his mate Ford pulled him out. Then Ford came back: there was water at the foot of the spiral stairs. Hendrickson looked down and saw it rushing in. He was saved in boat 1. Ford was lost.",
+"grade": "P",
+"source": "Testimony of Charles Hendrickson, British inquiry, 1912; deck plan",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq05Hendrickson01.php"
+},
+{
+"section": "deckG1",
+"room": 0,
+"at": [
+6.1,
+261.82,
+4.4
+],
+"name": "Frederick Scott, greaser",
+"text": "The greasers, who oiled the engines, had this room. Frederick Scott, 28, was in the turbine room that night. He felt the shock, and then the telegraphs in the engine room rang “Stop”. Later the men were let go. He climbed down a rope from the ship’s side towards boat 4, fell in the water, and was pulled out.",
+"grade": "L",
+"source": "Testimony of Frederick Scott, British inquiry, 1912; deck plan",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq06Scott01.php"
+},
+{
+"section": "deckG4",
+"room": 10,
+"at": [
+-14,
+-482.5,
+4.4
+],
+"name": "Agnes Sandström and her girls",
+"text": "Agnes Sandström, 24, was travelling home to San Francisco with Marguerite, 4, and Beatrice, 1. Researchers say that they shared cabin G-6 with Elna Ström, 29, and her daughter Telma, 2. The Sandströms were saved in boat 13. Elna and Telma Ström were lost. The plan has no numbers here, so this room is our guess.",
+"grade": "G",
+"source": "Biography of Agnes Sandström; the number from compiled data; the room is our own guess",
+"link": "https://en.wikipedia.org/wiki/Agnes_Sandstr%C3%B6m"
+},
+{
+"section": "deckO1",
+"room": 6,
+"at": [
+18.74,
+136.47,
+4.4
+],
+"name": "The mail room floods first",
+"text": "Fourth Officer Joseph Boxhall, 28, came down to see for himself. He stood on the deck above and looked into this room. The water was within two feet of him, mail bags were floating in it, and it was “rising rapidly up the ladder and I could hear it rushing in”. He went back to tell the captain.",
+"grade": "P",
+"source": "Testimony of Joseph Boxhall, British inquiry, 1912",
+"link": "https://www.titanicinquiry.org/BOTInq/BOTInq13Boxhall01.php"
+},
+{
+"section": "deckB2",
+"room": 18,
+"at": [
+34.91,
+-82.84,
+4.4
+],
+"name": "Old gold braid on velvet",
+"text": "H. P. Mutters & Zoon of The Hague fitted this room. In 1910 they described it to a newspaper: light oak inlaid with ash stained green, and walls of plain velvet with an interlaced braid in old gold. The braid runs round every field of velvet, as in the photograph of March 1912. The velvet comes out nearly black in that picture and nobody wrote down its colour. Our dark green is a guess.",
+"grade": "P",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; photograph H1724, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:B-57_Titanic_suite.jpg"
+},
+{
+"section": "deckB2",
+"room": 18,
+"at": [
+34.91,
+-82.84,
+5.15
+],
+"name": "Small flowers on a dark floor",
+"text": "The carpet is dark, with small flowers of four light petals set slantwise, an inch and a half apart, and dark eyes between them. The makers call it moquette, a close cut pile. We enlarged the photograph of this room to draw it tuft by tuft; the colours are our guess. The same picture catches the door to the passage at its right edge. Its lowest panel has upright slats, to let in air from the corridor.",
+"grade": "P",
+"source": "Photograph H1724, Harland & Wolff photograph, March 1912; De Nieuwe Courant, The Hague, 25 November 1910",
+"link": "https://commons.wikimedia.org/wiki/File:B-57_Titanic_suite.jpg"
+},
+{
+"section": "deckB2",
+"room": 42,
+"at": [
+-34.81,
+-83.12,
+5.15
+],
+"name": "A trellis of ribbon",
+"text": "The sofa and the chairs wear a velvet with a slanting trellis of leafy ribbon and two small sprigs in every diamond, about three and a half inches wide. Along the front edge light and dark change places. The white cushions have a lattice of laurel with roses where the sprays cross. The carpet repeats the idea in small, a diamond of leaves less than two inches wide. All of it is drawn from the photograph of this room. Only the colours are a guess.",
+"grade": "P",
+"source": "Photograph H1728, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+},
+{
+"section": "deckB2",
+"room": 23,
+"at": [
+34.92,
+-94.8,
+4.4
+],
+"name": "Utrecht velvet on the walls",
+"text": "Above the oak the walls are hung with Utrecht velvet, a thick plush of mohair or wool. That is the makers’ own word for it. Large flowers and curling leaves stand so close that the ground hardly shows. One repeat is 27 inches wide and about 20 high; we measured it in two photographs of March 1912. The colour is not recorded. Olive on a tobacco ground is our guess.",
+"grade": "P",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; photographs H1725 and H1732, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_B_59_stateroom.jpg"
+},
+{
+"section": "deckB2",
+"room": 23,
+"at": [
+34.92,
+-94.8,
+5.15
+],
+"name": "A carpet of tied leaves",
+"text": "The makers say moquette, a close cut pile. The photographs show its drawing: a net of pointed ovals made of leaves, tied together with small bands, and a spray of flowers in each oval. One repeat is eight to nine inches wide and every other row is shifted by half. The bed curtains are plain plush edged with galloon, hung from an oak canopy on four posts. The two browns of the carpet are our guess.",
+"grade": "P",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; photograph H1725, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:1st_class_cabin,_Titanic_(13603621823).jpg"
+},
+{
+"section": "deckB2",
+"room": 47,
+"at": [
+-34.92,
+-94.8,
+4.4
+],
+"name": "Damask, two feet to a repeat",
+"text": "The silk damask on these walls repeats only every 24 inches across and 27 up: palmettes and scrolling acanthus, light on a deeper tone of the same colour. We took the drawing from the photograph of March 1912. The makers told a Hague newspaper in 1912 that such silks were purple, green or golden yellow, but not which room had which. We hung B-60 in gold and its twin C-65 in purple.",
+"grade": "P",
+"source": "Haagsche Courant, April 1912; photograph H1726, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_stateroom_B-60.jpg"
+},
+{
+"section": "deckB2",
+"room": 47,
+"at": [
+-34.92,
+-94.8,
+5.15
+],
+"name": "Pressed velvet, leaf by leaf",
+"text": "The sofa is covered in velvet with small curling leaves that almost touch. Fine ribs inside each leaf follow its edge, as pressed velvet has them. The chair seats have another cloth, with larger pale leaves on a dark ground. A white cover with a crochet border lies over the sofa’s high end. The pale carpet has a darker fret of small crosses, about three inches from one to the next. Forms after the photograph of this room, colours a guess.",
+"grade": "P",
+"source": "Photograph H1726, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_stateroom_B-60.jpg"
+},
+{
+"section": "deckB2",
+"room": 26,
+"at": [
+35.02,
+-107.28,
+5.15
+],
+"name": "Grey sycamore",
+"text": "Grey polished sycamore, inlaid with rosewood and satinwood: so the makers described this room in 1910, with plain velvet on the walls and a braid round it. The photograph of 1912 confirms the woods and the braid. It does not show the windows. Our leaded glass and the couch with one high end follow Olympic’s room by the same firm. The velvet’s colour is not recorded; blue grey is a guess.",
+"grade": "P",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; photograph of B-63, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:Titanic_B-63_stateroom.png"
+},
+{
+"section": "deckB2",
+"room": 50,
+"at": [
+-35.02,
+-107.28,
+4.4
+],
+"name": "Laurel on silk",
+"text": "Walls and bed curtains share one silk damask. Sprays of laurel cross in a slanting lattice, each diamond five inches wide, measured against the door in the photograph of March 1912. The grey lacquer of the panelling is in the makers’ own description. The colour of the silk is not. Olympic’s matching room still had crimson silk when it was sold in 1935, so we used crimson. One specialist thinks it was pink.",
+"grade": "P",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; photograph H1729, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:Titanic_B-64_suite.jpg"
+},
+{
+"section": "deckB2",
+"room": 50,
+"at": [
+-35.02,
+-107.28,
+5.15
+],
+"name": "Rosettes on a pale carpet",
+"text": "The carpet is moquette, a close cut pile, and very quiet: a pale ground with a flower of eight petals about every seventeen inches and a small one halfway between. The sofa is louder. Its velvet has a net of six-sided cells, more than four inches across, drawn with a double line and a row of dashes, and a light disc with eight lobes in every cell. Both are drawn from the photograph of this room. The colours are ours.",
+"grade": "P",
+"source": "Photograph H1729, Harland & Wolff photograph, March 1912; De Nieuwe Courant, The Hague, 25 November 1910",
+"link": "https://commons.wikimedia.org/wiki/File:Titanic_B-64_suite.jpg"
+},
+{
+"section": "deckC3",
+"room": 4,
+"at": [
+34.99,
+-97.07,
+4.4
+],
+"name": "The other Louis XVI room",
+"text": "Mutters & Zoon made six kinds of room for Titanic, two of each. Researchers give the second Louis XVI room to C-63. We know no photograph of it, so it is drawn after B-58: cream lacquer, silk with flower medallions, seats with a ribbon trellis. The C-63 in The Shipbuilder is another room altogether. That picture shows Olympic, where the numbers were different.",
+"grade": "L",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; list of styles by room, researchers on the Encyclopedia Titanica forum; photograph H1728 of B-58, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+},
+{
+"section": "deckC3",
+"room": 13,
+"at": [
+34.75,
+-111.75,
+5.15
+],
+"name": "Purple silk",
+"text": "“Purple, green or golden yellow”: these were the colours of the Queen Anne silks, the makers told a Hague newspaper in April 1912. They did not say which room had which. Titanic had two rooms of this kind, B-60 and, by the researchers’ list, C-65. We hung this one in purple. The pattern is that of B-60, palmettes and acanthus 24 inches wide and 27 high, taken from its photograph. The wood is mahogany inlaid with rosewood.",
+"grade": "L",
+"source": "Haagsche Courant, April 1912; De Nieuwe Courant, The Hague, 25 November 1910; photograph H1726 of B-60, Harland & Wolff photograph, March 1912",
+"link": "https://resolver.kb.nl/resolve?urn=MMKB04:000138687:mpeg21:a0061"
+},
+{
+"section": "deckC3",
+"room": 12,
+"at": [
+35.02,
+-122.61,
+4.4
+],
+"name": "Brass lines in mahogany",
+"text": "In 1910 the makers described this kind of room: grey lacquered walls, silk damask, dark mahogany inlaid with brass. Researchers place it in B-64 and here in C-67. Only B-64 was photographed. The thin brass lines on table and bed, the laurel lattice of the silk and the pale carpet with its rosettes are copied from that picture. Crimson for the silk is a guess taken from Olympic’s matching room.",
+"grade": "L",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; photograph H1729 of B-64, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:Titanic_B-64_suite.jpg"
+},
+{
+"section": "deckC3",
+"room": 5,
+"at": [
+-34.6,
+-97.38,
+4.4
+],
+"name": "Leaded light before the ship’s glass",
+"text": "No photograph shows the windows of Titanic’s modern Dutch rooms. This leaded glass in an oak frame, between fluted pilasters, follows a picture of Olympic’s room by the same firm. The picture is filed as C-64, but it has the same braid, chairs and lamps as Titanic’s B-57. The couch with one high end comes from it too. The colours of the glass are a guess. So is the green of the velvet.",
+"grade": "O",
+"source": "Olympic, photograph H1586, Harland & Wolff, 1911",
+"link": "https://commons.wikimedia.org/wiki/File:Olympic_C-64.jpg"
+},
+{
+"section": "deckC3",
+"room": 7,
+"at": [
+-34.63,
+-112.16,
+4.4
+],
+"name": "Lion heads in fumed oak",
+"text": "Dark fumed oak, high panelling and Utrecht velvet above it: the makers’ description of 1910 fits B-59 and, by the researchers’ list, this room. The lion heads on the fluted pilasters are copied from the photographs of B-59. So is the tub chair. Its cloth has baskets of flowers in a frame of thin scrolls, pale on dark, eleven by thirteen inches to a repeat. No picture of C-72 itself is known to us.",
+"grade": "L",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; photographs H1725 and H1732 of B-59, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:1st_class_cabin,_Titanic_(13603621823).jpg"
+},
+{
+"section": "deckC3",
+"room": 10,
+"at": [
+-34.73,
+-123.04,
+4.4
+],
+"name": "Sycamore, rosewood, satinwood",
+"text": "Three woods meet in the panelling: grey polished sycamore, dark lines of rosewood, yellow satinwood. The makers listed them in 1910. The walls above are plain velvet with a braid. The room is drawn after the photograph of its twin B-63, because we know no picture of C-74. The seats are pale with a tiny sprig every inch and a half, the cushion has a white lattice with a dark square in each opening. Blue grey for the velvet is a guess.",
+"grade": "L",
+"source": "De Nieuwe Courant, The Hague, 25 November 1910; photograph of B-63, March 1912",
+"link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+},
+{
+"section": "deckB2",
+"room": 0,
+"at": [
+19.3,
+-40.69,
+5.15
+],
+"name": "Flowers from a photograph",
+"text": "This is Titanic’s own B-51, redrawn from a photograph of March 1912. One bold tapestry covers the settee and the seats of the shield-back chairs: big open flowers between broad leaves, fourteen inches wide and sixteen high to a repeat. White lace lies along the settee’s back and a striped silk cushion leans in the corner. The picture is black and white. Buff, green, rose and blue are our guess.",
+"grade": "P",
+"source": "Photograph of B-51, Titanic, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:B-51.jpg"
+},
+{
+"section": "deckB2",
+"room": 0,
+"at": [
+19.3,
+-40.69,
+5.9
+],
+"name": "Measured from one photograph",
+"text": "From the lines of panels and window we worked out where the camera stood and how it was turned. Then the picture could be measured. The oval looking glass with its griffins is three feet across, the shelf below it 4 feet 2 inches high, the plaque by the window is an oval and only looks round. The carpet is dark, with a small close pattern. That much the print shows. Its green, its tiny leaves and the blue green of the curtains are our guess.",
+"grade": "P",
+"source": "Photograph of B-51, Titanic, March 1912; measured for this model",
+"link": "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806854.jpg"
+},
+{
+"section": "deckB2",
+"room": 9,
+"at": [
+-19.3,
+-40.69,
+5.15
+],
+"name": "Oval medallions in wool",
+"text": "The chairs and the settee wear a wool tapestry with oval medallions, a bunch of flowers in each, about ten inches wide and fifteen high to a repeat. It comes from the picture of Olympic’s room B-38 in The Shipbuilder of 1911. Titanic’s B-52 was in the same style, Louis XVI. Divers’ pictures of the wreck show its marble mantel with bronze mounts and gilt wall lights. The colours of cloth, curtains and carpet are our guess.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 95; notes on the rooms seen in the wreck, marconigraph.com",
+"link": "https://web.archive.org/web/20100708001151/http://marconigraph.com:80/titanic/cameron/cameron3.html"
+},
+{
+"section": "deckB2",
+"room": 1,
+"at": [
+19.64,
+-49.61,
+4.4
+],
+"name": "Rosettes on the chair back",
+"text": "The chair is covered in woven wool. Bands of fine lines cross slantwise and every opening holds a rosette with eight lobes, five and a half inches wide and six high to a repeat. We drew it from a photograph of Olympic’s C-76, the room The Shipbuilder calls Italian Renaissance. Researchers give Titanic’s B-53 the same style. The satinwood walls, the bare candle lamps and the dark carpet with small lozenges follow the same pictures. Colours are a guess.",
+"grade": "O",
+"source": "Olympic, photograph of C-76, 1911; The Shipbuilder, Olympic and Titanic number, 1911, Fig. 101",
+"link": "https://commons.wikimedia.org/wiki/File:Olympic_C-76.jpg"
+},
+{
+"section": "deckB2",
+"room": 10,
+"at": [
+-19.64,
+-49.61,
+4.4
+],
+"name": "An Empire bed",
+"text": "The bed ends are mahogany with a pierced frieze of gilt scrolls and crossed ovals. The white cover has a panel of lace in the middle. Both follow the picture of Olympic’s B-40 in The Shipbuilder, a bedroom “in this case being Empire”. Titanic’s B-54 had that style too, researchers say. The carpet’s columns of lozenges come from the same page. The green silk of the chair, with laurel wreaths and stars seven inches apart, is our own drawing.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, p. 90 and Fig. 97",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckB2",
+"room": 34,
+"at": [
+33.43,
+-132.0,
+5.15
+],
+"name": "Bows and roses on net",
+"text": "The cover on the bed is fine dotted net over silk, embroidered in white. A row of ovals and small bows runs along the edge, large bows with sprays of roses hang on the fall. We redrew it from the picture of Olympic’s Georgian bedroom B-59, which also gave the caned bed ends. The chair wears a damask with bowls of flowers, nearly twenty inches wide to a repeat. That B-69 was Georgian is the researchers’ word. The wine red is ours.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 98; list of styles by room, researchers on the Encyclopedia Titanica forum",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckB2",
+"room": 58,
+"at": [
+-33.43,
+-132.0,
+4.4
+],
+"name": "One velvet, one chair back",
+"text": "A single design fills the whole back of the chair: a palmette between acanthus scrolls, with flower heads at the sides, 21 inches wide and 27 high. It is cut velvet, dark pile with the pale ground left as an outline. It follows the tall chairs in Olympic’s Louis XIV sitting room C-56, photographed in 1911. Researchers list B-70 in that style. Wine red, for velvet, curtains and quilt, is our guess, and so is the light oak.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 96; photograph H1605, Olympic, 1911",
+"link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1605"
+},
+{
+"section": "deckB3",
+"room": 9,
+"at": [
+33.85,
+-181.44,
+4.4
+],
+"name": "A room without a picture",
+"text": "Louis XVI in oak: that is all we could find about B-81, and it comes from a researchers’ list. No photograph or drawing is known to us, not even from Olympic. So this room is a guess from wall to carpet. The carved swags belong to the style. The trellis on the chair is the one from B-58, in blue. The carpet with small paired leaves, the quilt and the curtains are our own.",
+"grade": "G",
+"source": "list of styles by room, researchers on the Encyclopedia Titanica forum; forms after photograph H1728 of B-58, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+},
+{
+"section": "deckB3",
+"room": 37,
+"at": [
+-33.85,
+-181.44,
+4.4
+],
+"name": "Grey paint, waving ribbons",
+"text": "Researchers say that Titanic’s Louis XV rooms were painted grey. The shells and scrolls, the carpet with small star flowers and the chair’s damask come from the picture of Olympic’s B-64 in The Shipbuilder. In the damask two ribbons wave apart and together, with a thick bouquet in every opening, about 17 inches wide and 18 high. The green of cloth and carpet is our guess. The picture is black and white.",
+"grade": "O",
+"source": "Titanic: The Ship Magnificent, volume 2, authors’ summary of chapter 2; The Shipbuilder, Olympic and Titanic number, 1911, Fig. 104",
+"link": "https://web.archive.org/web/20080721004559/http://titanic-theshipmagnificent.com/synopsis/chapter25-02/"
+},
+{
+"section": "deckC3",
+"room": 2,
+"at": [
+31.62,
+-38.16,
+5.15
+],
+"name": "A tapestry in place of a mirror",
+"text": "Over the mantel hangs a framed tapestry where other sitting rooms have a looking glass. The authors of Titanic: The Ship Magnificent describe an Aubusson here, as in the same room on Olympic. A photograph of Olympic’s shows a couple under trees in a shaped field, with garlands on a light ground round it. The scene you see is our own drawing in that spirit. We could not copy what the print does not show clearly.",
+"grade": "O",
+"source": "Titanic: The Ship Magnificent, volume 2, authors’ summary of chapter 8; Olympic, photograph of C-55, 1911",
+"link": "https://commons.wikimedia.org/wiki/File:Olympic_C-55.jpg"
+},
+{
+"section": "deckC3",
+"room": 2,
+"at": [
+31.62,
+-38.16,
+5.9
+],
+"name": "Garlands above a latticed basket",
+"text": "Settees and chairs share one large pattern in dark velvet on a paler ground, 18 inches wide and 22 high to a repeat: an arch of small flowers round a lily, and below it a latticed basket. We traced it from a photograph of Olympic’s C-55, which is said to have been nearly identical. Where the photograph is not clear, we drew the leaves ourselves. The curtains are plain light silk with an embroidered pelmet, the carpet is pale. The polished mahogany with gilt ornament has been seen in Titanic’s wreck. The colours of the cloth are a guess.",
+"grade": "O",
+"source": "Olympic, photographs of C-55 and H1591, 1911; Titanic: The Ship Magnificent, volume 2, authors’ summary of chapter 8",
+"link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1591"
+},
+{
+"section": "deckC3",
+"room": 3,
+"at": [
+35.95,
+-49.0,
+4.4
+],
+"name": "Rings of dots on the chair",
+"text": "The seat cloth has large rings of dots with a rosette in the middle, set in a lattice of double lines on a light ground, about seven inches wide. It comes from two photographs of an Empire bedroom on Olympic with mahogany beds. They also show the band of ornament round the door panels and the curtains, which part in the middle like a small tent. Researchers describe C-57 as such a room. The carpet with laurel rings is our own design. Every blue is a guess.",
+"grade": "O",
+"source": "Olympic, photographs H1590 and H1592, Harland & Wolff, 1911; list of styles by room, researchers on the Encyclopedia Titanica forum",
+"link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1590"
+},
+{
+"section": "deckC3",
+"room": 0,
+"at": [
+-31.31,
+-38.02,
+5.15
+],
+"name": "Cut velvet, light oak",
+"text": "Settees and chairs are covered in dark cut velvet, one design to a chair back: a palmette between acanthus scrolls, with flower heads at the sides. It comes from Olympic’s Louis XIV sitting room C-56, drawn in The Shipbuilder and photographed in 1911. Researchers put Titanic’s in C-62. They do not agree on its wood. One account says oak; dealers who sold Olympic’s panels say walnut and satinwood. We chose light oak. Wine red is our guess.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 96; photograph H1605; notes on Olympic’s C-62 at rmsolympic.org",
+"link": "https://web.archive.org/web/20130623171450/http://www.rmsolympic.org/c62.html"
+},
+{
+"section": "deckC3",
+"room": 1,
+"at": [
+-35.0,
+-49.95,
+4.4
+],
+"name": "Pale scrolls, brass beds",
+"text": "White furniture, brass beds with mahogany boards along the side, a white cover with a deep lace edge: this is the Adam bedroom C-84 of Olympic, as The Shipbuilder shows it. Researchers list Titanic’s C-64 as Adam. The chair wears a damask of pale scrolls that curl round dark flowers, eighteen inches to a repeat. One hobby page calls the damask pea green or sky blue, without a source. Our blue green is no better proved.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 102; list of styles by room, researchers on the Encyclopedia Titanica forum",
+"link": "https://www.rmstitanicdesign.com/post/adams-style"
+},
+{
+"section": "deckC4",
+"room": 12,
+"at": [
+35.78,
+-182.69,
+4.4
+],
+"name": "A lattice in two tones",
+"text": "The carpet is a slanting lattice in two tones of one colour, as in the picture of Olympic’s Louis XIV room C-56. It is cut pile and we drew it tuft by tuft. The chair’s velvet and the pelmets with their scalloped edge come from the same room. Researchers give the style to C-62, C-75 and B-70 on Titanic. That picture shows a sitting room, so the bed and the washstand here are our own. The wine red is a guess.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 96; photograph H1605, Olympic, 1911",
+"link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1605"
+},
+{
+"section": "deckC4",
+"room": 1,
+"at": [
+36.36,
+-195.25,
+4.4
+],
+"name": "Great dark bouquets",
+"text": "The chair is covered in wool tapestry: one large dark bouquet on a pale ground, 17 inches wide and 19 high to a repeat. The Shipbuilder shows this cloth on the sofa of Olympic’s C-80, a Georgian room. The carpet’s pointed lozenges, drawn in light double lines, come from the same picture. Researchers call C-77 Georgian. The browns and the red of the carpet are our guess.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 103; list of styles by room, researchers on the Encyclopedia Titanica forum",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckC4",
+"room": 8,
+"at": [
+35.86,
+-207.03,
+4.4
+],
+"name": "A pattern that survives",
+"text": "The carpet’s pattern is real. Steward Frederick Dent Ray kept a piece of Titanic’s C Deck carpet. A shipyard worker kept the piece now in Greenwich. We measured it: crosses of four leafy husks, 6¾ inches apart, a group of small dots between them, green on green. Bonhams found the same pattern in the photograph of Olympic’s C-63, a panelled Louis XV room. So we laid it here, in Titanic’s Louis XV room. That C-79 had it is a likely guess.",
+"grade": "O",
+"source": "Carpet remnant, National Maritime Museum, Greenwich; Bonhams, lot notes; The Shipbuilder, Olympic and Titanic number, 1911, Fig. 99",
+"link": "https://www.rmg.co.uk/collections/objects/rmgc-object-262679"
+},
+{
+"section": "deckC4",
+"room": 18,
+"at": [
+35.6,
+-224.56,
+4.4
+],
+"name": "Quartered veneer",
+"text": "Every panel is laid in four quarters of dark veneer, so that the grain draws a diamond, with a thin light line near the edge. This is Olympic’s Georgian room C-80 as The Shipbuilder shows it. The curtains are dark and plain there. The caned bed ends come from its other Georgian room, B-59. Researchers list C-81 as Georgian on Titanic. Which wood it was the caption does not say. The red brown of the carpet is a guess.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Figs. 98 and 103; list of styles by room, researchers on the Encyclopedia Titanica forum",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckC4",
+"room": 21,
+"at": [
+35.73,
+-237.11,
+5.15
+],
+"name": "Laurel wreaths on green",
+"text": "White panels with thin gilt borders and mahogany beds with gilt scrolls: Empire, after Olympic’s bedroom B-40 in The Shipbuilder. Researchers place this style in B-54 and here. The picture shows only that the seat was dark and figured. The wreaths and stars on our green silk are drawn in the manner of the time, seven inches to a repeat. The bed cover, white with a lace panel, does follow the picture.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 97; list of styles by room, researchers on the Encyclopedia Titanica forum",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+},
+{
+"section": "deckC4",
+"room": 4,
+"at": [
+-37.47,
+-195.53,
+4.4
+],
+"name": "Empire in plain mahogany",
+"text": "There were two kinds of Empire bedroom, researchers say: one with white and gilt, one with mahogany beds. C-84 had the second. We drew it after two photographs of such a room on Olympic. They show the curtains, short and dark, drawn from the middle of the window to the sides. We made them blue velvet; the print cannot tell. The dark lines on the white walls we take for gilding. The Shipbuilder’s C-84 is a different room: that one is Olympic’s, and Adam.",
+"grade": "O",
+"source": "Olympic, photographs H1590 and H1592, Harland & Wolff, 1911; list of styles by room, researchers on the Encyclopedia Titanica forum",
+"link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1592"
+},
+{
+"section": "deckC4",
+"room": 2,
+"at": [
+-37.81,
+-205.63,
+5.15
+],
+"name": "Cane, lace and a small trellis",
+"text": "The bed’s ends are caned, and its white cover has a band of open work and a scalloped edge of lace. Olympic’s Georgian bedrooms had such beds and covers. The carpet has a small trellis of pointed lozenges. We drew the chair’s tapestry, a large dark bouquet on a pale ground, from Olympic’s C-80. Titanic’s C-86 belongs to the Georgian rooms on the researchers’ list. All these pictures are black and white, so the colours are our guess.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Figs. 98 and 103; notes on Olympic’s C-86 at rmsolympic.org",
+"link": "https://web.archive.org/web/20131031031312/http://rmsolympic.org/c86.html"
+},
+{
+"section": "deckC4",
+"room": 17,
+"at": [
+-35.25,
+-225.25,
+4.4
+],
+"name": "Louis XVI in oak, a guess",
+"text": "Two rooms on Titanic are listed as Louis XVI in oak, B-81 and C-88. We found no picture of either. The carving, swags of laurel and square rosettes, is what the style asks for. The blue velvet has the ribbon trellis of B-58. The carpet with pairs of small leaves and the brass lamps over the beds are chosen by us. If a photograph turns up, this room will have to be drawn again.",
+"grade": "G",
+"source": "list of styles by room, researchers on the Encyclopedia Titanica forum; forms after photograph H1728 of B-58, Harland & Wolff photograph, March 1912",
+"link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+},
+{
+"section": "deckC4",
+"room": 20,
+"at": [
+-34.86,
+-237.76,
+4.4
+],
+"name": "A flounce of lace",
+"text": "The white cover hangs over the side of the bed in a flounce of lace. The brass bed has side boards of mahogany with an inlaid swag. Both are in the picture of Olympic’s C-84, the Adam bedroom of The Shipbuilder. By the researchers’ list Titanic’s Adam bedrooms were C-64 and C-90. The green carpet with a net of small lozenges follows the picture in its drawing. Its colour, like that of the damask on the chair, is our guess.",
+"grade": "O",
+"source": "The Shipbuilder, Olympic and Titanic number, 1911, Fig. 102; list of styles by room, researchers on the Encyclopedia Titanica forum",
+"link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+}
+]

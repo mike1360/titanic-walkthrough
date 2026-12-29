@@ -1,0 +1,83 @@
+[
+ {
+  "key": "brochure1912",
+  "title": "File:Drawing of the Grand Staircase onboard the RMS Titanic from the 1912 promotional booklet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Drawing_of_the_Grand_Staircase_onboard_the_RMS_Titanic_from_the_1912_promotional_booklet.jpg",
+  "license": "Public domain",
+  "artist": "White Star Line",
+  "date": "1912",
+  "desc": "Grand Staircase of the RMS Titanic"
+ },
+ {
+  "key": "rau_adeck",
+  "title": "File:Grand Staircase aboard the RMS Olympic (William H. Rau 1911).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_Staircase_aboard_the_RMS_Olympic_(William_H._Rau_1911).jpg",
+  "license": "Public domain",
+  "artist": "William H. Rau",
+  "date": "1911-06",
+  "desc": "The grand staircase on the RMS Olympic, photographed in 1911 by William H. Rau."
+ },
+ {
+  "key": "rau_clock",
+  "title": "File:Honour & Glory crowning Time clock.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Honour_%26_Glory_crowning_Time_clock.jpg",
+  "license": "Public domain",
+  "artist": "William H. Rau",
+  "date": "1911-06",
+  "desc": "Cropped image showing the allegorical \"Honour and Glory croning Time\" clock at the Olympic's 1st class Grand Staircase."
+ },
+ {
+  "key": "rau_boatdeck",
+  "title": "File:Olympic's 1st Class Grand Staircase Boat Deck Level.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Olympic%27s_1st_Class_Grand_Staircase_Boat_Deck_Level.jpg",
+  "license": "Public domain",
+  "artist": "William H. Rau",
+  "date": "1911",
+  "desc": "A view of the Grand Staircase with the crystal dome and the clock. Photograph taken at the boat deck level of the Olympic, Titanic 's sistership"
+ },
+ {
+  "key": "wsl_1911",
+  "title": "File:Olympic & Titanic Grand Staircase.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Olympic_%26_Titanic_Grand_Staircase.jpg",
+  "license": "Public domain",
+  "artist": "White Star Line",
+  "date": "1911",
+  "desc": "Illustration of the \"Main Staircase\" contained in the the Olympic &amp; Titanic White Star Line joint brochure."
+ },
+ {
+  "key": "aft_welch",
+  "title": "File:Olympic 1st Class Aft Staircase ADeck Level.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Olympic_1st_Class_Aft_Staircase_ADeck_Level.jpg",
+  "license": "Public domain",
+  "artist": "Robert Welch",
+  "date": "1911-05",
+  "desc": "The first class aft Grand Staircase aboard the RMS Olympic, Titanic's sister ship. Picture taken from the A-Deck level"
+ },
+ {
+  "key": "pre1914",
+  "title": "File:Olympic First Class Staircase.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Olympic_First_Class_Staircase.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "date": "before 1914date QS:P,+1914-00-00T00:00:0",
+  "desc": "The First Class forward Grand Staircase aboard the RMS Olympic, Titanic's sister ship."
+ },
+ {
+  "key": "sideplan",
+  "title": "File:Olympic and Titanic Side Plan 1911.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Olympic_and_Titanic_Side_Plan_1911.png",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "date": "1911-05-26",
+  "desc": "Side plan of White Star Line sister ships Olympic &amp; Titanic"
+ },
+ {
+  "key": "boatplan",
+  "title": "File:Titanic Boat Deck plan with lifeboats.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Titanic_Boat_Deck_plan_with_lifeboats.png",
+  "license": "Public domain",
+  "artist": "Anonymous Harland &amp; Wolff draughtsman",
+  "date": "1912",
+  "desc": "Plan of the Boat Deck of the RMS Titanic showing location of lifeboats"
+ }
+]

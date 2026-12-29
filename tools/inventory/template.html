@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RMS Titanic · Room inventory</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f5ee;color:#19353b;font:15px/1.52 -apple-system,system-ui,sans-serif;margin:0}main,header>div{width:min(1200px,92%);margin:auto}header{background:#112e34;color:#fff7eb;padding:35px 0 29px;border-top:4px solid #a2824d}
+small,th{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+small{color:#e1c18b}h1{font:normal clamp(35px,4.3vw,59px)/1.1 Georgia,serif;margin:14px 0 10px}
+p{margin:6px 0 0}header p{color:#c7d5d2;max-width:810px}
+nav,form,footer{display:flex;gap:10px;flex-wrap:wrap}
+nav{margin:24px 0 16px}nav button{flex:1;text-align:left;padding:11px 14px;min-width:126px;line-height:1.25;color:#4e3721;border-color:#d8c8ac}
+nav b{font:normal 30px/1.15 Georgia;display:block;margin:0 0 6px}button,input,select{font:inherit;font-size:14px;background:#fffdf8;color:inherit;border:1px solid #bec7c2;border-radius:4px;padding:10px 13px;cursor:pointer}
+button:hover,select:hover{border-color:#8a6830}button[aria-pressed=true],button.main{background:#184047;color:white;border-color:#184047}button:disabled{opacity:.38;cursor:default}form{margin:18px 0}input{flex:1;min-width:160px;cursor:text}select{max-width:100%}
+details{border:1px solid #e0d9c7;border-width:1px 0;padding:12px 0;font-size:14px}summary{cursor:pointer;font-weight:580}details p{max-width:920px;color:#485b59}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;table-layout:fixed}th,td{padding:13px 14px;vertical-align:top;overflow-wrap:anywhere}th{background:#e3e9e4}td{border-bottom:1px solid #dedcd2}td:nth-child(1){color:#526962}td:nth-child(2){font-weight:600}td:nth-child(3){color:#875125}td:nth-child(4){font-size:13px}td span{display:block;font-size:12px;font-weight:400;color:#586d6e;margin-top:4px}tr:hover{background:#fffdf6}footer{padding:16px 0 48px;align-items:center}#count{margin-right:auto;color:#38565b;font-variant-numeric:tabular-nums}#empty{padding:36px;text-align:center} @media(max-width:710px){thead{display:none}td{display:block;border:0;padding:4px 0}tr{display:block;padding:13px 0;border-bottom:1px solid #bbb}tr td:nth-child(2){font-size:17px}nav button{padding:10px;font-size:13px}form>*{flex-grow:1}nav b{font-size:24px}table colgroup{display:none}}
+</style>
+<header><div><small>RMS Titanic &nbsp; / &nbsp; Walkthrough &nbsp; · &nbsp; 26 December 2026</small>
+<h1>Room inventory</h1>
+<p>The officers’ mess, its pantry, the galley store and two deck chair stores have exterior shells only. The search below covers 1,784 deck groups and cross-checks the map against 43 named scenes.</p>
+</div></header><main>
+<nav aria-label="Filter findings">
+<button data-group="Exterior only"><b>5</b>Exterior only</button><button data-group="No contents detected"><b>114</b>No contents detected</button><button data-group="Missing fixture"><b>11</b>Missing fixtures</button><button data-group="allReview"><b id="num"></b>All flagged records</button><button data-group="all"><b>2,435</b>All records</button></nav>
+<details><summary>What the counts mean</summary>
+<p>Each deck group has physical geometry. All 822 ordinary passenger cabins have a bed or bunk. The scan excludes lamps, doors, railings and stairs from the furnishings count. Eighty of the 114 spaces without identified contents are lockers. Built-in hardware can escape the scan, including the cooling coils in one store.</p>
+<p>Eleven additional rooms lack expected fixtures. Eight bathrooms have only hooks, two lack a WC and a storekeeper’s cabin lacks a berth. Other flags include simplified safes and cold-store doors, two stores with no route in the door data, uncertain berth counts, and conflicting outlines.</p>
+<p>Records include 1,784 groups, 336 named plan areas, 272 unassigned plan features and 43 scene summaries. Some cover the same space. The map has 2,313 distinct shapes including stairs and structural features. Neither figure counts individual rooms. Materials alone are weak evidence of contents.</p>
+<p>The original scope excluded lower holds 1 and 2, hold 6, cargo hatches, lift machinery and the space beneath the engine-room floor. Some have no separate plan entry. These remain open questions for full coverage. Physical access and historical fit still require inspection. This is a static scan of the local release at c3f9cd9.</p></details>
+<form><input type="search" id="search" placeholder="Find a room, cabin number or object" aria-label="Search rooms"><select id="deck" aria-label="Deck"><option value="">All decks</option></select>
+<select id="status" aria-label="Finding"><option value="">Every finding</option></select><button type="button" id="save" class="main">Export CSV</button></form>
+<table><colgroup><col style="width:10%"><col style="width:26%"><col style="width:20%"><col></colgroup><thead><tr><th>Deck</th><th>Space</th><th>Finding</th><th>Evidence &amp; notes</th></tr></thead><tbody></tbody></table>
+<div id="empty" hidden>No matching records. Try another name or choose All records.</div>
+<footer><span id="count" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></footer>
+<script>
+const data=RECORDS_JSON, $=q=>document.querySelector(q), select=$('#status'), deck=$('#deck'), search=$('#search')
+const deckName={BOAT:'Boat',O:'Orlop',T:'Tank top'}
+for(const k of ['BOAT','A','B','C','D','E','F','G','O','T'])deck.add(new Option(deckName[k]||k,k))
+for(const s of [...new Set(data.map(r=>r[2]))].sort())select.add(new Option(s,s))
+$('#num').textContent=data.filter(r=>r[9]).length
+let group='allReview',page=0,list=[],limit=35
+function show(){
+  const term=search.value.toLowerCase().trim()
+  list=data.filter(r=>(group==='all'||(group==='allReview'?r[9]:r[2]===group))&&(!deck.value||r[0]===deck.value)&&(!select.value||r[2]===select.value)&&(!term||r.slice(0,9).join(' ').toLowerCase().includes(term)))
+  const body=$('tbody');body.replaceChildren()
+  for(const r of list.slice(page*limit,(page+1)*limit)){
+    const tr=body.insertRow()
+    const cell=(v,sub)=>{const c=tr.insertCell();c.textContent=v;if(sub){const el=document.createElement('span');el.textContent=sub;c.append(el)}}
+    cell(deckName[r[0]]||r[0]);cell(r[1],[r[5]||'Plan',r[6]&&'#'+r[6],r[8]].filter(Boolean).join(' · '));cell(r[2],r[7])
+    cell(r[4]||r[3]||'No separate sample',r[4]?r[3]:'')
+  }
+  for(const el of document.querySelectorAll('nav button'))el.setAttribute('aria-pressed',String(group===el.dataset.group))
+  $('#empty').hidden=!!list.length
+  $('#count').textContent=list.length?(page*limit+1)+'–'+Math.min(list.length,(page+1)*limit)+' of '+list.length.toLocaleString()+' records':'No results'
+  $('#prev').disabled=page===0;$('#next').disabled=(page+1)*limit>=list.length;$('#save').disabled=!list.length
+}
+for(const el of document.querySelectorAll('nav button'))el.onclick=()=>{group=el.dataset.group;page=0;select.value=deck.value=search.value='';show()}
+$('form').onsubmit=e=>e.preventDefault()
+for(const el of [search,select,deck])el.oninput=()=>{if(el===select||el===search&&search.value.trim())group='all';page=0;show()}
+function turn(n){page+=n;show();$('form').scrollIntoView()}
+$('#prev').onclick=()=>turn(-1);$('#next').onclick=()=>turn(1)
+$('#save').onclick=()=>{
+const rows=[['Deck','Name','Finding','Evidence','Notes','Section','ID','Source','Type','Flagged','Plan IDs'],...list]
+const csv=rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')
+const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}))
+const a=document.createElement('a');a.href=url;a.download='Titanic-room-inventory.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)
+}
+show()
+</script></html>

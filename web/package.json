@@ -1,0 +1,26 @@
+{
+  "name": "titanic-grand-staircase",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5391 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5391 --strictPort",
+    "lan": "node tools/lan.mjs",
+    "test": "node --test src/*.test.mjs tools/home.test.mjs ../tools/inventory/ship.test.mjs ../tools/deep.test.mjs && node ../tools/inventory/circulation.mjs && node ../tools/ash-check.mjs",
+    "test:ship": "node ../tools/ship-review.mjs",
+    "build:ship": "vite build --outDir dist-ship",
+    "home": "node tools/home.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/libre-franklin": "^5.3.1",
+    "@fontsource/goudy-bookletter-1911": "^5.3.1",
+    "three": "^0.188.0",
+    "three-mesh-bvh": "^0.10.1"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "vite": "^8.4.5"
+  }
+}

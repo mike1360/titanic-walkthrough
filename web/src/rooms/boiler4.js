@@ -1,0 +1,27 @@
+// Boiler room 4. z = 0 is the stokehold plates, the galleries are at 11.6 ft, the door to E Deck at 32 ft.
+import { CLIMBS } from '../climbs.js'
+CLIMBS.boiler4 = [
+  { id:'b4f', name: ['Climb to the gallery', 'Climb down to the stokehold'], p: [[-8, -8.7, 0], [-8, -6.5, .2], [-8, -6.5, 11.6], [-5.7, -6.5, 11.6]] },
+  { id:'b4u', name: ['Climb to the casing', 'Climb down to the gallery'], p: [[-10.9, -8.5, 11.6], [-10.9, -6.5, 11.8], [-10.9, -6.5, 19.4], [-8.4, -6.5, 19.4]] },
+  { id:'b4a', name: ['Climb to the gallery', 'Climb down to the stokehold'], p: [[-8, -39.6, 0], [-8, -41.8, .2], [-8, -41.8, 11.6], [-5.7, -41.8, 11.6]] }]
+export default { id: 'boiler4', name: 'Boiler room 4', where: 'Bottom of the ship, under the second funnel', along: .619, deck: 9, org: [0, 0, -79], spawn: [9.6, -9.9, 0, 1.75, .02],
+  things: [
+    { id: 'b4-coal', name: 'Coal fell round him', at: [18, -42.2, 2.6], from: [17.4, -37.2, 0], r: 15, grade: 'P',
+      text: '<p>George Cavell, a trimmer, was alone in this bunker, shovelling coal towards the doors, when he felt a shock. “With that all the coal round me fell around me,” he said. “I had a job to get out myself.” He came down to the plates and saw the red light: stop. Then the electric light went out.</p>',
+      why: 'Cavell said it was the starboard bunker behind the boilers. He counted six bunker doors in the room and climbed out at a higher one. Ten doors are shown at floor level, and that number is a guess.', src: 'British inquiry, day 5, George Cavell, questions 4185 to 4218.', link: 'https://www.titanicinquiry.org/BOTInq/BOTInq05Cavell01.php' },
+    { id: 'b4-water', name: 'Water from below', at: [21.6, -9.5, .5], from: [18.5, -10.7, 0], r: 13, grade: 'P',
+      text: '<p>Cavell fetched lamps and came back. By then the light was on again and the order had come to draw the fires. He helped, although that was not a trimmer’s work. They were not finished when water rose through the floor plates, slowly. The men raked on until it stood about a foot deep. Then he went for the escape ladder.</p>',
+      why: 'He saw no water come in from the ship’s side in this room. Where in the room he stood is not known.', src: 'British inquiry, day 5, George Cavell, questions 4240 to 4267.', link: 'https://www.titanicinquiry.org/BOTInq/BOTInq05Cavell01.php' },
+    { id: 'b4-door', name: 'Lifted again by hand', at: [12.2, -6.6, 5.4], from: [10.6, -10.8, 0], r: 15, grade: 'P',
+      text: '<p>A bell rang when the watertight doors came down, and Cavell knew what it meant. Later the chief engineer had them raised again with the hand wheel, so that the engineers could get forward to the valves and pumps. Thomas Dillon, a trimmer, helped to open them from the engine room up to this boiler room. There he stopped. The doors behind him stayed open.</p>',
+      why: 'The door follows the drawing printed in 1911. On which side the wheel and the oil cylinder stood is a guess.', src: 'British inquiry, day 5, Thomas Dillon, questions 3738 to 3804. George Cavell, questions 4219 to 4221: https://www.titanicinquiry.org/BOTInq/BOTInq05Cavell01.php. The Shipbuilder, 1911, pp. 25 and 26, Fig. 21.', link: 'https://www.titanicinquiry.org/BOTInq/BOTInq05Dillon01.php' },
+    { id: 'b4-air', name: 'Air for the fires', at: [28, -6.6, 9.4], from: [25.2, -10.6, 0], r: 16, grade: 'P',
+      text: '<p>The fires burned by the pull of the funnels alone. Fans only brought fresh air for the men and the furnaces: two for each boiler room, driven by electric motors higher up in the casing. They drew the air down from the Boat Deck and pushed it through trunks like this one to the level of the furnaces.</p>',
+      why: 'The fans, their number and the trunks down the bulkheads are printed. The flat branches and their mouths are guesses.', src: 'The Shipbuilder, 1911, pp. 44 and 49, Figs. 49 and 50.', link: 'https://archive.org/details/the_shipbuilder_special_numbers_images_201909' },
+    { id: 'b4-hoist', name: 'The ash trunk', at: [32.6, -6.7, 5.4], from: [30.2, -10.4, 0], r: 13, grade: 'P', pic: ['hoist.jpg', 'The hoist as drawn in 1911.'],
+      text: '<p>In port, bags of ash went up this trunk on a wire and were taken off on the decks above. You can climb the ladder inside to the small room on F Deck where they came out.</p>',
+      why: 'The trunk is on the plans of the decks. The machine follows the 1911 picture. The ladder is a guess.', src: 'The Shipbuilder, 1911, p. 49, Fig. 48, Plate V.', link: 'https://archive.org/details/the_shipbuilder_special_numbers_images_201909' },
+    { id: 'b4-smoke', name: 'Twenty branches into one funnel', at: [-8.65, -17.6, 19.2], from: [-8.65, -23.6, 13.2], r: 15, grade: 'P',
+      text: '<p>These flat iron channels carry the smoke. From one end of each boiler they lie over its back, and from the other end they rise straight up. The channels of this room and the next meet just above the watertight bulkhead, twenty in all, and go up into the second funnel.</p><p>Cavell went this way, over the boilers, to reach the ladder.</p>',
+      why: 'The slope of the channels is drawn in the 1911 section. In this model they rise a little less steeply, because its decks lie closer to the boilers than the real ones.', src: 'The Shipbuilder, 1911, pp. 44 and 45, Fig. 44, Plate VI. British inquiry, George Cavell, question 4229: https://www.titanicinquiry.org/BOTInq/BOTInq05Cavell01.php', link: 'https://archive.org/details/the_shipbuilder_special_numbers_images_201909' },
+  ] }

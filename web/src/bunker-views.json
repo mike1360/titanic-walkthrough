@@ -1,0 +1,182 @@
+{
+ "T:21": {
+  "host": "boiler2",
+  "view": [
+   -18,
+   -127.6,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:26": {
+  "host": "boiler1",
+  "view": [
+   -18,
+   -187.6,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:29": {
+  "host": "boiler3",
+  "view": [
+   -18,
+   -66.45,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:32": {
+  "host": "boiler2",
+  "view": [
+   18.5,
+   -127.6,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:34": {
+  "host": "boiler1",
+  "view": [
+   18.5,
+   -187.6,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:37": {
+  "host": "boiler4",
+  "view": [
+   -18,
+   -38,
+   0,
+   3.1416,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:43": {
+  "host": "boiler5",
+  "view": [
+   -18,
+   48.8,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:39": {
+  "host": "boiler2",
+  "view": [
+   -33.5,
+   -155.65,
+   0,
+   3.1416,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:42": {
+  "host": "boiler5",
+  "view": [
+   17,
+   21.4,
+   0,
+   3.1416,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:48": {
+  "host": "boiler4",
+  "view": [
+   18,
+   -38,
+   0,
+   3.1416,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:47": {
+  "host": "boiler4",
+  "view": [
+   17.2,
+   -10.3,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:49": {
+  "host": "boiler2",
+  "view": [
+   17,
+   -155.65,
+   0,
+   3.1416,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:53": {
+  "host": "boiler6",
+  "view": [
+   -14,
+   103.3,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:52": {
+  "host": "boiler6",
+  "view": [
+   13.5,
+   103.3,
+   0,
+   0,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ },
+ "T:55": {
+  "host": "boiler6",
+  "view": [
+   17.6,
+   75.95,
+   0,
+   3.1416,
+   -0.6747
+  ],
+  "confidence": "The view from the stokehold shows the load at the openings. The bunker behind it is closed.",
+  "evidence": "Coal heaps at the sliding bunker doors."
+ }
+}

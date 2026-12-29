@@ -1,0 +1,18 @@
+# Thirty-three decorated staterooms, from sixteen designs
+
+**What we had.** Photographs of seven of Titanic's own rooms, March 1912; we know of no others. Six were fitted by H. P. Mutters & Zoon of The Hague: B-57, B-58, B-59, B-60, B-63, B-64 (https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1724 to h1732; large copies on Wikimedia Commons, public domain). The seventh is Harland & Wolff's sitting room B-51 (https://commons.wikimedia.org/wiki/File:B-51.jpg, public domain). The Dutch firm also described its woods and cloths to a Hague newspaper on 25 November 1910 (https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077). For all other rooms we had only Olympic: *The Shipbuilder* 1911, pp. 88 to 93 (https://archive.org/details/the_shipbuilder_special_numbers_images_201909, public domain), and photographs of her rooms, among them H1590, H1592 and H1605 (National Museums NI: name the museum, and ask before any use that earns money).
+
+**How it was made.** Doors, beds and tables served as rulers, and the walls and floors in the photographs were laid flat. Where a cloth repeats, all its repeats were laid over each other. Scratches and grain disappear, the pattern stays, at its true size. The other cloths were drawn line by line over enlargements. A damask is one silk woven two ways, so here, too, figure and ground differ in shine more than in colour: walk past B-60 and light changes places with dark.
+
+**What went wrong.** The captions of *The Shipbuilder* give Olympic's numbers; its C-63 is not Titanic's C-63. In the first real light the curtains of B-51 were burnt white in the lower half: the promenade outside had hung its daylight lamp inside the cabin. The eiderdowns looked like leather, because they showed one corner of the quilting, stretched. C-57 had plain doors and a heavy pelmet until we enlarged the two small photographs of Olympic's room once more: a band of ornament runs round every door panel, and the curtains part like a tent. The plaque by the window of B-51 was built round. It is an oval, seen from the side.
+
+**What stays a guess.** Every colour, with few exceptions: the old gold braid of the modern Dutch rooms, the three silks "purple, green or golden yellow" (not which room had which), the green carpet of C-79. Which room had which style rests on lists by researchers. B-81 and C-88, Louis XVI in oak, are guesses from wall to carpet. All sources, room by room: `research/rooms/period1.md` and `period2.md`.
+
+**Where the photographer of B-51 stood** (feet from the middle of the ship, along the ship, above the floor). The numbers alone say 15.28, -47.04, 5.55, 28.8 degrees to starboard of the bow, field 37.2 degrees, error 6 px at most in 1804. That is 2.4 ft behind the wall of our room. With his back against that wall it fits almost as well: 17.86, -44.50, 5.41, 25.3 degrees to starboard, 6.0 down, field 44.8 degrees, error 11 px at most. We use the second place, because there one can stand.
+
+**Three things to look for.**
+- The carpet of C-79. A steward kept some remnants of Titanic's own carpet, and one is in Greenwich: crosses of husks, 6¾ inches apart, green on green (https://www.rmg.co.uk/collections/objects/rmgc-object-262679).
+- The doors of B-57, B-58 and B-59 to the passage: upright slats in the lowest panel let the air through.
+- The velvet of the sofa in B-60: small ribs inside every leaf follow its edge.
+
+Pictures: `keep/making/staterooms/` (01 photograph and magazine, 02 what was measured, 03 first quick picture, 04 three mistakes, 05 cloths, B-51 with the photograph laid over the model, and every design beside its picture).

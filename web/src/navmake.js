@@ -1,0 +1,22 @@
+// Run once per room while building (development only): walks outward from the start, up every step, and writes down where a visitor can go.
+import { floor, fits, swims, deep, ledge, drop, water, inPool, SWIM, WADE, FLOAT, SW, STAND, head, DOWN } from './body.js'; import { KEY } from './nav.js'
+export async function make(seeds, c, note) {
+  const N = [], cell = new Map(), Q = [], W = water(); let done = 0
+  const have = (i, j, z, wet) => (cell.get(KEY(i, j)) || []).find(k => N[k][3] % 2 === wet && Math.abs(N[k][2] - z) < .7)
+  const spot = (i, j, z, wet) => { const x = i * c, y = j * c; if (inPool(x, y)) { const dp = deep(x, y); if (dp > SWIM - .05) return swims(x, y, W.z + FLOAT) && z > W.z - 5 ? [W.z + FLOAT - SW, 1] : null; if (!wet && Math.abs(W.z - dp - z) > 1.2) return null; const g = floor(x, y, W.z - dp, .3, .75); return g !== null && fits(x, y, g) && (!wet || dp > 3) ? [g, dp > 3 ? 4 : 0] : null } const g = floor(x, y, z); if (g === null || !fits(x, y, g)) return null; return [g, head(x, y, g) < STAND ? 2 : 0] }
+  const add = (i, j, z, wet) => { const s = spot(i, j, z, wet); if (!s) return null; const h = have(i, j, s[0], s[1] % 2); if (h != null) return h; const k = N.push([i, j, s[0], s[1]]) - 1, q = KEY(i, j); cell.has(q) ? cell.get(q).push(k) : cell.set(q, [k]); Q.push(k); return k }
+  for (const s of seeds) for (const [u, v] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) if (add(Math.round(s[0] / c) + u, Math.round(s[1] / c) + v, s[2]) != null) break
+  const links = [], tried = new Set(); let t = performance.now(), at = 0
+  const flood = async () => { while (done < Q.length) { const [i, j, z, f] = N[Q[done++]]; for (const [u, v] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) add(i + u, j + v, f % 2 ? W.z - 1 : z, f % 2); if (performance.now() - t > 200) { await new Promise(r => setTimeout(r)); t = performance.now() } if (N.length > 260000) throw new Error('leak') } }
+  await flood()
+  for (;;) { const n = N.length; for (; at < n; at++) { const [i, j, z, f] = N[at]; if (f === 2) continue; const wet = f % 2; if (performance.now() - t > 200) { await new Promise(r => setTimeout(r)); t = performance.now(); note?.(at, n) }
+      for (let q = 0; q < 8; q++) { const u = Math.round(Math.cos(q * Math.PI / 4)), v = Math.round(Math.sin(q * Math.PI / 4)), l = Math.hypot(u, v); const o = cell.get(KEY(i + u, j + v)); if (o && o.some(k => Math.abs(N[k][2] - z) < 1.1 || N[k][3] % 2 !== wet)) continue
+        const g = ledge(i * c, j * c, z, u / l, v / l, wet); if (!g) continue; const e = add(Math.round(g.x / c), Math.round(g.y / c), g.z); if (e != null && e !== at) links.push([at, e]) } }
+    await flood(); if (at >= N.length) break }
+  // pieces joined on foot need no scramble between them; keep one scramble every few feet between separate pieces
+  const comp = new Int32Array(N.length).fill(-1); let nc = 0; for (let s = 0; s < N.length; s++) { if (comp[s] >= 0) continue; const st = [s]; comp[s] = nc; while (st.length) { const k = st.pop(), [i, j, z, f] = N[k]; for (let u = -1; u < 2; u++) for (let v = -1; v < 2; v++) for (const q of cell.get(KEY(i + u, j + v)) || []) { if (comp[q] >= 0) continue; const f2 = N[q][3]; if ((f ^ f2) & 1 ? !((f | f2) & 4) : Math.abs(N[q][2] - z) > 1.1) continue; comp[q] = nc; st.push(q) } } nc++ }
+  const seen = new Set(), keep = links.filter(([p, q]) => { if (comp[p] === comp[q]) return false; const k = [Math.min(comp[p], comp[q]), Math.max(comp[p], comp[q]), Math.round(N[p][0] * c / 2.5), Math.round(N[p][1] * c / 2.5)].join(); if (seen.has(k)) return false; seen.add(k); return true })
+  const buf = new ArrayBuffer(16 + N.length * 8 + keep.length * 8); new Int32Array(buf, 0, 4).set([N.length, keep.length, Math.round(c * 100), 0]); const a = new Int16Array(buf, 16, N.length * 4); N.forEach((n, k) => a.set([n[0], n[1], Math.round(n[2] * 50), n[3]], k * 4)); new Int32Array(buf, 16 + N.length * 8).set(keep.flat())
+  const size = {}; comp.forEach(k => size[k] = (size[k] || 0) + 1); const ext = N.reduce((e, n) => [Math.min(e[0], n[0] * c), Math.max(e[1], n[0] * c), Math.min(e[2], n[1] * c), Math.max(e[3], n[1] * c), Math.min(e[4], n[2]), Math.max(e[5], n[2])], [1e9, -1e9, 1e9, -1e9, 1e9, -1e9]).map(v => +v.toFixed(1)); let s = ''; const u8 = new Uint8Array(buf); for (let i = 0; i < u8.length; i += 8192) s += String.fromCharCode(...u8.subarray(i, i + 8192))
+  return { n: N.length, links: keep.length, parts: nc, top: Object.values(size).sort((a, b) => b - a).slice(0, 8), ext, b64: btoa(s) }
+}

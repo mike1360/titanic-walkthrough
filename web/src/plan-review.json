@@ -1,0 +1,56 @@
+{
+  "E:376": {
+    "name":"Crew stair by the stewards’ quarters", "status":"Stair landing", "c":"c",
+    "sections":["deckE4/46"], "pose":[-22.32,-185.8,0,0,-0.66],
+    "evidence":"The door at the aft end opens at the head of a flight. Below it lie quarters for third class stewards, bakers and butchers.",
+    "source":"The Shipbuilder, Plates IV and V", "confidence":"Opening shown. Door fittings inferred."
+  },
+  "E:379": {
+    "name":"Stair beside the waiters’ quarters", "status":"Stair landing", "c":"c",
+    "sections":["deckE3/44"], "pose":[-21.36,-54.85,0,0,-0.66],
+    "evidence":"The small rectangle beside the waiters’ rooms aligns with the head of the stair from F Deck. The 1911 plate leaves the doorway unclear.",
+    "source":"The Shipbuilder, Plates IV and V. Beveridge, E Deck", "confidence":"Side access follows the later reconstruction."
+  },
+  "E:380": {
+    "name":"Engineers’ stair by the office", "status":"Stair landing", "c":"c",
+    "sections":["deckE5/63"], "pose":[-33.1,-266.84,0,0,-0.66],
+    "evidence":"The engineers’ quarters were on F Deck. The door at the head of their stair faces inboard beside the office and pantry.",
+    "source":"The Shipbuilder, Plate IV and Working Arrangements. Beveridge, E Deck", "confidence":"Door face supported. Exact clearance inferred."
+  },
+  "E:393": {
+    "name":"Probable locker beside the third class stair", "status":"Probable locker", "c":"o",
+    "sections":["deckE1/14"], "pose":[-27.90,151.89,0,-2.05,-0.255],
+    "evidence":"The 1911 plate shows a narrow strip by the port stairs. Beveridge marks a locker here. The model shows a louvred front above the cabin seat.",
+    "source":"The Shipbuilder, Plate IV. Beveridge, E Deck and plan key", "confidence":"No confirmed opening side, finish or contents."
+  },
+  "F:321": {
+    "name":"Third class stair landing by No. 4 hatch", "status":"Stair landing", "c":"t",
+    "sections":["stair3"], "pose":[-20.35,-421.8,-55.5,1.55,-0.18],
+    "evidence":"The words “3rd Cl.” sit between two flights. The tracing split the lettering from the landing. This visit starts on the adjoining floor between the routes to E and G.",
+    "source":"The Shipbuilder, Plates IV and V", "confidence":"The two drawings differ on the upper flight’s position."
+  },
+  "E:1000": {
+    "name":"Scotland Road, the working passage", "status":"Passage matched", "c":"p",
+    "sections":["deckE4/45","deckE3/43","deckE2/53","deckE1/42"], "pose":[-15.65,-178,0,0.04,-0.105],
+    "evidence":"Crew and third class passengers shared the port working passage. The inquiry gives its width as about 8½ feet. Four sections and four paired openings carry this stretch.",
+    "source":"British inquiry, Decks and accommodation, E Deck. Plate IV", "confidence":"Section joins checked."
+  },
+  "E:1001": {
+    "name":"First class passage, starboard", "status":"Passage matched", "c":"p",
+    "sections":["deckE2/54","deckE1/43","deckE1/44","deckE3/41"], "pose":[20.7,29,0,0.06,-0.1],
+    "evidence":"The first class stairs and lifts reached this route. Four pieces meet around the separately modelled entrance lobby. The lobby accounts for about 136 square feet of the apparent gap.",
+    "source":"British inquiry, Decks and accommodation, E Deck. Plate IV", "confidence":"Section joins checked."
+  },
+  "E:1002": {
+    "name":"Second class passage, starboard", "status":"Passage matched", "c":"p",
+    "sections":["deckE4/44","deckE3/42"], "pose":[20.65,-127,0,-3.07,-0.11],
+    "evidence":"The starboard passage continued aft through second class accommodation. Two sections share an open crossing here. Some adjoining cabins could change class.",
+    "source":"British inquiry, Decks and accommodation, E Deck. Plate IV", "confidence":"Section join checked."
+  },
+  "F:1006": {
+    "name":"Third class passage, forward", "status":"Passage matched", "c":"p",
+    "sections":["deckF2/59","deckF1/61"], "pose":[20.05,101,0,-3.12,-0.11],
+    "evidence":"Two sections serve the forward third class quarters. Walk aft on the starboard side towards the swimming bath. A single sliding door now clears its entrance.",
+    "source":"British inquiry, F Deck and watertight compartments. Plate V", "confidence":"Door position and travel inferred."
+  }
+}

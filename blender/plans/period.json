@@ -1,0 +1,200 @@
+{
+"B-60": {
+"set": "qa",
+"st": "p_qa",
+"name": "Queen Anne stateroom",
+"src": "Mutters and Zoon; photograph H1726"
+},
+"C-65": {
+"set": "qa",
+"st": "p_qa",
+"name": "Queen Anne stateroom",
+"src": "Mutters and Zoon; photograph H1726"
+},
+"B-64": {
+"set": "em",
+"st": "p_em",
+"name": "Empire stateroom with silk walls",
+"src": "Mutters and Zoon; photograph H1729"
+},
+"C-67": {
+"set": "em",
+"st": "p_em",
+"name": "Empire stateroom with silk walls",
+"src": "Mutters and Zoon; photograph H1729"
+},
+"B-58": {
+"set": "l6",
+"st": "p_l6",
+"name": "Louis XVI stateroom",
+"src": "Mutters and Zoon; photograph H1728"
+},
+"C-63": {
+"set": "l6",
+"st": "p_l6",
+"name": "Louis XVI stateroom",
+"src": "Mutters and Zoon; photograph H1728"
+},
+"B-59": {
+"set": "od",
+"st": "p_od",
+"name": "Old Dutch stateroom",
+"src": "Mutters and Zoon; photographs H1725, H1732"
+},
+"C-72": {
+"set": "od",
+"st": "p_od",
+"name": "Old Dutch stateroom",
+"src": "Mutters and Zoon; photographs H1725, H1732"
+},
+"B-57": {
+"set": "do",
+"st": "p_do",
+"name": "Modern Dutch stateroom, oak",
+"src": "Mutters and Zoon; photograph H1724"
+},
+"C-70": {
+"set": "do",
+"st": "p_do",
+"name": "Modern Dutch stateroom, oak",
+"src": "Mutters and Zoon; photograph H1724"
+},
+"B-63": {
+"set": "ds",
+"st": "p_ds",
+"name": "Modern Dutch stateroom, sycamore",
+"src": "Mutters and Zoon; photograph of B-63"
+},
+"C-74": {
+"set": "ds",
+"st": "p_ds",
+"name": "Modern Dutch stateroom, sycamore",
+"src": "Mutters and Zoon; photograph of B-63"
+},
+"B-52": {
+"set": "l6s",
+"st": "p_l6s",
+"name": "Louis XVI sitting room",
+"src": "seen on the wreck"
+},
+"B-81": {
+"set": "l6o",
+"st": "p_l6o",
+"name": "Louis XVI stateroom, oak",
+"src": "specialists"
+},
+"C-88": {
+"set": "l6o",
+"st": "p_l6o",
+"name": "Louis XVI stateroom, oak",
+"src": "specialists"
+},
+"B-54": {
+"set": "ep",
+"st": "p_ep",
+"name": "Empire stateroom",
+"src": "specialists"
+},
+"C-83": {
+"set": "ep",
+"st": "p_ep",
+"name": "Empire stateroom",
+"src": "specialists"
+},
+"C-57": {
+"set": "epm",
+"st": "p_epm",
+"name": "Empire stateroom, mahogany beds",
+"src": "specialists"
+},
+"C-84": {
+"set": "epm",
+"st": "p_epm",
+"name": "Empire stateroom, mahogany beds",
+"src": "specialists"
+},
+"B-51": {
+"set": "ad",
+"st": "p_ad",
+"name": "Adam room",
+"src": "photograph of B-51"
+},
+"C-64": {
+"set": "ad",
+"st": "p_ad",
+"name": "Adam room",
+"src": "photograph of B-51"
+},
+"C-90": {
+"set": "ad",
+"st": "p_ad",
+"name": "Adam room",
+"src": "photograph of B-51"
+},
+"B-53": {
+"set": "ir",
+"st": "p_ir",
+"name": "Italian Renaissance stateroom",
+"src": "specialists; Olympic C-82"
+},
+"B-69": {
+"set": "ge",
+"st": "p_ge",
+"name": "Georgian stateroom",
+"src": "specialists"
+},
+"C-77": {
+"set": "ge",
+"st": "p_ge",
+"name": "Georgian stateroom",
+"src": "specialists"
+},
+"C-81": {
+"set": "ge",
+"st": "p_ge",
+"name": "Georgian stateroom",
+"src": "specialists"
+},
+"C-86": {
+"set": "ge",
+"st": "p_ge",
+"name": "Georgian stateroom",
+"src": "specialists"
+},
+"C-62": {
+"set": "l4",
+"st": "p_l4",
+"name": "Louis XIV room",
+"src": "specialists; Olympic C-62"
+},
+"C-75": {
+"set": "l4",
+"st": "p_l4",
+"name": "Louis XIV room",
+"src": "specialists; Olympic C-62"
+},
+"B-70": {
+"set": "l4",
+"st": "p_l4",
+"name": "Louis XIV room",
+"src": "specialists; Olympic C-62"
+},
+"B-82": {
+"set": "l5",
+"st": "p_l5",
+"name": "Louis XV stateroom, grey panelling",
+"src": "specialists"
+},
+"C-79": {
+"set": "l5",
+"st": "p_l5",
+"name": "Louis XV stateroom, grey panelling",
+"src": "specialists"
+},
+"C-55": {
+"set": "re",
+"st": "p_re",
+"name": "Regency sitting room",
+"src": "seen on the wreck"
+}
+}

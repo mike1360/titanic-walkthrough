@@ -1,0 +1,5318 @@
+[
+ {
+  "id": "star-floor",
+  "kind": "floor",
+  "name": "Star floor of the staircase halls",
+  "room": "stairs2",
+  "where": "Every landing of both first class staircases, the lift hall and the reception room of the restaurant",
+  "what": "Tiles of rubber cork linoleum, 18 inches square, white or cream with black: so Ken Marschall described them from photographs of the wreck. The drawing of the star and the spacing are measured on a photograph of Olympic. The steps have the same pale linoleum without a pattern.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "how warm the white was",
+  "evidence": [
+   {
+    "source": "Encyclopedia Titanica forum, thread “Grand staircase model” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/grand-staircase-model.17132/page-2"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s great staircase, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Grand_Staircase_aboard_the_RMS_Olympic_(William_H._Rau_1911).jpg"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the great staircase, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic_%26_Titanic_Grand_Staircase.jpg"
+   },
+   {
+    "source": "Report of a Cunard observer on Olympic, 1911, quoted on the Encyclopedia Titanica forum (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/decor-of-passageways.17039/"
+   },
+   {
+    "source": "titanic-ma.weebly.com, a model maker’s floor patterns",
+    "link": "https://titanic-ma.weebly.com/floor-patterns.html"
+   }
+  ],
+  "tex": "gs_star.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/262_full.jpg",
+  "card": "floor",
+  "more": [
+   {
+    "tex": "gs_lino.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Plain linoleum of the steps"
+   }
+  ]
+ },
+ {
+  "id": "stair-sofa",
+  "kind": "cloth",
+  "name": "Blue cloth of the staircase sofas",
+  "room": "stairs2",
+  "where": "Sofas on the landings and in the lift hall, loose cushions of the cane chairs there",
+  "what": "A plain, ribbed cloth in dark blue, with the cushions a little lighter. The blue is seen in White Star’s own picture of about 1911, painted before the rooms were finished. What kind of cloth it was is not recorded.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the kind of cloth, its ribs, the exact shade; on the aft staircase the blue as well",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the great staircase, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic_%26_Titanic_Grand_Staircase.jpg"
+   }
+  ],
+  "tex": "gs_seat.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs/wsl_1911.jpg",
+  "card": "seats",
+  "more": [
+   {
+    "tex": "gs_cush.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Loose cushions of the cane chairs"
+   }
+  ]
+ },
+ {
+  "id": "stair-oak",
+  "kind": "wood",
+  "name": "Polished oak of the staircase",
+  "room": "stairs2",
+  "where": "Walls, pillars and stairs of both first class staircases",
+  "what": "Oak in the English style of William and Mary, says the builders’ journal. The warm honey tone follows White Star’s own picture. The green paint seen on Olympic’s staircase in later pictures is a coat of the 1930s.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact tone",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 69",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the great staircase, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic_%26_Titanic_Grand_Staircase.jpg"
+   },
+   {
+    "source": "rmsolympic.org, the staircase, with Olympic’s sale list of 1935",
+    "link": "https://web.archive.org/web/20120409164715/http://www.rmsolympic.org/grand.html"
+   }
+  ],
+  "tex": "oak.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/261_full.jpg",
+  "card": "oak"
+ },
+ {
+  "id": "baize-doors",
+  "kind": "cloth",
+  "name": "Green baize of the swing doors",
+  "room": "stairs2",
+  "where": "Swing doors between the staircase halls and the cabin passages",
+  "what": "Baize is a thick woollen cloth with a felted face, held here by rows of brass nails. Modern books say that these doors were covered in it, to keep the noise of the halls out of the passages. Green was the usual colour; none is recorded.",
+  "pattern": "L",
+  "colour": "G",
+  "guess": "the green and the rows of nails",
+  "evidence": [
+   {
+    "source": "Wikipedia, First-class facilities of the Titanic",
+    "link": "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic"
+   }
+  ],
+  "tex": "gs_baize.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "st-baize"
+ },
+ {
+  "id": "reception-carpet",
+  "kind": "carpet",
+  "name": "Crimson carpet of the reception room",
+  "room": "recep",
+  "where": "The whole floor of the first class reception room on D Deck",
+  "what": "A “dark, richly coloured Axminster carpet”, says the builders’ journal: a thick cut pile of wool. The small medallions in their curved net are measured on photographs of Olympic, about a foot to a repeat. White Star’s own picture shows crimson. One modern account says green and gold, another dark red with blue and gold, and nobody has proof.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact red and gold; no colour is proved for Titanic",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 71",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the reception room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_%26_Olympic_1st_Class_Reception_Room.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Olympic’s reception room, 1913",
+    "link": "https://commons.wikimedia.org/wiki/File:RMS_Olympic_Reception_Room.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s reception room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_D_Deck_Reception_Room.jpg"
+   },
+   {
+    "source": "Nigel Bryant, notes on interior colours, Titanic Research and Modeling Association",
+    "link": "https://www.trmaarchive.com/articles/nigelbryant/interior.shtml"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Reception rooms of both ships” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/olympictitanic-1st-class-reception-rooms-identical.16985/"
+   }
+  ],
+  "tex": "tf_rcarp.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/refs2/d_recep3.jpg",
+  "card": "r-thecarpet",
+  "photo_web": "photos/recep_rau.jpg"
+ },
+ {
+  "id": "reception-rug",
+  "kind": "carpet",
+  "name": "Rug at the foot of the stairs",
+  "room": "recep",
+  "where": "On the carpet, in front of the staircase",
+  "what": "White Star’s own picture shows an Eastern rug here, dark in the middle, with paler borders in brownish rose and thin light lines. We laid that picture flat and took the borders and the tones from it. William Rau’s photograph of Olympic shows a plain ribbed runner instead. The small leaves and flowers inside the borders are our own.",
+  "pattern": "G",
+  "colour": "G",
+  "guess": "the leaves and flowers, and the finer colours",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the reception room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_%26_Olympic_1st_Class_Reception_Room.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s reception room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_D_Deck_Reception_Room.jpg"
+   }
+  ],
+  "tex": "tf_rrug.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/d_recepdraw.jpg",
+  "card": "r-therugbythes"
+ },
+ {
+  "id": "reception-cushions",
+  "kind": "cloth",
+  "name": "Green cushions of the cane chairs",
+  "room": "recep",
+  "where": "Loose pads on the seats and backs of the cane chairs in the reception room",
+  "what": "A figured cloth with a scrolling leaf. The leaf is seen in photographs of Olympic, the green in White Star’s own picture. What the cloth was made of is not recorded.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the fibre, the exact shade and the smaller leaves",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the reception room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_%26_Olympic_1st_Class_Reception_Room.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Olympic’s reception room, 1913",
+    "link": "https://commons.wikimedia.org/wiki/File:RMS_Olympic_Reception_Room.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s reception room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_D_Deck_Reception_Room.jpg"
+   }
+  ],
+  "tex": "tf_rcush.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/d_recep2.jpg",
+  "card": "r-chairs"
+ },
+ {
+  "id": "reception-sofas",
+  "kind": "cloth",
+  "name": "Damask of the big sofas",
+  "room": "recep",
+  "where": "The deep sofas of the reception room",
+  "what": "The builders’ journal names “a floral pattern of wool damask” in this room, for the “grandfather chairs”. What covered the sofas is contested: cream with flowers in White Star’s picture, a dark cloth with faint flowers in a photograph of Olympic from 1913, green silk damask in later books. Ours is a green damask with flowers of our own drawing. The terracotta and blue of the loose cushions follow White Star’s picture.",
+  "pattern": "G",
+  "colour": "G",
+  "guess": "the flowers, the green, the depth of the tone, silk or wool",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 71",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the reception room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_%26_Olympic_1st_Class_Reception_Room.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Olympic’s reception room, 1913",
+    "link": "https://commons.wikimedia.org/wiki/File:RMS_Olympic_Reception_Room.jpg"
+   },
+   {
+    "source": "Wikipedia, First-class facilities of the Titanic",
+    "link": "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic"
+   }
+  ],
+  "tex": "tf_rsofa.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/d_recep3.jpg",
+  "card": "r-sofasandloos",
+  "more": [
+   {
+    "tex": "tf_velv_t.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Loose cushion, terracotta"
+   },
+   {
+    "tex": "tf_velv_b.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Loose cushion, blue"
+   }
+  ]
+ },
+ {
+  "id": "reception-tapestry",
+  "kind": "cloth",
+  "name": "The hunting tapestry",
+  "room": "recep",
+  "where": "On the wall that faces the staircase",
+  "what": "French tapestry “adapted from one of a series entitled Chasse de Guise” and “specially woven on the looms at Aubusson”, says the builders’ journal. That is an old name for twelve hunting scenes in the Louvre. A man and a hound in a photograph of Olympic match one of them; the rest of our scene is put together from two of the Louvre’s pictures.",
+  "pattern": "L",
+  "colour": "L",
+  "guess": "that it followed the Louvre’s set, the border, the exact colours",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 71",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line, brochure “Olympic and Titanic”, 1911, p. 7",
+    "link": "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+   },
+   {
+    "source": "Dutch newspaper of April 1912 on the Aubusson tapestries",
+    "link": "https://resolver.kb.nl/resolve?urn=ddd:010649902:mpeg21:a0010"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s reception room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_D_Deck_Reception_Room.jpg"
+   },
+   {
+    "source": "Hunts of Maximilian, September, tapestry in the Louvre",
+    "link": "https://commons.wikimedia.org/wiki/File:Hunt_of_Maximilian,_September,_Louvre.jpg"
+   }
+  ],
+  "tex": "tf_rtap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/d_recep2.jpg",
+  "card": "r-tap",
+  "photo_web": "pics/tapestry.jpg"
+ },
+ {
+  "id": "cane-furniture",
+  "kind": "wood",
+  "name": "Cane furniture from The Hague",
+  "room": "recep",
+  "where": "Chairs and tables of the reception room, the staircase halls, the gymnasium and, stained white, the verandah café",
+  "what": "The cane furniture of both ships came from Van Vliet in The Hague, a Dutch newspaper reported. In the reception room it is straw coloured, as in White Star’s own picture. In the verandah café it was stained white, by Daniel Klistorner’s research, and photographs of Olympic agree.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact shades; the maker of the Café Parisien’s chairs",
+  "evidence": [
+   {
+    "source": "De Nieuwe Courant, The Hague, on Van Vliet’s cane furniture",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000779048:mpeg21:a00003"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the reception room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_%26_Olympic_1st_Class_Reception_Room.jpg"
+   },
+   {
+    "source": "Daniel Klistorner, note on the cane furniture, 2008",
+    "link": "https://web.archive.org/web/20080722061540/http://titanic-theshipmagnificent.com/discus/messages/155/177.html?1213371128"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s reception room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_D_Deck_Reception_Room.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s palm court, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-palm-court.jpg"
+   }
+  ],
+  "tex": "tf_cane_weave.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/refs2/d_recep2.jpg",
+  "card": "r-chairs",
+  "more": [
+   {
+    "tex": "tf_canw_weave.jpg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "Verandah café: the same weave stained white"
+   },
+   {
+    "tex": "cp_cane.png",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.7
+    ],
+    "what": "Café Parisien: pale open cane, maker unknown"
+   },
+   {
+    "tex": "pm_cane.png",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "Deck chairs: cane seat, after chairs picked up from the sea"
+   }
+  ]
+ },
+ {
+  "id": "white-panelling",
+  "kind": "wall",
+  "name": "White Jacobean panelling",
+  "room": "recep",
+  "where": "Walls and pillars of the reception room and the dining saloon",
+  "what": "Low carving in the manner of the early 1600s, painted white instead of the “sombre oak” of that time, as the builders’ journal puts it. On the wreck the paint is gone in places, and the wood under it is mahogany.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact white",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, pp. 69 to 71",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Ken Marschall, notes on the 2001 dives to the wreck, part 4",
+    "link": "https://web.archive.org/web/20100708001156/http://marconigraph.com:80/titanic/cameron/cameron4.html"
+   }
+  ],
+  "tex": "tf_rstrap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/d_recep3.jpg",
+  "card": "r-whitepaintov",
+  "relief": "tf_rstrap_n.jpg"
+ },
+ {
+  "id": "saloon-floor",
+  "kind": "floor",
+  "name": "Blue and red floor of the dining saloon",
+  "room": "saloon",
+  "where": "The whole floor of the first class dining saloon",
+  "what": "Linoleum tiles “of a unique pattern”, says the builders’ journal. The strapwork, the small crosses and the star in each eight pointed frame are traced from a photograph of Olympic, laid flat, with all its repeats averaged. The large panels between carry only a small diamond. Blue, red and yellow ochre are the colours of pieces of Titanic’s own floor seen on the sea bed; how deep the blue was is still argued about.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact blue, and which shape had which colour",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 71",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Ken Marschall, notes on the 2001 dives to the wreck, part 4",
+    "link": "https://web.archive.org/web/20100708001156/http://marconigraph.com:80/titanic/cameron/cameron4.html"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “First class dining saloon” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/first-class-dining-saloon.17230/"
+   },
+   {
+    "source": "titanic-ma.weebly.com, a model maker’s floor patterns",
+    "link": "https://titanic-ma.weebly.com/floor-patterns.html"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the dining saloon, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Period_Illustration_of_Titanic_%26_Olympic_1st_Class_Dining_Room.jpg"
+   }
+  ],
+  "tex": "tf_lino.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/d_dining2.jpg",
+  "card": "s-floor"
+ },
+ {
+  "id": "saloon-leather",
+  "kind": "leather",
+  "name": "Green leather of the saloon chairs",
+  "room": "saloon",
+  "where": "Seats and backs of the oak chairs in the first class dining saloon",
+  "what": "Smooth leather, held by a close row of brass nails. White Star’s own picture shows it green, and two surviving chairs from Olympic wear green leather that is said to be original. Some old colour prints show reddish brown, and a few writers suspect it for Titanic without proof.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact green",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the dining saloon, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Period_Illustration_of_Titanic_%26_Olympic_1st_Class_Dining_Room.jpg"
+   },
+   {
+    "source": "Henry Aldridge & Son, dining saloon chair from Olympic",
+    "link": "https://www.the-saleroom.com/en-gb/auction-catalogues/henry-aldridge-and-son/catalogue-id-srhenry10034/lot-af4404ab-22e5-4372-a7e1-a5e100983884"
+   },
+   {
+    "source": "Luxury Liner Row, dining saloon chair from Olympic",
+    "link": "https://luxurylinerrow.com/product/olympic-dining-room-chair-first-class/"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “First class smoke room furniture” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/first-class-smoke-room-furniture.17268/"
+   }
+  ],
+  "tex": "tf_hide.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/d_dining.jpg",
+  "card": "s-chair",
+  "photo_web": "photos/saloon_underwood.jpg"
+ },
+ {
+  "id": "table-damask",
+  "kind": "cloth",
+  "name": "White damask of the tables",
+  "room": "saloon",
+  "where": "Table cloths and napkins of the first class dining saloon; plainer white cloths in second and third class",
+  "what": "The pattern is woven in, white on white, and shows only where the light catches it. It follows a White Star napkin that still exists, 22 inches square, with small stars and a border of scrolls. Nobody can say in which year that napkin was made.",
+  "pattern": "O",
+  "colour": "O",
+  "guess": "that Titanic’s linen had this very pattern",
+  "evidence": [
+   {
+    "source": "White Star Line napkin, dealer’s page",
+    "link": "https://www.whitestarlines.co.uk/white-star-line-1st-class-linen-napkin-528-p.asp"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class dining saloon, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20499"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s third class dining saloon, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20506"
+   }
+  ],
+  "tex": "tf_damb.jpg",
+  "crop": [
+   0,
+   0.5,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "s-whitedamask",
+  "more": [
+   {
+    "tex": "ds_linen.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Second class dining saloon: plain white linen"
+   },
+   {
+    "tex": "d3_cloth.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Third class dining saloon: white cloths that hang only four inches over the edge"
+   },
+   {
+    "tex": "tf_dam.jpg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "Middle of the cloth with small stars; on the restaurant’s tables too",
+    "relief": "tf_dam_n.jpg"
+   }
+  ],
+  "relief": "tf_damb_n.jpg"
+ },
+ {
+  "id": "first-china",
+  "kind": "china",
+  "name": "China with the “Crown” border",
+  "room": "saloon",
+  "where": "Tables of the first class dining saloon, shelves of the galley",
+  "what": "Fine white bone china with a border in turquoise and brown, a gold line and the White Star flag. Collectors call it “Crown”, and pieces of it have been raised from Titanic’s wreck. A collector’s article gives second class a blue Delft pattern.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the finest lines of the border",
+  "evidence": [
+   {
+    "source": "marconigraph.com, notes on Titanic’s china",
+    "link": "https://web.archive.org/web/20100419192913/http://marconigraph.com:80/titanic/china/mgy_china.html"
+   },
+   {
+    "source": "Beveridge and others, Titanic: The Ship Magnificent, 2007, the authors’ summary of chapter 27",
+    "link": "https://web.archive.org/web/20080720054258/http://titanic-theshipmagnificent.com/synopsis/chapter27-04/"
+   }
+  ],
+  "tex": "tf_plate.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "s-thechina",
+  "more": [
+   {
+    "tex": "ga_delft.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Second class: white plate with the blue Delft pattern",
+    "room": "galley",
+    "card": "ga-china"
+   }
+  ]
+ },
+ {
+  "id": "saloon-glass",
+  "kind": "glass",
+  "name": "Leaded glass of the saloon windows",
+  "room": "saloon",
+  "where": "Inner windows of the dining saloon and the reception room",
+  "what": "Leaded casements with prismatic glass by the Maximum Light Window Glass Company of London. They hid the round ports, and lamps between the two made the bays glow after dark.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the pale tint of the glass",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 106",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the dining saloon, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Period_Illustration_of_Titanic_%26_Olympic_1st_Class_Dining_Room.jpg"
+   }
+  ],
+  "tex": "s_lead1.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/263.jpg",
+  "card": "s-bay"
+ },
+ {
+  "id": "lounge-velvet",
+  "kind": "cloth",
+  "name": "Green velvet of the lounge",
+  "room": "lounge",
+  "where": "Sofas and easy chairs of the first class lounge",
+  "what": "Flowers and scrolls stand up as a soft pile on a smooth, paler ground. The figure is measured on Robert Welch’s photograph of Olympic’s lounge, 25 inches to a repeat; its middle is hidden there and is ours. The green comes from a passenger’s letter, written on board on 11 April 1912. In translation it speaks of “green velvety satin sofas and chairs”, but it does not name the room.",
+  "pattern": "O",
+  "colour": "L",
+  "guess": "the middle of the figure, the exact greens, that the letter means this room",
+  "evidence": [
+   {
+    "source": "Letter of Ramon Artagaveytia, written on board on 11 April 1912",
+    "link": "https://www.barnebys.com/blog/a-letter-sent-from-the-titanic-goes-to-auction"
+   },
+   {
+    "source": "Robert Welch, photograph of Olympic’s lounge, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1stClassLounge.jpg"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “The A Deck lounge colours” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/the-adeck-lounge-colours.17306/"
+   }
+  ],
+  "tex": "tf_lovelv.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/g_lounge_full.jpg",
+  "card": "l-greenvelvet",
+  "photo_web": "photos/lounge_welch.jpg"
+ },
+ {
+  "id": "lounge-pillows",
+  "kind": "cloth",
+  "name": "Big green pillows of the lounge",
+  "room": "lounge",
+  "where": "Two loose cushions on every sofa of the lounge",
+  "what": "A silk with a net of curved ribbons and a small sprig in each space, as in the photograph of Olympic. Elmer Taylor, who survived, remembered large green pillows. The shade and the pale ribbon are ours.",
+  "pattern": "O",
+  "colour": "L",
+  "guess": "the shade of green, the pale ribbon, that it was silk",
+  "evidence": [
+   {
+    "source": "Robert Welch, photograph of Olympic’s lounge, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1stClassLounge.jpg"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “The A Deck lounge colours” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/the-adeck-lounge-colours.17306/"
+   }
+  ],
+  "tex": "tf_locush.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/g_lounge_full.jpg",
+  "card": "l-pillowstosin"
+ },
+ {
+  "id": "lounge-carpet",
+  "kind": "carpet",
+  "name": "Carpet of the lounge",
+  "room": "lounge",
+  "where": "The whole floor of the first class lounge",
+  "what": "An Axminster, “delicately-shaded” in the words of the brochure. The curling stems are traced from the floor in a photograph of Olympic, where they are so quiet that one hardly sees them. Nobody wrote the colours down in 1912. A modern history is quoted as saying that carpet and seats were mainly green and gold; our soft green is a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "the greens",
+  "evidence": [
+   {
+    "source": "White Star Line, brochure “Olympic and Titanic”, 1911, p. 6",
+    "link": "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+   },
+   {
+    "source": "Robert Welch, photograph of Olympic’s lounge, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1stClassLounge.jpg"
+   },
+   {
+    "source": "Beveridge and others, Titanic: The Ship Magnificent, 2007, the authors’ summary of chapter 25",
+    "link": "https://web.archive.org/web/20080721004559/http://titanic-theshipmagnificent.com/synopsis/chapter25-02/"
+   }
+  ],
+  "tex": "tf_locarp.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/g_lounge_full.jpg",
+  "card": "l-thecarpet"
+ },
+ {
+  "id": "lounge-curtains",
+  "kind": "cloth",
+  "name": "Curtains of the lounge bays",
+  "room": "lounge",
+  "where": "Windows of the lounge, tied back",
+  "what": "Light curtains with a sheen like silk hang at the bays in the photograph of Olympic’s lounge. A faint figure can just be made out. Their colour is not recorded; pale gold green is our choice, to go with the velvet.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "the colour, the drawing of the figure, that it was silk",
+  "evidence": [
+   {
+    "source": "Robert Welch, photograph of Olympic’s lounge, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:1stClassLounge.jpg"
+   }
+  ],
+  "tex": "tf_locurt.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/g_lounge_full.jpg",
+  "card": "l-silkcurtains"
+ },
+ {
+  "id": "lounge-oak",
+  "kind": "wood",
+  "name": "Carved oak of the lounge",
+  "room": "lounge",
+  "where": "Walls of the first class lounge",
+  "what": "Oak panelling in the style of Louis XV, with details taken from Versailles. The builders’ journal describes it for both ships. A carved piece from Titanic in the museum at Halifax is natural light oak, and we follow that.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact tone",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 77",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "rmsolympic.org, the lounge, with Olympic’s sale list of 1935",
+    "link": "https://web.archive.org/web/20131031020126/http://rmsolympic.org/lounge.html"
+   }
+  ],
+  "tex": "r_oak.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/g_lounge_full.jpg",
+  "card": "l-oak"
+ },
+ {
+  "id": "reading-carpet",
+  "kind": "carpet",
+  "name": "Rose carpet of the reading room",
+  "room": "reading",
+  "where": "The whole floor of the reading and writing room",
+  "what": "A plain carpet with a deep pile, laid from wall to wall: the photographs of Olympic show no pattern at all. White Star’s own print has it in a soft, greyish pink. A model maker quotes the standard modern book as calling it old rose.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact rose and the kind of weave",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the reading and writing room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Illustration_of_Titanic_and_Olympic_1st_Class_R_%26_W_Room.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s reading room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-reading-room.jpg"
+   },
+   {
+    "source": "titanic-ma.weebly.com, a model maker’s floor patterns",
+    "link": "https://titanic-ma.weebly.com/floor-patterns.html"
+   }
+  ],
+  "tex": "rd_carpet.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs/rd_whitestar_art.jpg",
+  "card": "rd-carpet",
+  "photo_web": "photos/reading_rau.jpg"
+ },
+ {
+  "id": "reading-curtains",
+  "kind": "cloth",
+  "name": "Rose curtains of the reading room",
+  "room": "reading",
+  "where": "The great bow window and the other windows of the reading and writing room",
+  "what": "Rose pink is the colour in White Star’s own print. The cloth is plain except for two woven bands of lighter ornament, redrawn from Robert Welch’s photograph of Olympic. Later writers call it silk, but we know no record of 1912 that names the fibre.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the finer lines of the band, its paler tint, the fibre",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the reading and writing room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Illustration_of_Titanic_and_Olympic_1st_Class_R_%26_W_Room.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s reading room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-reading-room.jpg"
+   },
+   {
+    "source": "Wikipedia, First-class facilities of the Titanic",
+    "link": "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic"
+   }
+  ],
+  "tex": "rd_curt.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   0.25
+  ],
+  "photo": "research/refs/rd_welch1911.jpg",
+  "card": "rd-curtains"
+ },
+ {
+  "id": "reading-sofas",
+  "kind": "cloth",
+  "name": "Flowered cloth and velvet of the easy chairs",
+  "room": "reading",
+  "where": "Sofas and easy chairs of the reading and writing room",
+  "what": "A straw coloured cloth with garlands of roses, tied sprigs and a quiver of flowers, edged with blue-green velvet. The drawing comes from photographs of Olympic, nearly 22 inches wide to a repeat, the two main colours from White Star’s own print. The colours of the flowers are not recorded.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the pinks, blues and greens of the flowers",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the reading and writing room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Illustration_of_Titanic_and_Olympic_1st_Class_R_%26_W_Room.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s reading room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-reading-room.jpg"
+   }
+  ],
+  "tex": "rd_floral.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs/rd_rau_loc.jpg",
+  "card": "rd-easy",
+  "more": [
+   {
+    "tex": "rd_velvet.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Velvet of the borders and rolls"
+   }
+  ]
+ },
+ {
+  "id": "reading-oval",
+  "kind": "cloth",
+  "name": "Laurel cloth of the oval chairs",
+  "room": "reading",
+  "where": "The light chairs with oval backs at the writing tables",
+  "what": "Sprays of laurel cross in a trellis and are tied with bows: that is measured on photographs of Olympic. The cloth is light in the pictures, so we chose ivory with green gold. Later writers speak of yellow and burgundy in this room and do not say which chairs they mean.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "both colours",
+  "evidence": [
+   {
+    "source": "William H. Rau, photograph of Olympic’s reading room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-reading-room.jpg"
+   },
+   {
+    "source": "Wikipedia, First-class facilities of the Titanic",
+    "link": "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic"
+   }
+  ],
+  "tex": "rd_laurel.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs/rd_rau_loc.jpg",
+  "card": "rd-oval"
+ },
+ {
+  "id": "reading-rugs",
+  "kind": "carpet",
+  "name": "Rugs on the rose carpet",
+  "room": "reading",
+  "where": "Before the fire and across the opening of the recess",
+  "what": "The photographs of Olympic show two rugs with a close field of small sprigs, a broad border and knotted ends. They look Persian or made in that style. The layout is theirs; the flowers are drawn afresh, and dull red, navy and ivory are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour and the drawing of the flowers",
+  "evidence": [
+   {
+    "source": "William H. Rau, photograph of Olympic’s reading room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-reading-room.jpg"
+   }
+  ],
+  "tex": "rd_rug.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs/rd_rau_loc.jpg",
+  "card": "rd-rugs"
+ },
+ {
+  "id": "reading-tablecloths",
+  "kind": "cloth",
+  "name": "Table cloths with a lace edge",
+  "room": "reading",
+  "where": "The small tables of the reading and writing room",
+  "what": "A cloth woven with daisies inside pointed shapes, a dark ribbon with small loops round the edge and a scalloped lace border below. It is copied from photographs of Olympic as closely as they allow. Ivory, fawn and wine red are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour",
+  "evidence": [
+   {
+    "source": "William H. Rau, photograph of Olympic’s reading room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-reading-room.jpg"
+   }
+  ],
+  "tex": "rd_cloth.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/refs/rd_rau_loc.jpg",
+  "card": "rd-cloth",
+  "more": [
+   {
+    "tex": "rd_lace.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Edge: dark ribbon and lace"
+   }
+  ]
+ },
+ {
+  "id": "smoking-leather",
+  "kind": "leather",
+  "name": "Pressed green leather of the smoking room",
+  "room": "smoking",
+  "where": "Tub chairs and settees of the first class smoking room",
+  "what": "“Embossed leather of a delicate green”, says White Star’s brochure for both ships: leather with a small pattern pressed into it, held by brass nails. The pattern is traced from William Rau’s photograph of Olympic, a foot wide to a repeat: dark leaves and stems with light edges on a close, curling ground. Some writers imagine burgundy on Titanic and say themselves that they have no proof.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact green, and how deep the pattern was",
+  "evidence": [
+   {
+    "source": "White Star Line, brochure “Olympic and Titanic”, 1911, p. 11",
+    "link": "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the smoking room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Period_Drawing_of_1st_Class_Smoking_Room_aboard_Olympic.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s smoking room, 1911, Library of Congress",
+    "link": "https://hdl.loc.gov/loc.pnp/ds.10964"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “First class smoke room furniture” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/first-class-smoke-room-furniture.17268/"
+   }
+  ],
+  "tex": "sm_leather.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/272_full.jpg",
+  "card": "sm-leather",
+  "photo_web": "photos/smoking_rau.jpg",
+  "relief": "sm_leather_n.jpg"
+ },
+ {
+  "id": "smoking-floor",
+  "kind": "floor",
+  "name": "Red and blue floor of the smoking room",
+  "room": "smoking",
+  "where": "The whole floor of the first class smoking room",
+  "what": "Linoleum tiles: a four petalled star inside a square, turned to stand on its corner, with red and blue changing places from one to the next. The pattern is averaged from a photograph of Olympic, the colours are those of pieces seen in Titanic’s wreck. Olympic’s were grey green and brown, and two of those tiles survive.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact red and blue",
+  "evidence": [
+   {
+    "source": "Ken Marschall, notes on the 2001 dives to the wreck, part 4",
+    "link": "https://web.archive.org/web/20100708001156/http://marconigraph.com:80/titanic/cameron/cameron4.html"
+   },
+   {
+    "source": "Ken Marschall, notes on the 2001 dives to the wreck, part 2",
+    "link": "https://web.archive.org/web/20100617011217/http://marconigraph.com:80/titanic/cameron/cameron2.html"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Smoking room tile colours” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/smoking-room-tile-colours.17870/"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s smoking room, 1911, Library of Congress",
+    "link": "https://hdl.loc.gov/loc.pnp/ds.10964"
+   },
+   {
+    "source": "Smoking room tile from Olympic, dealer’s page",
+    "link": "https://www.whitestarlines.co.uk/rms-olympictitanic-smoking-room-floor-tile-507-p.asp"
+   },
+   {
+    "source": "Plymouth Auction Rooms, smoking room tile from Olympic",
+    "link": "https://plymouthauctions.co.uk/step-back-in-time-titanic-floor-tile-at-auction"
+   }
+  ],
+  "tex": "sm_floor.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/272_full.jpg",
+  "card": "sm-floor",
+  "photo_web": "photos/smoking_h1548.jpg"
+ },
+ {
+  "id": "smoking-mahogany",
+  "kind": "wood",
+  "name": "Mahogany inlaid with mother-of-pearl",
+  "room": "smoking",
+  "where": "Walls of the first class smoking room",
+  "what": "Walls of the finest mahogany in the early Georgian style, where the carving “has been largely replaced by inlaid work in mother-of-pearl”: so the builders’ journal describes the room for both ships. The scrolls are traced from photographs of Olympic, whose panels partly survive.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the grain and the exact red of the wood",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 77",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line, brochure “Olympic and Titanic”, 1911, p. 11",
+    "link": "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s smoking room, 1911, Library of Congress",
+    "link": "https://hdl.loc.gov/loc.pnp/ds.10964"
+   },
+   {
+    "source": "rmsolympic.org, the smoking room, with Olympic’s sale list of 1935",
+    "link": "https://web.archive.org/web/20111103165044/http://www.rmsolympic.org/smoke.html"
+   }
+  ],
+  "tex": "sm_mahog.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/273_full.jpg",
+  "card": "sm-pearl",
+  "more": [
+   {
+    "tex": "sm_mop.jpg",
+    "crop": [
+     0,
+     0.04,
+     0.21,
+     0.74
+    ],
+    "what": "Scrolls of mother-of-pearl"
+   }
+  ]
+ },
+ {
+  "id": "smoking-glass",
+  "kind": "glass",
+  "name": "Painted windows of the smoking room",
+  "room": "smoking",
+  "where": "Round the inner casing of the first class smoking room",
+  "what": "Painted glass set in lead. A casing stands behind it, so it was lit by lamps. A ship, a sculptor and a lyre player are traced from photographs of Olympic; the other six pictures and every colour are ours.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "six of the nine pictures and every colour",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 77",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s smoking room, 1911, Library of Congress",
+    "link": "https://hdl.loc.gov/loc.pnp/ds.10964"
+   },
+   {
+    "source": "Robert Welch, photograph of Olympic’s smoking room, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:SmokeRoom.jpg"
+   }
+  ],
+  "tex": "sm_glassA.jpg",
+  "crop": [
+   0,
+   0,
+   0.665,
+   0.66
+  ],
+  "photo": "research/pages/273_full.jpg",
+  "card": "sm-window",
+  "more": [
+   {
+    "tex": "sm_glassB.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.47
+    ],
+    "what": "More of the painted windows"
+   }
+  ]
+ },
+ {
+  "id": "palm-trellis",
+  "kind": "wall",
+  "name": "Green trellis of the verandah café",
+  "room": "palm",
+  "where": "Walls and arches of both verandah cafés, called palm courts",
+  "what": "Garden lattice in the style of Louis XVI. The builders’ journal writes of climbing plants “trained up the green trellis-work panels”, and White Star’s own picture shows green laths on a cream wall.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact green and cream",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 81",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line, brochure “Olympic and Titanic”, 1911, p. 12",
+    "link": "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the verandah café, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Advertisement_Iillustration_of_Olympic_%26_Titanic_Verandah_Cafe.jpg"
+   }
+  ],
+  "tex": "tf_ptrel.jpg",
+  "crop": [
+   0,
+   0,
+   0.6667,
+   0.6667
+  ],
+  "photo": "research/pages/274.jpg",
+  "card": "pl-trellis",
+  "photo_web": "photos/palm_press.jpg",
+  "more": [
+   {
+    "tex": "pp_diag.jpg",
+    "crop": [
+     0,
+     0,
+     0.3333,
+     0.3333
+    ],
+    "what": "Slanting lattice of the arches"
+   },
+   {
+    "tex": "pp_pleat.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Pleated cloth in the small door to the bar, a guess"
+   }
+  ]
+ },
+ {
+  "id": "palm-cushions",
+  "kind": "leather",
+  "name": "Red-brown cushions of the verandah café",
+  "room": "palm",
+  "where": "Loose cushions in every cane chair and settee of the verandah cafés",
+  "what": "Thick, dark cushions with a cord along the edge. White Star’s own picture paints them red-brown, like leather, and the photographs look like leather too. No paper names the material.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "that it was leather; the exact brown",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the verandah café, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Advertisement_Iillustration_of_Olympic_%26_Titanic_Verandah_Cafe.jpg"
+   },
+   {
+    "source": "Press photograph of a verandah café, 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806844.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s palm court, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-palm-court.jpg"
+   }
+  ],
+  "tex": "tf_pleath.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/g_palm.jpg",
+  "card": "pl-cushion",
+  "photo_web": "photos/palmp_rau.jpg"
+ },
+ {
+  "id": "palm-floor",
+  "kind": "floor",
+  "name": "Dark and light floor of the verandah café",
+  "room": "palm",
+  "where": "The floors of both verandah cafés",
+  "what": "Tiles of fifteen inches, laid on the slant and measured on a photograph of Olympic. A visitor from Cunard noted rubber cork linoleum there in 1911. White Star’s own picture shows charcoal and warm grey; later writers say orange and white, or brown and beige.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "both tones; the sources disagree",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of the verandah café, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Advertisement_Iillustration_of_Olympic_%26_Titanic_Verandah_Cafe.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s palm court, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-palm-court.jpg"
+   },
+   {
+    "source": "Report of a Cunard observer on Olympic, 1911, quoted on the Encyclopedia Titanica forum (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/decor-of-passageways.17039/"
+   },
+   {
+    "source": "Nigel Bryant, notes on interior colours, Titanic Research and Modeling Association",
+    "link": "https://www.trmaarchive.com/articles/nigelbryant/interior.shtml"
+   },
+   {
+    "source": "Wikipedia, First-class facilities of the Titanic",
+    "link": "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic"
+   }
+  ],
+  "tex": "tf_pfloor.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/g_palm.jpg",
+  "card": "pl-tiles"
+ },
+ {
+  "id": "restaurant-carpet",
+  "kind": "carpet",
+  "name": "Rose du Barri carpet of the restaurant",
+  "room": "restaurant",
+  "where": "The whole floor of the à la carte restaurant",
+  "what": "An Axminster in old rose “of the shade known as Rose du Barri”, with a “non-obtrusive design”, says the builders’ journal. Garlands of small leaves cross like a loose trellis, traced from the floor in a photograph of Olympic. Ours is a little paler than White Star’s own picture, because walnut walls and lamplight redden it.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the two tones of rose and the finer leaves",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 72",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line, brochure “Olympic and Titanic”, 1911, p. 9",
+    "link": "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the restaurant, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Illustration_of_Titanic_1st_Class_Restaurant.jpg"
+   },
+   {
+    "source": "Photograph of Olympic’s restaurant, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic%27s_First_Class_Restaurant.jpg"
+   }
+  ],
+  "tex": "ra_carp.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/268_full.jpg",
+  "card": "ra-carpet",
+  "photo_web": "pics/rafloor.jpg"
+ },
+ {
+  "id": "restaurant-tapestry",
+  "kind": "cloth",
+  "name": "Aubusson tapestry of the restaurant chairs",
+  "room": "restaurant",
+  "where": "Seats and backs of the walnut chairs in the restaurant",
+  "what": "“Aubusson tapestry in quiet tones, representing a treillage of roses”, says the builders’ journal. The sprays are traced from one chair back in a photograph of Olympic, the pale straw ground is that of White Star’s own picture. Restaurant chairs that are sold today wear newer covers.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the colours of the roses and leaves, and the trellis between the sprays",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 72",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the restaurant, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Illustration_of_Titanic_1st_Class_Restaurant.jpg"
+   },
+   {
+    "source": "Photograph of Olympic’s restaurant, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic%27s_First_Class_Restaurant.jpg"
+   },
+   {
+    "source": "Restaurant chair from Olympic, covered again, dealer’s page",
+    "link": "https://www.whitestarlines.co.uk/original-rms-olympic-a-la-carte-restaurant-dining-chair-473-p.asp"
+   }
+  ],
+  "tex": "ra_tap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/268_full.jpg",
+  "card": "ra-chair",
+  "photo_web": "pics/rachair.jpg"
+ },
+ {
+  "id": "restaurant-curtains",
+  "kind": "cloth",
+  "name": "Fawn silk of the restaurant curtains",
+  "room": "restaurant",
+  "where": "Windows of the restaurant, towards the sea and towards the Café Parisien",
+  "what": "“Plain fawn silk curtains having flowered borders and richly embroidered pelmets”: the builders’ journal leaves little open. Which flowers they were it does not say, so those of our border are a guess. The net behind the glass is seen in a photograph of the Café Parisien.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the flowers of the border and their colours",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 72",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line, brochure “Olympic and Titanic”, 1911, p. 9",
+    "link": "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the restaurant, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Illustration_of_Titanic_1st_Class_Restaurant.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s Café Parisien, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_Cafe_Parisien_Completed.jpg"
+   }
+  ],
+  "tex": "ra_silk.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   1
+  ],
+  "photo": "research/pages/268_full.jpg",
+  "card": "ra-window",
+  "more": [
+   {
+    "tex": "cp_net.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Net with sprigs and a scalloped hem, seen from the café"
+   },
+   {
+    "tex": "ra_app.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Embroidery of the pelmets, our own drawing"
+   }
+  ]
+ },
+ {
+  "id": "table-lamp-shades",
+  "kind": "cloth",
+  "name": "Shades of the table lamps",
+  "room": "restaurant",
+  "where": "Table lamps of the restaurant, and of the dining saloon",
+  "what": "“Crystal standard lamps with rose-coloured shades” stood on every table of the restaurant, says the builders’ journal. In the dining saloon White Star’s own picture shows small crimson ones. Pleated silk is our choice for both.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "that the shades were silk, and the number of pleats",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 72",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the restaurant, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Illustration_of_Titanic_1st_Class_Restaurant.jpg"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the dining saloon, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Period_Illustration_of_Titanic_%26_Olympic_1st_Class_Dining_Room.jpg"
+   }
+  ],
+  "tex": "ra_shade.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/268_full.jpg",
+  "card": "ra-table",
+  "more": [
+   {
+    "tex": "tf_shade.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Dining saloon: crimson"
+   },
+   {
+    "tex": "p1_pleat_em.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Decorated cabins: pleated shades in red, a guess"
+   },
+   {
+    "tex": "p2_pleat_b.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Decorated cabins: in blue, a guess"
+   },
+   {
+    "tex": "p2_pleat_g.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Decorated cabins: in green, a guess"
+   },
+   {
+    "tex": "p2_pleat_r.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Decorated cabins: in rose, a guess"
+   },
+   {
+    "tex": "p1_pleat.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Decorated cabins: pleated shades in pale rose, a guess"
+   },
+   {
+    "tex": "p1_pleatw.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Decorated cabins: in white, a guess"
+   },
+   {
+    "tex": "p1_shade.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-60: plain silk in six curved panels, the colour a guess"
+   },
+   {
+    "tex": "p1_shadew.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-58: white silk with a festoon"
+   },
+   {
+    "tex": "p1_do_shade.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-57: silk with braid and a gathered frill, the colour a guess"
+   },
+   {
+    "tex": "p1_ds_shade.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-63: three smooth skirts of silk, the colour a guess"
+   }
+  ]
+ },
+ {
+  "id": "restaurant-china",
+  "kind": "china",
+  "name": "The restaurant’s own china",
+  "room": "restaurant",
+  "where": "Tables of the à la carte restaurant",
+  "what": "Royal Crown Derby made this pattern, no. 575573, for the restaurants alone, and Titanic’s set was to be delivered by 1 March 1912. White bone china with gold lines, festoons of green laurel, fourteen small wreaths and the letters OSNC, for the Oceanic Steam Navigation Company. Pieces have been raised from the wreck.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "",
+  "evidence": [
+   {
+    "source": "marconigraph.com, notes on Titanic’s china",
+    "link": "https://web.archive.org/web/20100419192913/http://marconigraph.com:80/titanic/china/mgy_china.html"
+   },
+   {
+    "source": "SuperyachtNews, on the new edition of Royal Crown Derby’s restaurant pattern",
+    "link": "https://www.superyachtnews.com/fleet/titanic-china"
+   }
+  ],
+  "tex": "ra_plate.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "ra-china"
+ },
+ {
+  "id": "restaurant-walnut",
+  "kind": "wood",
+  "name": "French walnut of the restaurant",
+  "room": "restaurant",
+  "where": "Walls, pillars and chairs of the restaurant",
+  "what": "“Beautifully marked French walnut of a delicate light fawn brown colour”, from floor to ceiling, with carved and gilded mouldings: so the builders’ journal. Panels from Olympic’s restaurant survive. Another article in the same journal says Austrian oak, which looks like a slip.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the run of the grain",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, pp. 72 and 137",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "rmsolympic.org, the restaurant, with Olympic’s sale list of 1935",
+    "link": "https://web.archive.org/web/20120411094123/http://www.rmsolympic.org/rest.html"
+   }
+  ],
+  "tex": "ra_wal.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/268_full.jpg",
+  "card": "ra-wood"
+ },
+ {
+  "id": "restaurant-marble",
+  "kind": "wall",
+  "name": "Peach blossom marble, and other stones",
+  "room": "restaurant",
+  "where": "Top of the buffet in the restaurant; mantels and washstands of first class",
+  "what": "The builders’ journal names the marble of the restaurant’s buffet: fleur de pêche, a pale stone clouded with violet and rose. The red mantel of the reading room is in White Star’s own picture, the grey one of the lounge in Olympic’s sale list. A modern history names white veined marble and dark St Anne’s for washstands. How the veins run is ours in all of them.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the run of the veins",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 72",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line’s own colour picture of the reading and writing room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Illustration_of_Titanic_and_Olympic_1st_Class_R_%26_W_Room.jpg"
+   },
+   {
+    "source": "rmsolympic.org, the lounge, with Olympic’s sale list of 1935",
+    "link": "https://web.archive.org/web/20131031020126/http://rmsolympic.org/lounge.html"
+   },
+   {
+    "source": "Beveridge and others, Titanic: The Ship Magnificent, 2007, the authors’ summary of chapter 26",
+    "link": "https://web.archive.org/web/20080721191407/http://titanic-theshipmagnificent.com/synopsis/chapter26-03/"
+   }
+  ],
+  "tex": "ra_marb.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "ra-buffet",
+  "more": [
+   {
+    "tex": "rd_marble.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Reading room: red marble of the fireplace"
+   },
+   {
+    "tex": "tf_lomarb.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Lounge: grey marble of the fireplace"
+   },
+   {
+    "tex": "ff_anne.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Washstands: dark St Anne’s"
+   },
+   {
+    "tex": "c_marble.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Washstands: white with grey veins"
+   },
+   {
+    "tex": "p2_brec.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.5
+    ],
+    "what": "B-51: pebbled marble beside the grate, seen in a photograph of Titanic’s own room; its colours are a guess"
+   }
+  ]
+ },
+ {
+  "id": "restrecep-rugs",
+  "kind": "carpet",
+  "name": "Rugs of the restaurant’s reception room",
+  "room": "restrecep",
+  "where": "On the tiles on both sides of the aft staircase, B Deck",
+  "what": "Cut pile in an Eastern manner: large flower heads and saw edged leaves on a dark ground, with a light border. All of it is drawn after a finished drawing of Titanic’s own room, photographed in March 1912. The drawing has no colours, so wine red, sage and fawn are our choice.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "every colour",
+  "evidence": [
+   {
+    "source": "Finished drawing of Titanic’s restaurant reception room, photographed in March 1912, National Maritime Museum",
+    "link": "https://commons.wikimedia.org/wiki/File:First_Class_Restaurant_Reception_Room_on_the_%27Titanic%27_(1912)_RMG_G10671.tiff"
+   },
+   {
+    "source": "Wikipedia, First-class facilities of the Titanic",
+    "link": "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic"
+   }
+  ],
+  "tex": "rr_rug.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "rr-rug",
+  "more": [
+   {
+    "tex": "rr_rugb.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.5
+    ],
+    "what": "The border"
+   }
+  ],
+  "photo_web": "pics/rrrug.jpg"
+ },
+ {
+  "id": "restrecep-silk",
+  "kind": "cloth",
+  "name": "Carmine silk with applied embroidery",
+  "room": "restrecep",
+  "where": "Seat pads of the cane sofas and armchairs in the restaurant’s reception room",
+  "what": "Silk with fine cross ribs in carmine, a deep, slightly bluish red. A description of 1912 says that the settees and easy chairs here were covered in silk of that colour with embroidery applied to it. The dark line with its scrolls and the tuft of leaves are in the drawing photographed in March 1912.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact carmine and the ribs",
+  "evidence": [
+   {
+    "source": "The White Star liner Titanic, a description of 1912 (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/white-star-liner-titanic-46326-tons-largest-vessel-world.html"
+   },
+   {
+    "source": "Finished drawing of Titanic’s restaurant reception room, photographed in March 1912, National Maritime Museum",
+    "link": "https://commons.wikimedia.org/wiki/File:First_Class_Restaurant_Reception_Room_on_the_%27Titanic%27_(1912)_RMG_G10671.tiff"
+   }
+  ],
+  "tex": "rr_cush.jpg",
+  "crop": [
+   0.05,
+   0.05,
+   0.95,
+   0.43
+  ],
+  "photo": "",
+  "card": "rr-silk",
+  "photo_web": "pics/rrseat.jpg"
+ },
+ {
+  "id": "cafe-runner",
+  "kind": "carpet",
+  "name": "Runner of the Café Parisien",
+  "room": "cafe",
+  "where": "Down the middle of the Café Parisien, on bare deck planks",
+  "what": "One long strip, a little over four feet wide, with fine ribs and a smooth border: so it lies in the photograph of Titanic’s own café. Whether it was carpet or matting cannot be seen. Nobody recorded the colour. Some modern accounts say red without a source; ours is moss green.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "the colour and the material",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s Café Parisien, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_Cafe_Parisien_Completed.jpg"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Café Parisien” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/cafe-parisien.3531/"
+   }
+  ],
+  "tex": "cp_run.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "cp-floor",
+  "photo_web": "photos/cafe_h1733.jpg"
+ },
+ {
+  "id": "cafe-cushions",
+  "kind": "cloth",
+  "name": "Cushions of the Café Parisien",
+  "room": "cafe",
+  "where": "Loose pads on the cane chairs of the Café Parisien",
+  "what": "Thick pads in a plain cloth with a corded edge, seen in a photograph of Titanic’s own café. They come out almost black there, and in a photograph of that time dark green and dark red look the same. We chose a green cotton.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "the colour and the fibre",
+  "evidence": [
+   {
+    "source": "Photograph of Titanic’s finished Café Parisien, 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_cafe_parisien.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s Café Parisien, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_Cafe_Parisien_Completed.jpg"
+   }
+  ],
+  "tex": "cp_cush.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "cp-cushions",
+  "photo_web": "photos/cafe_iln.jpg"
+ },
+ {
+  "id": "cafe-tables",
+  "kind": "wood",
+  "name": "Pale wood of the café tables",
+  "room": "cafe",
+  "where": "Round and square tables of the Café Parisien",
+  "what": "Smooth, pale wood and not cane: in the photographs of Titanic’s own café one sees the finger joints at the corners and the round, reeded legs. The top let into the rim is darker and shines. Which wood it was, and the grey green of the top, are a guess.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "the kind of wood; material and colour of the darker top",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s Café Parisien, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_Cafe_Parisien_Completed.jpg"
+   },
+   {
+    "source": "Photograph of Titanic’s finished Café Parisien, 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_cafe_parisien.jpg"
+   }
+  ],
+  "tex": "cp_oak.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "cp-tables",
+  "photo_web": "photos/cafe_iln.jpg"
+ },
+ {
+  "id": "cafe-trellis",
+  "kind": "wall",
+  "name": "Trellis of the Café Parisien",
+  "room": "cafe",
+  "where": "Walls and frieze of the Café Parisien",
+  "what": "A text of 1912 calls it French trellis-work: thin battens with hoops and crossed strips, and above them a frieze of overlapping rings. The forms are drawn after the photographs of Titanic’s own café. White on pale grey green is a guess, because no text names a colour.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "both colours",
+  "evidence": [
+   {
+    "source": "cafeparisien.com, quoting a text of 1912",
+    "link": "https://cafeparisien.com/history.php"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s Café Parisien, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_Class_Cafe_Parisien_Completed.jpg"
+   },
+   {
+    "source": "Photograph of Titanic’s finished Café Parisien, 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_cafe_parisien.jpg"
+   }
+  ],
+  "tex": "cp_friz.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "cp-trellis",
+  "photo_web": "photos/cafe_h1733.jpg"
+ },
+ {
+  "id": "gym-floor",
+  "kind": "floor",
+  "name": "Floor of the gymnasium",
+  "room": "gym",
+  "where": "The whole floor of the gymnasium on the Boat Deck",
+  "what": "Pale tiles a foot square, their corners cut off for small dark diamonds. The pattern is in the photograph of Titanic’s own gymnasium, the size is measured on Olympic’s. A visitor from Cunard noted rubber cork linoleum there in 1911. No colour is recorded.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "both shades",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s gymnasium, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_first_class_gymnasium.jpg"
+   },
+   {
+    "source": "William H. Rau, photograph of Olympic’s gymnasium, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-gymnasium.jpg"
+   },
+   {
+    "source": "Report of a Cunard observer on Olympic, 1911, quoted on the Encyclopedia Titanica forum (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/decor-of-passageways.17039/"
+   }
+  ],
+  "tex": "tf_gfloor.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/refs2/g_gym_full.jpg",
+  "card": "g-thetiledfloo",
+  "photo_web": "photos/gym_titanic.jpg"
+ },
+ {
+  "id": "gym-seats",
+  "kind": "cloth",
+  "name": "Chair pads and leather of the gymnasium",
+  "room": "gym",
+  "where": "Cane chairs by the windows; saddles and seats of the machines",
+  "what": "Olympic’s gymnasium had cane chairs with a patterned pad, but in the photograph it is little more than a shimmer. So the drawing and the colours of ours are made up. The nailed leather of the machines is seen in the photograph of Titanic’s own room; its brown is a guess.",
+  "pattern": "G",
+  "colour": "G",
+  "guess": "the figure and the colours of the pad, the brown of the leather",
+  "evidence": [
+   {
+    "source": "William H. Rau, photograph of Olympic’s gymnasium, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-gymnasium.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s gymnasium, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_first_class_gymnasium.jpg"
+   }
+  ],
+  "tex": "tf_gcush.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/g_gym_full.jpg",
+  "card": "g-canechairs",
+  "more": [
+   {
+    "tex": "tf_gleath.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Leather of the machines",
+    "room": "gym",
+    "card": "g-leatherandbr"
+   }
+  ],
+  "photo_web": "photos/gym_rau.jpg"
+ },
+ {
+  "id": "steamer-rug",
+  "kind": "cloth",
+  "name": "White Star steamer rug",
+  "room": "prom",
+  "where": "On the deck chairs of the promenades, for hire",
+  "what": "Thick wool, about 59 inches square, woven double so that its two faces differ: a small dark green check with salmon and tan bands, and navy with rust and cream. It follows a rug that was sold as having been used in one of Titanic’s lifeboats. That story comes with the rug, and nobody can test it.",
+  "pattern": "O",
+  "colour": "O",
+  "guess": "that the rug is from Titanic, as its seller says",
+  "evidence": [
+   {
+    "source": "Henry Aldridge & Son, steamer rug from a Titanic lifeboat",
+    "link": "https://www.the-saleroom.com/en-gb/auction-catalogues/henryaldridgeandsonltd/catalogue-id-henry-10046/lot-20c52299-7387-4e5d-b252-b09900b1e55f"
+   }
+  ],
+  "tex": "pm_rug.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "pr-rug",
+  "more": [
+   {
+    "tex": "pm_rugb.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "The other face"
+   }
+  ]
+ },
+ {
+  "id": "deck-planks",
+  "kind": "wood",
+  "name": "Planks of the decks",
+  "room": "prom",
+  "where": "Promenades and open decks; the floor of the holds",
+  "what": "Narrow pine planks laid fore and aft over the steel, scrubbed until they were pale, with dark seams of tarred fibre and pitch. Modern plank studies give a width of five inches, and we measured a little more on a photograph taken aboard. Teak edges the deck.",
+  "pattern": "L",
+  "colour": "L",
+  "guess": "the exact width and shade",
+  "evidence": [
+   {
+    "source": "Titanic Research and Modeling Association, notes on paint and planks",
+    "link": "https://trmaarchive.com/paint"
+   }
+  ],
+  "tex": "d_plank.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "pr-deck",
+  "more": [
+   {
+    "tex": "ho_ceil.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Holds: the wooden floor that sailors call the ceiling",
+    "room": "holds",
+    "card": "ho-ceiling"
+   }
+  ]
+ },
+ {
+  "id": "squash-floor",
+  "kind": "floor",
+  "name": "Floor of the squash court",
+  "room": "squash",
+  "where": "The squash racquet court on G Deck; the same stuff in the third class open space",
+  "what": "No boards but Litosilo, a composition laid wet over the steel, smoothed with a trowel and left to harden. A modern book names it for this court, the builders’ journal for the decks in general. The photograph of Olympic’s court shows it dark and a little cloudy; red-brown is a guess.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "the red-brown; for the open space experts disagree on the floor itself",
+  "evidence": [
+   {
+    "source": "Beveridge and others, Titanic: The Ship Magnificent, 2007, the authors’ summary of chapter 36",
+    "link": "https://web.archive.org/web/20080721004527/http://titanic-theshipmagnificent.com/synopsis/chapter36-12/"
+   },
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 22",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Photograph of Olympic’s squash court",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic_Squash_Court.png"
+   }
+  ],
+  "tex": "sq_lito.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "sq-floor",
+  "more": [
+   {
+    "tex": "g3_comp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Third class open space, D Deck",
+    "room": "open3",
+    "card": "floor"
+   }
+  ]
+ },
+ {
+  "id": "cooling-tiles",
+  "kind": "tile",
+  "name": "Pilkington’s tiles of the cooling room",
+  "room": "baths",
+  "where": "Walls of the cooling room of the Turkish baths, F Deck",
+  "what": "Glazed tiles by Pilkington’s of Clifton Junction, designed by John Chambers after Iznik work of the sixteenth century. Turquoise and cobalt leaves on white are redrawn from tiles that survive. “Blue and green”, says the builders’ journal; its green is the turquoise.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "small details of the border",
+  "evidence": [
+   {
+    "source": "Woolley & Wallis, 2015, lot 187, Pilkington tiles",
+    "link": "https://www.woolleyandwallis.co.uk/departments/20th-century-design/da211015/view-lot/187"
+   },
+   {
+    "source": "Peter Scott Gallery, Lancaster, Pilkington tiles",
+    "link": "https://museumdata.uk/objects/700a7984-a4cf-34a3-aedf-36e5258fd269"
+   },
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 84",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "tb_tile.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/p_cool.jpg",
+  "card": "b-tiles",
+  "more": [
+   {
+    "tex": "tb_band.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Border with rosettes"
+   }
+  ],
+  "photo_web": "photos/cooling_titanic.jpg"
+ },
+ {
+  "id": "cooling-floor",
+  "kind": "floor",
+  "name": "Blue and white floor of the cooling room",
+  "room": "baths",
+  "where": "Floor of the cooling room; beside it the floor of the hot room",
+  "what": "Nine inch tiles set cornerwise, light and dark by turns. The joints can be seen in the photograph captioned as Titanic’s cooling room, once its floor is laid flat by calculation. The figure in each tile is blurred there. Averaged over some 28 tiles, it agrees best with the one in White Star’s own colour picture of Olympic’s room: four round lobes with a small star between them. Ours is drawn so, on the joints of the photograph. The blue is from that picture; no paper of 1912 gives a colour.",
+  "pattern": "L",
+  "colour": "O",
+  "guess": "the exact shades; the figure inside the tiles rests on a blurred picture; the hot room floor altogether",
+  "evidence": [
+   {
+    "source": "White Star Line’s own colour picture of Olympic’s cooling room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Cool_Room_of_the_Turkish_Baths,_RMS_Olympic.jpg"
+   },
+   {
+    "source": "Photograph of the cooling room, captioned as Titanic’s",
+    "link": "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806845.jpg"
+   },
+   {
+    "source": "Nigel Bryant, notes on interior colours, Titanic Research and Modeling Association",
+    "link": "https://www.trmaarchive.com/articles/nigelbryant/interior.shtml"
+   }
+  ],
+  "tex": "tb_floor.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/p_cool.jpg",
+  "card": "b-cool",
+  "more": [
+   {
+    "tex": "b_check.jpg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "Hot room: our own guess"
+   }
+  ],
+  "photo_web": "photos/cooling_titanic.jpg"
+ },
+ {
+  "id": "cooling-couches",
+  "kind": "cloth",
+  "name": "Couches of the cooling room",
+  "room": "baths",
+  "where": "Low couches along the walls of the cooling room",
+  "what": "A plain dark top with a broad pale border, half round tabs along its edge and knots at the corners, over a pale side band with a bold pattern. That is the photograph captioned as Titanic’s. The red-brown and cream are borrowed from White Star’s picture of Olympic’s room.",
+  "pattern": "P",
+  "colour": "O",
+  "guess": "the hue of the top; how the knots cross",
+  "evidence": [
+   {
+    "source": "Photograph of the cooling room, captioned as Titanic’s",
+    "link": "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806845.jpg"
+   },
+   {
+    "source": "Photograph of the Turkish baths, captioned as Titanic’s",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_Turkish_Baths.jpg"
+   },
+   {
+    "source": "White Star Line’s own colour picture of Olympic’s cooling room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Cool_Room_of_the_Turkish_Baths,_RMS_Olympic.jpg"
+   }
+  ],
+  "tex": "tb_ctop.jpg",
+  "crop": [
+   0,
+   0.55,
+   1,
+   1
+  ],
+  "photo": "research/refs2/p_cool.jpg",
+  "card": "b-couch",
+  "more": [
+   {
+    "tex": "tb_val.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Pale side band with rosettes"
+   }
+  ],
+  "photo_web": "photos/cooling_titanic.jpg"
+ },
+ {
+  "id": "cooling-canvas",
+  "kind": "cloth",
+  "name": "Canvas chairs and dressing room curtains",
+  "room": "baths",
+  "where": "Folding chairs and dressing rooms of the cooling room",
+  "what": "The photograph captioned as Titanic’s shows pale canvas with two dark lines and knots. White Star’s picture of Olympic paints the canvas brown. The dark curtains of the dressing rooms have a pale cord with half round tabs. The hues are a guess in both.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "every hue",
+  "evidence": [
+   {
+    "source": "Photograph of the cooling room, captioned as Titanic’s",
+    "link": "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806845.jpg"
+   },
+   {
+    "source": "White Star Line’s own colour picture of Olympic’s cooling room, about 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Cool_Room_of_the_Turkish_Baths,_RMS_Olympic.jpg"
+   },
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 84",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "tb_canvas.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/p_cool.jpg",
+  "card": "b-couch",
+  "more": [
+   {
+    "tex": "tb_drape.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Curtain of the dressing rooms"
+   }
+  ],
+  "photo_web": "photos/cooling_titanic.jpg"
+ },
+ {
+  "id": "pool-tiles",
+  "kind": "tile",
+  "name": "Tiles of the swimming bath",
+  "room": "baths",
+  "where": "Floor round the swimming bath, F Deck, and the tank itself",
+  "what": "Octagons with a raised figure like crazy paving, by Villeroy & Boch of Mettlach. Such tiles from Olympic are sold as the floor of her swimming bath, and a dealer says that the same were raised from Titanic in 1987. Another writer has blue and white linoleum here. The white tiles of the tank are in the brochure.",
+  "pattern": "O",
+  "colour": "O",
+  "guess": "that Titanic had the same tiles",
+  "evidence": [
+   {
+    "source": "Swimming bath tile from Olympic, dealer’s page",
+    "link": "https://www.whitestarlines.co.uk/rms-olympic-swimming-pool-floor-tile-505-p.asp"
+   },
+   {
+    "source": "Luxury Liner Row, swimming bath tile from Olympic",
+    "link": "https://luxurylinerrow.com/product/rms-olympic-tile-first-class-swimming-pool-bathroom/"
+   },
+   {
+    "source": "Wikipedia, First-class facilities of the Titanic",
+    "link": "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic"
+   },
+   {
+    "source": "White Star Line, brochure “Olympic and Titanic”, 1911, p. 14",
+    "link": "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+   }
+  ],
+  "tex": "tb_oct.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/83a-SwimmingBath.jpg",
+  "card": "b-pool",
+  "more": [
+   {
+    "tex": "b_brick.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "White glazed tiles of the tank"
+   }
+  ],
+  "photo_web": "photos/pool_titanic.jpg"
+ },
+ {
+  "id": "passage-floor",
+  "kind": "floor",
+  "name": "Floor of the first class passages",
+  "room": "deckA1#49",
+  "where": "Passages between the first class cabins, all decks",
+  "what": "Tiles of rubber cork linoleum and no carpet: so a visitor from Cunard described Olympic’s passages in 1911. One specialist says that the pattern was like the gymnasium’s, so ours are pale twelve inch tiles with small dark corners. No colour is recorded; a Dutch passenger of 1911 only noted that it was not bright.",
+  "pattern": "L",
+  "colour": "G",
+  "guess": "both shades; the pattern rests on one voice",
+  "evidence": [
+   {
+    "source": "Report of a Cunard observer on Olympic, 1911, quoted on the Encyclopedia Titanica forum (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/decor-of-passageways.17039/"
+   },
+   {
+    "source": "W. F. Piek, a voyage in Olympic, December 1911 (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/voyage-olympic-willem-frederik-piek.html"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “6x6 linoleum tiles” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/6x6-linoleum-tiles-color.17047/"
+   }
+  ],
+  "tex": "sf_lino.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "",
+  "card": "White walls, tiled floor"
+ },
+ {
+  "id": "private-bath-floor",
+  "kind": "floor",
+  "name": "Floor of the private bathrooms",
+  "room": "deckB2",
+  "where": "Private bathrooms of first class",
+  "what": "Linoleum in a pattern that Bill Sauder, who worked on pieces from the wreck, calls harlequin. In a forum he remembers orange or red with cream. No drawing of the whole tile is known, so ours is made up from the name. Another post there says ceramic tile.",
+  "pattern": "G",
+  "colour": "L",
+  "guess": "the drawing of the tile; which red",
+  "evidence": [
+   {
+    "source": "Encyclopedia Titanica forum, thread “Tile question” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/tile-question.17044/"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Private bathrooms” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/private-bathrooms.5028/"
+   }
+  ],
+  "tex": "sf_harl.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "",
+  "card": ""
+ },
+ {
+  "id": "lavatory-floor",
+  "kind": "tile",
+  "name": "Floor of the first class lavatories",
+  "room": "deckA1",
+  "where": "Public lavatories of first class",
+  "what": "Octagons of six inches in plain buff, with small solid blue squares between, by Villeroy & Boch. Tiles from Olympic’s ladies’ lavatory survive. That Titanic had the same is likely, not proven.",
+  "pattern": "O",
+  "colour": "O",
+  "guess": "that Titanic had the same; the exact shades",
+  "evidence": [
+   {
+    "source": "Lavatory tiles from Olympic, dealer’s page",
+    "link": "https://www.whitestarlines.co.uk/rms-olympic-1st-class-ladies-toilet-floor-tile-291-p.asp"
+   }
+  ],
+  "tex": "sf_oct.jpg",
+  "crop": [
+   0,
+   0,
+   0.4286,
+   0.4286
+  ],
+  "photo": "",
+  "card": ""
+ },
+ {
+  "id": "greenwich-carpet",
+  "kind": "carpet",
+  "name": "The carpet that survives",
+  "room": "deckC4#8",
+  "where": "Cabins on C Deck in green; on D and E Deck in blue and sage",
+  "what": "The best proved cloth of the whole ship. Pieces of the C Deck carpet survive: a worker at the shipyard kept the one now in Greenwich, steward Frederick Dent Ray another. It is wool cut pile, with crosses of four leafy husks and small dots between them, green on green. We measured it, 6¾ inches from cross to cross. The blue and the sage of other decks are a guess.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the blue and sage versions; which cabins had it",
+  "evidence": [
+   {
+    "source": "Piece of carpet from a Titanic stateroom, National Maritime Museum, ZBA3038",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-262679"
+   },
+   {
+    "source": "Bonhams, sale 19599, lot 2022, carpet from a Titanic stateroom",
+    "link": "https://www.bonhams.com/auction/19599/lot/2022/titanic-a-large-section-of-carpet-from-a-1st-class-stateroom-on-c-deck-circa-1911-11-34-x-26-34-in-298-x-679-cm/"
+   },
+   {
+    "source": "Titanic Historical Society, piece of Titanic’s carpet",
+    "link": "https://titanichistoricalsociety.org/carpet-fragment-titanic/"
+   },
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 99",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "sf_trel.jpg",
+  "crop": [
+   0,
+   0,
+   0.4286,
+   0.375
+  ],
+  "photo": "research/pages/283_full.jpg",
+  "card": "A pattern that survives",
+  "more": [
+   {
+    "tex": "sf_treln.jpg",
+    "crop": [
+     0,
+     0,
+     0.4286,
+     0.375
+    ],
+    "what": "D Deck: blue, a guess",
+    "tint": [
+     0.1937,
+     0.281,
+     0.3862
+    ]
+   },
+   {
+    "tex": "sf_treln.jpg",
+    "crop": [
+     0,
+     0,
+     0.4286,
+     0.375
+    ],
+    "what": "E Deck: sage, a guess",
+    "tint": [
+     0.2674,
+     0.3542,
+     0.2051
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ab-carpets",
+  "kind": "carpet",
+  "name": "Cabin carpets on A and B Deck",
+  "room": "deckA1#15",
+  "where": "Ordinary first class cabins",
+  "what": "Two photographs in the builders’ journal show carpets of single rooms on Olympic: a plain cut pile on A Deck, and small leaf scrolls all over on B Deck, close in tone. We drew both from the enlarged print. The pictures are black and white, so green on A Deck and blue on B Deck are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Figs. 107 and 108",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Beveridge and others, Titanic: The Ship Magnificent, 2007, the authors’ summary of chapter 30",
+    "link": "https://web.archive.org/web/20080720053859/http://titanic-theshipmagnificent.com/synopsis/chapter30-06/"
+   }
+  ],
+  "tex": "sf_scroll.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/pages/289_full.jpg",
+  "card": "A plain carpet from wall to wall",
+  "tint": [
+   0.1937,
+   0.281,
+   0.3862
+  ],
+  "more": [
+   {
+    "tex": "sf_pile.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "A Deck: plain pile, green",
+    "tint": [
+     0.0765,
+     0.1346,
+     0.0654
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cabin-cretonne",
+  "kind": "cloth",
+  "name": "Flowered cotton of beds and windows",
+  "room": "deckA1#31",
+  "where": "Bed skirts and window curtains of the ordinary first class cabins",
+  "what": "Printed cotton, gathered below the bed. Father Browne photographed one in cabin A-37 of Titanic on 11 April 1912: flowered all over, close and rather dark. The builders’ journal shows such cloths on Olympic, with full pale flowers among sprays of narrow dark leaves. Ours is drawn in that manner and at that size. The prints are too small to copy flower by flower, and no colour is recorded.",
+  "pattern": "L",
+  "colour": "G",
+  "guess": "every colour, and the drawing of each single flower",
+  "evidence": [
+   {
+    "source": "Father Browne, photograph of cabin A-37 on Titanic, 11 April 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_cabin_A-37.png"
+   },
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Figs. 100, 107 and 109 to 111",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "ff_cret.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/c_a37.png",
+  "card": "Flowered cotton under the bed"
+ },
+ {
+  "id": "cabin-moquette",
+  "kind": "cloth",
+  "name": "Moquette of the cabin sofas",
+  "room": "deckA1#15",
+  "where": "Sofas in ordinary first class cabins with mahogany furniture",
+  "what": "A short woollen pile. A wreath round a basket stands between curling leaves, two feet to a repeat, after the photograph of a single room on Olympic’s A Deck in the builders’ journal. Dark green and all the other colours are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour; that it was moquette",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 107",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "ff_moq.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/288_full.jpg",
+  "card": "A plain carpet from wall to wall"
+ },
+ {
+  "id": "cabin-horsehair",
+  "kind": "cloth",
+  "name": "Horsehair of the chair seats",
+  "room": "deckD2#3",
+  "where": "Small chairs in ordinary first class cabins",
+  "what": "A stiff, glossy cloth of cotton and long horsehair. The builders’ journal shows a dark seat with rows of small light spots in a three berth room on Olympic, and we copied those. That it was horsehair comes from later writers.",
+  "pattern": "L",
+  "colour": "G",
+  "guess": "the black; that it was horsehair",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 109",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Wikipedia, First-class facilities of the Titanic",
+    "link": "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic"
+   }
+  ],
+  "tex": "ff_hair.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/pages/289_full.jpg",
+  "card": "Horsehair on the chairs"
+ },
+ {
+  "id": "cabin-silk-skirt",
+  "kind": "cloth",
+  "name": "Figured silk of the oak rooms",
+  "room": "deckE3#9",
+  "where": "Bed skirts and sofas in first class cabins with oak furniture",
+  "what": "Ribbons of leaves and sprays of flowers, two feet to a repeat. The drawing follows the photograph of C-63 on Olympic in the builders’ journal, where the cloth shines like silk. No paper names it, and the grey green is a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "the colours; that it was silk; the same silk on the sofa",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 99",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "ff_broc.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/283_full.jpg",
+  "card": "A skirt of figured silk"
+ },
+ {
+  "id": "cabin-scroll-cloth",
+  "kind": "cloth",
+  "name": "Scrolled cloth of the walnut rooms",
+  "room": "deckB1",
+  "where": "Sofas and chairs in first class cabins with walnut furniture",
+  "what": "A dark cloth with small pale scrolls and leaves, after the sofa in a single room on Olympic’s B Deck, as the builders’ journal shows it. What the cloth was is not recorded. Plum with gold and green is a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour and the kind of cloth",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 108",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "ff_acan.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/289_full.jpg",
+  "card": ""
+ },
+ {
+  "id": "cabin-woods",
+  "kind": "wood",
+  "name": "Woods of the ordinary first class cabins",
+  "room": "deckC4",
+  "where": "Beds, chests, wardrobes and writing tables of the ordinary first class cabins",
+  "what": "“Cot beds in brass, mahogany, and oak”, says the builders’ journal of the first class cabins. Father Browne’s photograph of A-37 on Titanic shows dark, polished furniture. Satinwood with a strong golden figure is reported from Olympic’s C-82. Walnut is only our reading of a tone in black and white pictures: no text names it.",
+  "pattern": "P",
+  "colour": "O",
+  "guess": "which cabin had which wood; walnut altogether",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 100",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Father Browne, photograph of cabin A-37 on Titanic, 11 April 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_cabin_A-37.png"
+   },
+   {
+    "source": "rmsolympic.org, panels and furniture of Olympic’s C-82",
+    "link": "https://web.archive.org/web/20130610070028/http://www.rmsolympic.org/c82.html"
+   }
+  ],
+  "tex": "ff_mahog.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/c_a37.png",
+  "card": "",
+  "more": [
+   {
+    "tex": "ff_satin.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Satinwood"
+   },
+   {
+    "tex": "oak.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Oak"
+   },
+   {
+    "tex": "ff_walnut.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Walnut, a guess"
+   }
+  ]
+ },
+ {
+  "id": "b64-silk",
+  "kind": "cloth",
+  "name": "Laurel silk of B-64",
+  "room": "deckB2#50",
+  "where": "Walls and bed curtains of B-64, and of its twin C-67",
+  "what": "Silk damask by H. P. Mutters & Zoon of The Hague. Sprays of laurel cross in a slanting lattice, each diamond five inches wide, measured in the photograph of Titanic’s own room. Crimson comes from Olympic’s matching room, whose silk was sold in 1935; one specialist thinks of pink.",
+  "pattern": "P",
+  "colour": "L",
+  "guess": "the crimson",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-64, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_B-64_suite.jpg"
+   },
+   {
+    "source": "H. P. Mutters & Zoon in De Nieuwe Courant, The Hague, 25 November 1910",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Cabin B-64” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/cabin-b64.53177/"
+   }
+  ],
+  "tex": "p1_em_silk.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Laurel on silk",
+  "more": [
+   {
+    "tex": "p1_em_pelm.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Pelmet of the bed with braid and fringe"
+   }
+  ]
+ },
+ {
+  "id": "b64-seats",
+  "kind": "cloth",
+  "name": "Velvet of the sofa in B-64",
+  "room": "deckB2#50",
+  "where": "Sofa and chairs of B-64 and C-67",
+  "what": "A net of six sided cells, seven inches wide and eight high to a repeat, with a pale disc of eight lobes in each. We drew it from the photograph of Titanic’s own room, where it looks like velvet or moquette. Nobody recorded a colour.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "every colour; velvet or moquette",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-64, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_B-64_suite.jpg"
+   }
+  ],
+  "tex": "p1_em_seat.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Rosettes on a pale carpet",
+  "more": [
+   {
+    "tex": "p1_em_cush.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Loose cushion"
+   }
+  ]
+ },
+ {
+  "id": "dutch-carpets",
+  "kind": "carpet",
+  "name": "Moquette carpets of the Dutch rooms",
+  "room": "deckB2#50",
+  "where": "B-57 to B-60, B-63, B-64 and their six twins on C Deck",
+  "what": "H. P. Mutters & Zoon laid moquette, a close cut pile, in all their rooms: they told a Hague newspaper so in 1910. The photographs of Titanic’s own rooms show six small patterns, and we drew each of them tuft by tuft. All the colours are a guess.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "every colour",
+  "evidence": [
+   {
+    "source": "H. P. Mutters & Zoon in De Nieuwe Courant, The Hague, 25 November 1910",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-64, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_B-64_suite.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-60, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_stateroom_B-60.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-58, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-59, second view, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_B_59_stateroom.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-57, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:B-57_Titanic_suite.jpg"
+   },
+   {
+    "source": "Photograph of Titanic’s B-63, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_B-63_stateroom.png"
+   }
+  ],
+  "tex": "p1_em_carp.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Rosettes on a pale carpet",
+  "more": [
+   {
+    "tex": "p1_qa_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-60: fret of small crosses"
+   },
+   {
+    "tex": "p1_l6_carp.jpg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "B-58: small diamonds of leaves"
+   },
+   {
+    "tex": "p1_od_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-59: pointed ovals of tied leaves, 8 to 9 inches"
+   },
+   {
+    "tex": "p1_do_carp.jpg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "B-57: small flowers on a dark ground"
+   },
+   {
+    "tex": "p1_ds_carp.jpg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "B-63: pale, small trellis"
+   }
+  ]
+ },
+ {
+  "id": "b60-damask",
+  "kind": "cloth",
+  "name": "Silk damask of B-60",
+  "room": "deckB2#47",
+  "where": "Walls and curtains of B-60 in gold, of its twin C-65 in purple",
+  "what": "Palmettes and curling acanthus, 24 inches wide and 27 high to a repeat, drawn from the photograph of Titanic’s own room. The makers told a Hague newspaper in April 1912 that these silks were purple, green or golden yellow. Which room had which is not known; gold here and purple in C-65 are our choice.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "which of the three colours hung in which room",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-60, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_stateroom_B-60.jpg"
+   },
+   {
+    "source": "H. P. Mutters & Zoon in the Haagsche Courant, April 1912",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB04:000138687:mpeg21:a0061"
+   },
+   {
+    "source": "H. P. Mutters & Zoon in De Nieuwe Courant, The Hague, 25 November 1910",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+   }
+  ],
+  "tex": "p1_qa_silk.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Damask, two feet to a repeat",
+  "more": [
+   {
+    "tex": "p1_qa_silk2.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "C-65: the same damask in purple",
+    "room": "deckC3#13",
+    "card": "Purple silk"
+   }
+  ]
+ },
+ {
+  "id": "b60-seats",
+  "kind": "cloth",
+  "name": "Pressed velvet of B-60",
+  "room": "deckB2#47",
+  "where": "Sofa and chairs of B-60 and C-65",
+  "what": "Velvet with small curling leaves that almost touch, as the sofa wears it in the photograph of Titanic’s own room. The chair seats there have another cloth, with larger pale leaves on a dark ground. No colour is recorded; gold is a guess.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "the gold, the finest ribs in the leaves",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-60, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_stateroom_B-60.jpg"
+   }
+  ],
+  "tex": "p1_qa_velv.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Pressed velvet, leaf by leaf",
+  "more": [
+   {
+    "tex": "p1_qa_cush.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Loose cushion in the damask of the walls"
+   }
+  ]
+ },
+ {
+  "id": "b58-silk",
+  "kind": "cloth",
+  "name": "Medallion silk of B-58",
+  "room": "deckB2#42",
+  "where": "Walls and curtains of B-58, and of its twin C-63",
+  "what": "Silk damask: oval medallions with a bunch of flowers, hung on ribbons and beads, six inches wide and sixteen high to a repeat. The pattern comes from the photograph of Titanic’s own room. The makers named silk and cream lacquer but no colour for the silk; one specialist rules out pink, blue and green. Ours is straw gold.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "the straw gold",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-58, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+   },
+   {
+    "source": "H. P. Mutters & Zoon in De Nieuwe Courant, The Hague, 25 November 1910",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Cabin B-64” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/cabin-b64.53177/"
+   }
+  ],
+  "tex": "p1_l6_silk.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Silk with flowers in medallions"
+ },
+ {
+  "id": "b58-seats",
+  "kind": "cloth",
+  "name": "Ribbon trellis velvet of B-58",
+  "room": "deckB2#42",
+  "where": "Sofa and chairs of B-58 and C-63; in blue also in B-81 and C-88",
+  "what": "A slanting trellis of leafy ribbon with two small sprigs in every diamond, three and a half inches wide. Along the front edge light and dark change places. All of it is drawn from the photograph of Titanic’s own room, except the colours.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "every colour; its use in B-81 and C-88, of which no picture is known",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-58, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+   }
+  ],
+  "tex": "p1_l6_velv.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "A trellis of ribbon",
+  "more": [
+   {
+    "tex": "p1_l6_bord.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Front border"
+   },
+   {
+    "tex": "p1_l6_cush.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "White cushion: laurel lattice with roses"
+   },
+   {
+    "tex": "p2_l6o_velv.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-81 and C-88 in blue, a guess"
+   }
+  ]
+ },
+ {
+  "id": "b59-walls",
+  "kind": "cloth",
+  "name": "Utrecht velvet of B-59",
+  "room": "deckB2#23",
+  "where": "Walls above the oak in B-59, and in its twin C-72",
+  "what": "A thick plush of mohair or wool, and Utrecht velvet is the makers’ own word for it. Large flowers and curling leaves leave hardly any ground, 27 inches wide and about 20 high to a repeat, measured in two photographs of Titanic’s own room. Olive on tobacco brown is a guess.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "both colours",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-59, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_class_cabin,_Titanic_(13603621823).jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-59, second view, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_B_59_stateroom.jpg"
+   },
+   {
+    "source": "H. P. Mutters & Zoon in De Nieuwe Courant, The Hague, 25 November 1910",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+   },
+   {
+    "source": "H. P. Mutters & Zoon in the Haagsche Courant, April 1912",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB04:000138687:mpeg21:a0061"
+   }
+  ],
+  "tex": "p1_od_velv.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Utrecht velvet on the walls"
+ },
+ {
+  "id": "b59-chair",
+  "kind": "cloth",
+  "name": "Flower baskets of the tub chair in B-59",
+  "room": "deckC3#7",
+  "where": "Tub chair and sofa of B-59 and C-72",
+  "what": "Baskets of flowers stand in a frame of thin scrolls, pale on dark, eleven by thirteen inches, drawn from the photographs of Titanic’s B-59. No colour is recorded.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "every colour",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-59, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_class_cabin,_Titanic_(13603621823).jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-59, second view, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_B_59_stateroom.jpg"
+   }
+  ],
+  "tex": "p1_od_tap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Lion heads in fumed oak",
+  "more": [
+   {
+    "tex": "p1_od_cush.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Pale loose cushion"
+   },
+   {
+    "tex": "p1_od_cush2.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Second loose cushion"
+   }
+  ]
+ },
+ {
+  "id": "b57-velvet",
+  "kind": "cloth",
+  "name": "Dark velvet of B-57",
+  "room": "deckB2#18",
+  "where": "Walls, sofa and chairs of B-57, and of its twin C-70",
+  "what": "The walls are plain velvet inside an interlaced braid of old gold, a colour the makers named in 1910. The chairs wear a dark velvet with six sided cells, a ring of petals in each, less than two inches wide. Both cloths come out nearly black in the photograph of Titanic’s own room, so dark green is a guess.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "the dark green; only the braid’s old gold is recorded",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-57, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:B-57_Titanic_suite.jpg"
+   },
+   {
+    "source": "H. P. Mutters & Zoon in De Nieuwe Courant, The Hague, 25 November 1910",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+   }
+  ],
+  "tex": "p1_do_seat.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Old gold braid on velvet",
+  "more": [
+   {
+    "tex": "p1_do_velv.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Plain velvet of the walls"
+   },
+   {
+    "tex": "p1_do_cush.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "White cushion with pairs of sprigs"
+   },
+   {
+    "tex": "p1_pass.png",
+    "crop": [
+     0,
+     0.5,
+     1,
+     0.69
+    ],
+    "what": "Interlaced braid of old gold"
+   }
+  ]
+ },
+ {
+  "id": "b63-velvet",
+  "kind": "cloth",
+  "name": "Velvet and pale seats of B-63",
+  "room": "deckB2#26",
+  "where": "Walls, chairs and cushion of B-63, and of its twin C-74",
+  "what": "Plain velvet with a braid round it, say the makers, and the photograph of Titanic’s own room confirms it. The seats are pale with a tiny sprig, the cushion has a white lattice with dark squares. Blue grey for the velvet is a guess, and so are the other tones.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "every colour; the tiny sprig is hard to read",
+  "evidence": [
+   {
+    "source": "Photograph of Titanic’s B-63, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_B-63_stateroom.png"
+   },
+   {
+    "source": "H. P. Mutters & Zoon in De Nieuwe Courant, The Hague, 25 November 1910",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+   }
+  ],
+  "tex": "p1_ds_velv.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Grey sycamore",
+  "more": [
+   {
+    "tex": "p1_ds_seat.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Pale seats with a sprig"
+   },
+   {
+    "tex": "p1_ds_cush.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Cushion with dark squares"
+   }
+  ]
+ },
+ {
+  "id": "dutch-woods",
+  "kind": "wood",
+  "name": "Woods of the Dutch rooms",
+  "room": "deckC3#10",
+  "where": "B-57 to B-60, B-63, B-64 and their six twins on C Deck",
+  "what": "The makers listed the woods in 1910: grey polished sycamore with rosewood and satinwood, light oak with ash stained green, dark fumed oak, polished mahogany with rosewood, satin mahogany, and dark mahogany with thin lines of brass. The photographs of March 1912 agree. The tones of the stains are ours.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact tone of every stain",
+  "evidence": [
+   {
+    "source": "H. P. Mutters & Zoon in De Nieuwe Courant, The Hague, 25 November 1910",
+    "link": "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077"
+   },
+   {
+    "source": "Photograph of Titanic’s B-63, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic_B-63_stateroom.png"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-57, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:B-57_Titanic_suite.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-59, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:1st_class_cabin,_Titanic_(13603621823).jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Titanic’s B-60, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_stateroom_B-60.jpg"
+   }
+  ],
+  "tex": "p1_syc.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Sycamore, rosewood, satinwood",
+  "more": [
+   {
+    "tex": "p1_oak.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-57: light oak"
+   },
+   {
+    "tex": "p1_ash.jpg",
+    "crop": [
+     0,
+     0.1,
+     0.1,
+     0.9
+    ],
+    "what": "B-57: ash stained green"
+   },
+   {
+    "tex": "p1_oakd.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-59: dark fumed oak"
+   },
+   {
+    "tex": "p1_mahog.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-60 and B-64: polished mahogany"
+   },
+   {
+    "tex": "p1_satm.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-58: satin mahogany"
+   }
+  ]
+ },
+ {
+  "id": "b51-tapestry",
+  "kind": "cloth",
+  "name": "Flowered tapestry of B-51",
+  "room": "deckB2#0",
+  "where": "Settee and shield-back chairs of the sitting room B-51",
+  "what": "Big open flowers between broad leaves, fourteen inches wide and sixteen high to a repeat, drawn from two prints of the photograph of Titanic’s own room. The prints are coarse, so the finer lines are ours. A hobby page says sky blue without a source; buff, green, rose and blue are our guess.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "every colour and the finer lines",
+  "evidence": [
+   {
+    "source": "Photograph of Titanic’s B-51, March 1912",
+    "link": "https://commons.wikimedia.org/wiki/File:B-51.jpg"
+   },
+   {
+    "source": "Photograph of Titanic’s B-51, March 1912, second print",
+    "link": "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806854.jpg"
+   },
+   {
+    "source": "rmstitanicdesign.com, a hobby page on the Adam rooms",
+    "link": "https://www.rmstitanicdesign.com/post/adams-style"
+   }
+  ],
+  "tex": "p2_ad_tap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Flowers from a photograph",
+  "more": [
+   {
+    "tex": "p2_ad_cush.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Striped silk cushion"
+   },
+   {
+    "tex": "p2_adb_carp.jpg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "Dark carpet with a small, close pattern"
+   }
+  ],
+  "photo_web": "photos/b51_titanic.jpg"
+ },
+ {
+  "id": "c55-cloth",
+  "kind": "cloth",
+  "name": "Velvet and tapestry of C-55",
+  "room": "deckC3#2",
+  "where": "Settees, chairs and the panel over the mantel in the sitting room C-55",
+  "what": "The cloth is traced from a photograph of Olympic’s C-55, which is said to have been nearly identical: dark leaves, flower heads and latticed baskets in velvet on a paler ground, 18 by 22 inches to a repeat. An Aubusson tapestry hung over the mantel, say the authors of Titanic: The Ship Magnificent. Its scene here is our own, and so are the colours.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour, the strip between two baskets, the scene of the tapestry",
+  "evidence": [
+   {
+    "source": "Photograph of Olympic’s C-55, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic_C-55.jpg"
+   },
+   {
+    "source": "Harland & Wolff photograph of Olympic’s Regency sitting room, 1911",
+    "link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1591"
+   },
+   {
+    "source": "Beveridge and others, Titanic: The Ship Magnificent, 2007, the authors’ summary of chapter 32",
+    "link": "https://web.archive.org/web/20080721004957/http://titanic-theshipmagnificent.com/synopsis/chapter32-08/"
+   },
+   {
+    "source": "Ken Marschall, notes on the 2001 dives to the wreck, part 3",
+    "link": "https://web.archive.org/web/20100708001151/http://marconigraph.com:80/titanic/cameron/cameron3.html"
+   }
+  ],
+  "tex": "p2_re_tap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Garlands above a latticed basket",
+  "more": [
+   {
+    "tex": "p2_aub.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Tapestry over the mantel",
+    "room": "deckC3#2",
+    "card": "A tapestry in place of a mirror"
+   },
+   {
+    "tex": "p2_re_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Pale carpet"
+   }
+  ]
+ },
+ {
+  "id": "b52-tapestry",
+  "kind": "cloth",
+  "name": "Oval medallions of B-52",
+  "room": "deckB2#9",
+  "where": "Chairs and settee of the sitting room B-52",
+  "what": "Wool tapestry with oval medallions, a bunch of flowers in each, about ten inches wide and fifteen high. It follows the builders’ journal’s picture of Olympic’s B-38, partly retouched by hand. That B-52 had the same style is seen in the wreck, where its marble mantel still stands. The colours are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour; that Titanic’s chairs wore this cloth",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 95",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Ken Marschall, notes on the 2001 dives to the wreck, part 3",
+    "link": "https://web.archive.org/web/20100708001151/http://marconigraph.com:80/titanic/cameron/cameron3.html"
+   }
+  ],
+  "tex": "p2_l6s_tap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/281_full.jpg",
+  "card": "Oval medallions in wool"
+ },
+ {
+  "id": "b53-wool",
+  "kind": "cloth",
+  "name": "Rosettes in a trellis, B-53",
+  "room": "deckB2#1",
+  "where": "Chairs of B-53; in blue in the satinwood cabins",
+  "what": "Bands of fine lines cross slantwise with a rosette of eight lobes in every opening, five and a half inches wide. That is the photograph of Olympic’s C-76. The satinwood cabins have the same cloth in blue. The colours are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour; that B-53 was furnished like C-76",
+  "evidence": [
+   {
+    "source": "Photograph of Olympic’s C-76, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic_C-76.jpg"
+   },
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 101",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "p2_ir_tap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/285_full.jpg",
+  "card": "Rosettes on the chair back",
+  "more": [
+   {
+    "tex": "ff_ring.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Satinwood cabins: rings of flowers"
+   },
+   {
+    "tex": "p2_ir_val.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Gold silk with leaf sprays, for the bed and a cushion of B-53. The sprays follow Figs. 99 and 101, the gold is a guess"
+   }
+  ]
+ },
+ {
+  "id": "c64-damask",
+  "kind": "cloth",
+  "name": "Pale scrolls of the Adam rooms",
+  "room": "deckC3#1",
+  "where": "Chairs of C-64 and C-90; in dark red in cabins with white furniture",
+  "what": "Bold pale scrolls that curl round dark flowers, on a dark ground, eighteen inches to a repeat. They follow the builders’ journal’s picture of Olympic’s Adam bedroom C-84, which was partly retouched by hand. One hobby page calls the damask pea green or sky blue without a source; our blue green and dark red are no better proved.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour; the finer lines",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 102",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "rmstitanicdesign.com, a hobby page on the Adam rooms",
+    "link": "https://www.rmstitanicdesign.com/post/adams-style"
+   }
+  ],
+  "tex": "p2_ad_dam.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/285_full.jpg",
+  "card": "Pale scrolls, brass beds",
+  "more": [
+   {
+    "tex": "ff_adam.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Cabins with white furniture: the same scrolls in dark red"
+   }
+  ]
+ },
+ {
+  "id": "c57-cloth",
+  "kind": "cloth",
+  "name": "Rings of dots of the Empire rooms",
+  "room": "deckC3#3",
+  "where": "Chairs and bed skirts of C-57 and C-84; a silk with wreaths in B-54 and C-83",
+  "what": "Large rings of dots with a rosette inside, in a lattice of double lines, about seven inches wide: so it is in two photographs of an Empire bedroom on Olympic. The green silk with laurel wreaths in B-54 and C-83 is our own drawing, because the picture shows only a dark, figured seat.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour; the whole green silk",
+  "evidence": [
+   {
+    "source": "Harland & Wolff photograph of an Empire bedroom on Olympic, 1911",
+    "link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1590"
+   },
+   {
+    "source": "Harland & Wolff photograph of an Empire bedroom on Olympic, second view, 1911",
+    "link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1592"
+   },
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 97",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "p2_epm_dam.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "Rings of dots on the chair",
+  "more": [
+   {
+    "tex": "p2_ep_dam.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-54 and C-83: laurel wreaths on green",
+    "room": "deckC4#21",
+    "card": "Laurel wreaths on green"
+   }
+  ]
+ },
+ {
+  "id": "c77-tapestry",
+  "kind": "cloth",
+  "name": "Dark bouquets of the Georgian rooms",
+  "room": "deckC4#1",
+  "where": "Chairs and sofas of C-77, C-81 and C-86; a damask with flower bowls in B-69",
+  "what": "Wool tapestry with one large dark bouquet on a pale ground, 17 inches wide and 19 high, after the sofa of Olympic’s C-80 in the builders’ journal. The damask of B-69 follows the journal’s other Georgian bedroom. Both pictures are black and white, so the colours are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour, the kinds of flowers",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Figs. 98 and 103",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "p2_ge_tap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/286_full.jpg",
+  "card": "Great dark bouquets",
+  "more": [
+   {
+    "tex": "p2_ge_dam.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-69: damask with bowls of flowers"
+   }
+  ]
+ },
+ {
+  "id": "b69-cover",
+  "kind": "cloth",
+  "name": "Net bed cover of B-69",
+  "room": "deckB2#34",
+  "where": "Beds of B-69",
+  "what": "Fine dotted net over silk, embroidered in white: small bows and ovals along the edge, large bows with sprays of roses on the fall. It is redrawn from the builders’ journal’s picture of Olympic’s Georgian bedroom B-59. The silk under the net is a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "the silk below, the finer flowers; that B-69 had this cover",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 98",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "p2_ge_cov.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/282_full.jpg",
+  "card": "Bows and roses on net",
+  "more": [
+   {
+    "tex": "p2_ge_net.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "The net close up"
+   }
+  ]
+ },
+ {
+  "id": "c62-velvet",
+  "kind": "cloth",
+  "name": "Cut velvet of the Louis XIV rooms",
+  "room": "deckC3#0",
+  "where": "Chairs and settees of C-62, C-75 and B-70",
+  "what": "Dark pile, with the pale ground left as an outline, and one design to a chair back: a palmette between acanthus scrolls, with flower heads at the sides, 21 inches wide and 27 high. It follows Olympic’s sitting room C-56, drawn in the builders’ journal and photographed in 1911. Wine red is a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "the wine red, the finer lines",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 96",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Harland & Wolff photograph of Olympic’s Louis XIV sitting room, 1911",
+    "link": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1605"
+   },
+   {
+    "source": "rmsolympic.org, panels of Olympic’s Louis XIV rooms",
+    "link": "https://web.archive.org/web/20130623171450/http://www.rmsolympic.org/c62.html"
+   }
+  ],
+  "tex": "p2_l4_velv.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/281_full.jpg",
+  "card": "Cut velvet, light oak"
+ },
+ {
+  "id": "b82-damask",
+  "kind": "cloth",
+  "name": "Waving ribbons of the Louis XV rooms",
+  "room": "deckB3#37",
+  "where": "Sofas and chairs of B-82 and C-79",
+  "what": "Two ribbons wave apart and together, with a thick bouquet in every opening, about 17 inches wide and 18 high. The damask follows the builders’ journal’s picture of Olympic’s B-64, partly retouched by hand. Crimson versions seen today are modern tints of that black and white print. Our green is a guess as well.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 104",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "p2_l5_dam.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/286_full.jpg",
+  "card": "Grey paint, waving ribbons",
+  "photo_web": "pics/b64.jpg"
+ },
+ {
+  "id": "suite-carpets",
+  "kind": "carpet",
+  "name": "Carpets of the other decorated rooms",
+  "room": "deckC4#12",
+  "where": "Decorated first class rooms that Harland & Wolff fitted on B and C Deck",
+  "what": "Small patterns in cut pile, most of them read from the pictures of Olympic’s rooms in the builders’ journal: lattices, lozenges, rows of star flowers. For C-57 and B-81 no picture shows the floor, and the carpets there are our own. All the colours are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour; the whole pattern in C-57, C-84, B-81 and C-88",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Figs. 95 to 104",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Photograph of Olympic’s C-76, 1911",
+    "link": "https://commons.wikimedia.org/wiki/File:Olympic_C-76.jpg"
+   }
+  ],
+  "tex": "p2_l4_carp.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/281_full.jpg",
+  "card": "A lattice in two tones",
+  "more": [
+   {
+    "tex": "p2_ad_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "C-64: net of small lozenges"
+   },
+   {
+    "tex": "p2_ir_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-53: small lozenges"
+   },
+   {
+    "tex": "p2_l6s_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-52: trellis"
+   },
+   {
+    "tex": "p2_ep_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-54: columns of lozenges"
+   },
+   {
+    "tex": "p2_epm_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "C-57: laurel rings, our own"
+   },
+   {
+    "tex": "p2_ge_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "C-77: pointed lozenges"
+   },
+   {
+    "tex": "p2_geb_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-69: small trellis"
+   },
+   {
+    "tex": "p2_l5_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-82: star flowers"
+   },
+   {
+    "tex": "p2_l6o_carp.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "B-81: paired leaves, our own"
+   }
+  ]
+ },
+ {
+  "id": "dining2-floor",
+  "kind": "floor",
+  "name": "Floor of the second class dining saloon",
+  "room": "dining2",
+  "where": "The whole floor of the second class dining saloon",
+  "what": "Linoleum tiles a foot square, laid cornerwise, with light and dark changing places. The pattern is drawn from 28 measured corners in a photograph of Olympic. Brown and buff come from the artist’s picture in White Star’s Danish brochure; others write orange and buff, or red and cream.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "both tones; the sources disagree",
+  "evidence": [
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class dining saloon, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20499"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Tile colour in 3rd class open space” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/tile-colour-in-3rd-class-open-space.17292/"
+   }
+  ],
+  "tex": "ds_floor.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/refs2/s2_dining2.jpg",
+  "card": "d2-floor",
+  "photo_web": "photos/dining2_lemere.jpg"
+ },
+ {
+  "id": "dining2-leather",
+  "kind": "leather",
+  "name": "Red leather of the revolving chairs",
+  "room": "dining2",
+  "where": "Seats of the chairs in the second class dining saloon",
+  "what": "White Star’s brochure promises seats of red leather, and its artist paints them orange red. A piece of deep red cloth is sold as coming from these chairs, and a surviving chair has a cloth seat, perhaps a later one. We follow the brochure.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact red",
+  "evidence": [
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   },
+   {
+    "source": "Second class dining chair from Olympic, dealer’s page",
+    "link": "https://antiques-atlas.com/antique/ships_chair_from_the_white_star_line_rms_olympic_a128/as1085a128"
+   },
+   {
+    "source": "titanicrelics.com, piece of red cloth",
+    "link": "https://titanicrelics.com/items/show/19"
+   }
+  ],
+  "tex": "ds_hide.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/s2_dining.jpg",
+  "card": "d2-chair"
+ },
+ {
+  "id": "library2-carpet",
+  "kind": "carpet",
+  "name": "Wilton carpet of the second class library",
+  "room": "library2",
+  "where": "The whole floor of the second class library",
+  "what": "“A handsome Wilton carpet”, says the builders’ journal: a cut wool pile woven in strips. The curling leaves are drawn from a photograph of Olympic’s library, 27 inches wide and 24 high to a repeat. Brown and rust come from the artist’s picture in White Star’s brochure.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact browns and rust",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 98",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class library, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20501"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   }
+  ],
+  "tex": "lb_carpet.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/294_full.jpg",
+  "card": "lb-carpet"
+ },
+ {
+  "id": "library2-tapestry",
+  "kind": "cloth",
+  "name": "Chair covers of the second class library",
+  "room": "library2",
+  "where": "Chairs and settees of the second class library",
+  "what": "“Covered with tapestry”, says the builders’ journal: a thick, machine woven cloth. A photograph of Olympic’s finished library shows open fans in rings that overlap like links, two and a half inches apart, and we copied that. The green comes from the artist’s picture, which has another pattern, a cream trellis.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "that Titanic had the fans and not the trellis; the exact green",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 98",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class library, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20501"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   }
+  ],
+  "tex": "lb_tap.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/294_full.jpg",
+  "card": "lb-tapestry"
+ },
+ {
+  "id": "library2-curtains",
+  "kind": "cloth",
+  "name": "Silk curtains of the second class library",
+  "room": "library2",
+  "where": "Windows of the second class library",
+  "what": "Silk, says the builders’ journal, and it prints a photograph of one window: a scalloped pelmet with a fringe and long curtains tied back low. Grey green is taken from the artist’s picture in White Star’s brochure.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact grey green; the faint figure in the silk",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 98 and Fig. 116",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   }
+  ],
+  "tex": "lb_silk.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/295_full.jpg",
+  "card": "lb-silk",
+  "more": [
+   {
+    "tex": "lb_fringe.png",
+    "crop": [
+     0,
+     0,
+     0.25,
+     1
+    ],
+    "what": "Fringe of the pelmets"
+   }
+  ]
+ },
+ {
+  "id": "second-class-woods",
+  "kind": "wood",
+  "name": "Woods of the second class rooms",
+  "room": "library2",
+  "where": "Library, dining saloon, smoking room and stairs of second class",
+  "what": "Sycamore with a silky ripple above a mahogany dado in the library, oak in the dining saloon, the smoking room and on both stairs, mahogany for the furniture: the builders’ journal names them all. The tones follow photographs of Olympic and the brochure’s pictures, which show them paler.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact tones",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, pp. 95 to 98",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class library, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20501"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class dining saloon, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20499"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   }
+  ],
+  "tex": "lb_syc.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/294_full.jpg",
+  "card": "lb-wall",
+  "more": [
+   {
+    "tex": "ds_mahog.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Dining chairs: mahogany"
+   },
+   {
+    "tex": "ds_oak.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Dining saloon: oak"
+   },
+   {
+    "tex": "s2_oak.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Smoking room and stairs: oak"
+   }
+  ]
+ },
+ {
+  "id": "smoke2-floor",
+  "kind": "floor",
+  "name": "Floor of the second class smoking room",
+  "room": "smoke2",
+  "where": "The whole floor of the second class smoking room",
+  "what": "“Linoleum tiles of special design” is all the builders’ journal says. A photograph of Olympic shows the design: light crosses with stepped edges, about five inches wide, stand in rows round dark squares, and one more cross sits in the middle of each square. The pattern comes back every two feet. Nobody recorded the colours; green and buff are a guess, and red is possible too.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "both colours",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 98",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class smoking room, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20502"
+   },
+   {
+    "source": "titanic-ma.weebly.com, a model maker’s floor patterns",
+    "link": "https://titanic-ma.weebly.com/floor-patterns.html"
+   }
+  ],
+  "tex": "sk_floor_green.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/pages/296_full.jpg",
+  "card": "sk-floor",
+  "photo_web": "photos/smoke2_g10778.jpg"
+ },
+ {
+  "id": "smoke2-leather",
+  "kind": "leather",
+  "name": "Dark green morocco",
+  "room": "smoke2",
+  "where": "Every seat of the second class smoking room",
+  "what": "“Plain dark green morocco leather”, says the builders’ journal: goatskin with a fine, pebbled grain. White Star’s Danish brochure has dark grey instead. In Danish the two words differ by two letters, so we take that for a slip.",
+  "pattern": "P",
+  "colour": "P",
+  "guess": "the exact green",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 98",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class smoking room, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20502"
+   }
+  ],
+  "tex": "sk_leather.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/296_full.jpg",
+  "card": "sk-leather",
+  "more": [
+   {
+    "tex": "sk_pleat.jpg",
+    "crop": [
+     0,
+     0,
+     0.4,
+     0.4
+    ],
+    "what": "Pleated cloth behind the lattice doors: the pleats are Olympic’s, the green is a guess"
+   }
+  ]
+ },
+ {
+  "id": "stair2-tile",
+  "kind": "floor",
+  "name": "Cross tile of the second class stairs",
+  "room": "stair2f",
+  "where": "Halls and landings of both second class staircases",
+  "what": "Linoleum tiles of nine inches: a cross with lily shaped ends in a frame, laid cornerwise, light and dark changing places. The pattern is seen in a photograph of Olympic, and tiles of hers survive in green and cream and in red and cream. For Titanic one modern list says green, another writer red and white.",
+  "pattern": "O",
+  "colour": "L",
+  "guess": "that it was green and not red",
+  "evidence": [
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class entrance hall, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20500"
+   },
+   {
+    "source": "Titanic Museum, Indian Orchard, linoleum tile from Olympic",
+    "link": "https://www.titanicmuseum.org/artefacts/rms-olympic-second-class-linoleum-tile/"
+   },
+   {
+    "source": "titanic-ma.weebly.com, a model maker’s floor patterns",
+    "link": "https://titanic-ma.weebly.com/floor-patterns.html"
+   },
+   {
+    "source": "Wikipedia, Second- and third-class facilities on the Titanic",
+    "link": "https://en.wikipedia.org/wiki/Second-_and_third-class_facilities_on_the_Titanic"
+   }
+  ],
+  "tex": "fs_tile_green.jpg",
+  "crop": [
+   0,
+   0,
+   0.6667,
+   0.6667
+  ],
+  "photo": "",
+  "card": "s2f-floor",
+  "photo_web": "photos/stair2f_lemere.jpg",
+  "more": [
+   {
+    "tex": "fs_tile_black.jpg",
+    "crop": [
+     0,
+     0,
+     0.6667,
+     0.6667
+    ],
+    "what": "Third class halls on the lower decks: black and cream"
+   }
+  ]
+ },
+ {
+  "id": "stair2-treads",
+  "kind": "floor",
+  "name": "Red steps of the second class stairs",
+  "room": "stair2a",
+  "where": "Steps of both second class staircases",
+  "what": "Plain red linoleum. Part of a staircase from Olympic was built into a paint factory at Haltwhistle in 1935. In 2004 a worker there told the ship historian Eric Sauder that red linoleum from the ship had still been on the steps until the late 1980s.",
+  "pattern": "O",
+  "colour": "L",
+  "guess": "the exact red; that it lay there from the start; that Titanic had the same",
+  "evidence": [
+   {
+    "source": "Auction of Olympic’s fittings at Haltwhistle, 2004, with Eric Sauder’s notes",
+    "link": "https://web.archive.org/web/20101206070642/http://www.northatlanticrun.com/400auction2004gallery.html"
+   }
+  ],
+  "tex": "sa_tread.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "sa-tread"
+ },
+ {
+  "id": "stair2-covers",
+  "kind": "cloth",
+  "name": "Loose covers of the wicker seats",
+  "room": "stair2f",
+  "where": "Wing chairs and settee in the second class entrance halls",
+  "what": "A cotton cover with a small figure in rows and a piped edge, worn over woven cane, with cushions of the same cloth. In the photograph of Olympic’s hall the covers are darker than the cane, and the print is too small to copy. The curls of ours and their dark green are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "every colour, most of the print, that it was cotton",
+  "evidence": [
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class entrance hall, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20500"
+   }
+  ],
+  "tex": "s2_cret2.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "",
+  "card": "s2f-cane",
+  "photo_web": "photos/stair2f_lemere.jpg"
+ },
+ {
+  "id": "cabin2-moquette",
+  "kind": "cloth",
+  "name": "Moquette of the second class cabins",
+  "room": "deckD4#13",
+  "where": "Sofas of the second class cabins",
+  "what": "The builders’ journal names moquette, a short woollen pile, for these cabins. Toothed palmettes, baskets and garlands follow a photograph of Olympic’s cabin E-89, 21 inches to a repeat. Navy, cream and a touch of red come from White Star’s own coloured picture of such a cabin, a painter’s colours.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact navy and red",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 100",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s cabin E-89, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20503"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   }
+  ],
+  "tex": "fs_moq.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/s2_colour.jpg",
+  "card": "Moquette on the sofa"
+ },
+ {
+  "id": "cabin2-curtains",
+  "kind": "cloth",
+  "name": "Berth curtains of second class",
+  "room": "deckD4#38",
+  "where": "Berths and ports of the second class cabins",
+  "what": "Pomegranates in a waving band, curling petals and willow leaves, two feet to a repeat, after photographs of Olympic’s cabins E-89 and E-90. Whether it was printed or woven cannot be seen. The cream ground with red and yellow green comes from White Star’s coloured picture, whose flowers are of another kind.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact colours; print or weave",
+  "evidence": [
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s cabin E-89, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20503"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s cabin E-90, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   }
+  ],
+  "tex": "fs_curt.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/s2_e89.jpg",
+  "card": "A curtain for each berth"
+ },
+ {
+  "id": "cabin2-counterpane",
+  "kind": "cloth",
+  "name": "White cover with star and belt",
+  "room": "deckG4#2",
+  "where": "Berths of second class; first class beds wear a damask with the same badge",
+  "what": "White cotton with its pattern woven in relief: a belt round a star, fans, leaves and stepped bands. It follows a company cover that survives, and a photograph of cabin E-90 on Olympic shows a faint figure of this kind. A collector dates such covers from Olympic’s first voyage to the 1930s.",
+  "pattern": "O",
+  "colour": "O",
+  "guess": "that Titanic had the same",
+  "evidence": [
+   {
+    "source": "Jonathan Quayle, The Pursers Locker, on White Star blankets and coverlets, 15 July 2018",
+    "link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s cabin E-90, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504"
+   }
+  ],
+  "tex": "fs_quilt.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/s2_e90.jpg",
+  "card": "A white cover in relief",
+  "relief": "fs_quilt_n.jpg",
+  "more": [
+   {
+    "tex": "c_linen.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Plain white linen of sheets and pillows",
+    "relief": "c_linen_n.jpg"
+   }
+  ]
+ },
+ {
+  "id": "wool-blanket",
+  "kind": "cloth",
+  "name": "Cream blankets with blue stripes",
+  "room": "deckE2#44",
+  "where": "Under the bed covers of first and second class",
+  "what": "Cream wool with stripes in pale blue and the letters W.S.L., after a blanket that came from Olympic by the account of its dealer; it is later, about 1920. A photograph of 1911 in the builders’ journal shows the stripes. Titanic’s stores counted 7,500 blankets, and no list gives a colour.",
+  "pattern": "O",
+  "colour": "L",
+  "guess": "the blue, for 1912",
+  "evidence": [
+   {
+    "source": "Jonathan Quayle, The Pursers Locker, on White Star blankets and coverlets, 15 July 2018",
+    "link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+   },
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, Fig. 107",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   }
+  ],
+  "tex": "of_blank.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/288_full.jpg",
+  "card": "Cream wool with blue stripes",
+  "more": [
+   {
+    "tex": "fs_small.jpg",
+    "crop": [
+     0.75,
+     0.5,
+     1,
+     1
+    ],
+    "what": "Plain berths of crew and third class: grey wool with navy stripes, a guess"
+   }
+  ]
+ },
+ {
+  "id": "cabin2-carpet",
+  "kind": "carpet",
+  "name": "Carpet of the cabins sold either way",
+  "room": "deckE4#11",
+  "where": "Cabins E-43 to E-88, sold as first or second class",
+  "what": "A dark net of small diamonds, a little more than an inch wide, with a four petalled flower in each. It is drawn from a photograph of Olympic’s E-89. That these cabins had carpet comes from a modern history. Dull red and fawn are a guess.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "both colours",
+  "evidence": [
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s cabin E-89, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20503"
+   },
+   {
+    "source": "Beveridge and others, Titanic: The Ship Magnificent, 2007, the authors’ summary of chapter 34",
+    "link": "https://web.archive.org/web/20080721004021/http://titanic-theshipmagnificent.com/synopsis/chapter34-10/"
+   }
+  ],
+  "tex": "fs_carpdia.jpg",
+  "crop": [
+   0,
+   0,
+   0.25,
+   0.25
+  ],
+  "photo": "research/refs2/s2_e89.jpg",
+  "card": "Carpet for a cabin sold either way"
+ },
+ {
+  "id": "cabin2-tile",
+  "kind": "floor",
+  "name": "Small cross tile of cabins and barber’s shops",
+  "room": "deckE6#4",
+  "where": "Floors of the second class cabins, and of both barber’s shops",
+  "what": "Linoleum tiles, says the builders’ journal of the second class cabins, and White Star’s own coloured picture shows a brick red floor. The lily ended cross, six inches square and without a frame, is seen in a photograph of Olympic’s second class barber’s shop. That the cabins had it too is a guess.",
+  "pattern": "G",
+  "colour": "P",
+  "guess": "the cross in the cabins; the exact red; green and cream in the shops",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 100",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s second class barber’s shop, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20505"
+   },
+   {
+    "source": "Titanic Museum, Indian Orchard, linoleum tile from Olympic",
+    "link": "https://www.titanicmuseum.org/artefacts/rms-olympic-second-class-linoleum-tile/"
+   },
+   {
+    "source": "Fleur-de-lis linoleum tile from Olympic, dealer’s page",
+    "link": "https://www.whitestarlines.co.uk/rms-olympic-linoleum-floor-tile-508-p.asp"
+   }
+  ],
+  "tex": "fs_tile6_red.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "research/refs2/barber2.png",
+  "card": "Tiles that came ashore",
+  "more": [
+   {
+    "tex": "fb_cross.jpg",
+    "crop": [
+     0,
+     0,
+     0.3333,
+     0.3333
+    ],
+    "what": "Barber’s shops: green and cream",
+    "room": "deckE5#4",
+    "card": "The second class barber"
+   },
+   {
+    "tex": "fs_tile6_green.jpg",
+    "crop": [
+     0,
+     0,
+     0.3333,
+     0.3333
+    ],
+    "what": "Officers’ cabins: green and cream, a guess"
+   },
+   {
+    "tex": "fs_tile6_black.jpg",
+    "crop": [
+     0,
+     0,
+     0.3333,
+     0.3333
+    ],
+    "what": "Officers’ bathrooms: black and cream, a guess"
+   }
+  ]
+ },
+ {
+  "id": "third-tile",
+  "kind": "floor",
+  "name": "Cross tile of the third class rooms",
+  "room": "general3",
+  "where": "General room in red, smoking room in green, after entrance and stairs in black",
+  "what": "Linoleum tiles of nine inches, laid cornerwise: a cross of four lobed arms round a dot, inside a frame, light and dark changing places. The drawing is the average of eighty tiles in photographs of Olympic. The colours rest on modern lists and on tiles that survive from Olympic, and the lists do not agree.",
+  "pattern": "O",
+  "colour": "L",
+  "guess": "which colour lay in which room",
+  "evidence": [
+   {
+    "source": "Photograph of the third class general room on Olympic",
+    "link": "https://commons.wikimedia.org/wiki/File:3rd_class_lounge_Olympic.jpg"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s third class smoking room, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20507"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s third class entrance, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20508"
+   },
+   {
+    "source": "titanic-ma.weebly.com, a model maker’s floor patterns",
+    "link": "https://titanic-ma.weebly.com/floor-patterns.html"
+   },
+   {
+    "source": "Titanic Museum, Indian Orchard, linoleum tile from Olympic",
+    "link": "https://www.titanicmuseum.org/artefacts/rms-olympic-second-class-linoleum-tile/"
+   },
+   {
+    "source": "Wikipedia, Second- and third-class facilities on the Titanic",
+    "link": "https://en.wikipedia.org/wiki/Second-_and_third-class_facilities_on_the_Titanic"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Tile colour in 3rd class open space” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/tile-colour-in-3rd-class-open-space.17292/"
+   }
+  ],
+  "tex": "g3_tile_red.jpg",
+  "crop": [
+   0,
+   0,
+   0.25,
+   0.25
+  ],
+  "photo": "research/pages/298.jpg",
+  "card": "tiles",
+  "more": [
+   {
+    "tex": "g3_tile_green.jpg",
+    "crop": [
+     0,
+     0,
+     0.25,
+     0.25
+    ],
+    "what": "Smoking room: green",
+    "room": "smoke3",
+    "card": "tiles"
+   },
+   {
+    "tex": "g3_tile_black.jpg",
+    "crop": [
+     0,
+     0,
+     0.25,
+     0.25
+    ],
+    "what": "Entrance and stairs: black",
+    "room": "stair3",
+    "card": "tiles"
+   }
+  ],
+  "photo_web": "photos/general3_lemere.jpg"
+ },
+ {
+  "id": "dining3-floor",
+  "kind": "floor",
+  "name": "Seamless floor of the third class dining saloon",
+  "room": "dining3",
+  "where": "Both rooms of the third class dining saloon on F Deck",
+  "what": "A magnesia cement spread over the steel with a trowel, without a joint. The builders’ journal names such a composition, Harding’s Litosilo, for the decks of both ships. The photograph of Olympic shows the floor plain and dark, the brochure’s drawing a dull, brownish red.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact red-brown; that the composition lay bare here",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 22",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s third class dining saloon, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20506"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   }
+  ],
+  "tex": "d3_floor.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/297_full.jpg",
+  "card": "d3-floor",
+  "photo_web": "photos/dining3_lemere.jpg"
+ },
+ {
+  "id": "third-coverlet",
+  "kind": "cloth",
+  "name": "Coverlets of third class",
+  "room": "deckD4#1",
+  "where": "Berths of the third class cabins: the dark cover in the four berth cabins of F and G Deck and in five cabins of E Deck, the red and cream one in the others",
+  "what": "Two covers lie on our berths. The red and cream one is redrawn from a cotton cover with the date 1911 woven into it: a belt lettered White Star Line runs round the company’s flag, among daisies and leaves on fine stripes. Its owner believes that both ships had such covers. The dark one follows the Byron Company’s photograph of a cabin on Olympic. We laid the two corners that show flat by calculation and redrew the frame, stems and leaves; the middle of the pattern is ours.",
+  "pattern": "L",
+  "colour": "L",
+  "guess": "that Titanic carried either; which cabin had which; the red of the dark cover, and its middle",
+  "evidence": [
+   {
+    "source": "Jonathan Quayle, The Pursers Locker, on White Star blankets and coverlets, 15 July 2018",
+    "link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “White Star Line blankets” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/white-star-line-blankets.14543/"
+   },
+   {
+    "source": "Byron Company, photograph of a third class cabin on Olympic",
+    "link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg"
+   }
+  ],
+  "tex": "fs_cover.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/c_3rdcabin.jpg",
+  "card": "Woven in red and cream, 1911",
+  "photo_web": "pics/third.jpg",
+  "more": [
+   {
+    "tex": "fs_cover2.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "The dark cover, after the Byron Company’s photograph",
+    "room": "deckE2#15",
+    "card": "What one photograph shows"
+   }
+  ]
+ },
+ {
+  "id": "third-check",
+  "kind": "cloth",
+  "name": "Checked pillows and other small cloths",
+  "room": "deckE2#15",
+  "where": "Pillows of third class; mattress ticking and towels of the cabins",
+  "what": "A dark and white check covers the pillow in the Byron Company’s photograph of a cabin on Olympic. The blue is a guess. White towels with a red stripe are in White Star’s own coloured picture of such a cabin; the striped ticking of the mattresses is our own.",
+  "pattern": "O",
+  "colour": "G",
+  "guess": "the blue; the ticking altogether",
+  "evidence": [
+   {
+    "source": "Byron Company, photograph of a third class cabin on Olympic",
+    "link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg"
+   },
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   }
+  ],
+  "tex": "fs_small.jpg",
+  "crop": [
+   0,
+   0,
+   0.25,
+   0.5
+  ],
+  "photo": "research/refs2/c_3rdcabin.jpg",
+  "card": "Checked pillows",
+  "more": [
+   {
+    "tex": "fs_small.jpg",
+    "crop": [
+     0.5,
+     0,
+     0.75,
+     1
+    ],
+    "what": "Towel with a red stripe"
+   },
+   {
+    "tex": "fs_small.jpg",
+    "crop": [
+     0.75,
+     0,
+     1,
+     0.5
+    ],
+    "what": "Mattress ticking, a guess"
+   }
+  ]
+ },
+ {
+  "id": "third-cabin-floor",
+  "kind": "floor",
+  "name": "Plain floor of the third class cabins",
+  "room": "deckE2#15",
+  "where": "Third class cabins",
+  "what": "A plain floor without a pattern, brick red-brown in the picture of White Star’s brochure. The photograph of a cabin on Olympic shows it plain, with one seam. One modern writer says salmon pink linoleum, another bare composition.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact red-brown; linoleum or composition",
+  "evidence": [
+   {
+    "source": "White Star Line, Danish brochure “Olympic og Titanic”, about 1911, Library of Congress",
+    "link": "http://hdl.loc.gov/loc.wdl/wdl.11257"
+   },
+   {
+    "source": "Byron Company, photograph of a third class cabin on Olympic",
+    "link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg"
+   },
+   {
+    "source": "Wikipedia, Second- and third-class facilities on the Titanic",
+    "link": "https://en.wikipedia.org/wiki/Second-_and_third-class_facilities_on_the_Titanic"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Litosilo” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/17491/"
+   }
+  ],
+  "tex": "c_lino.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/c_3rdcabin.jpg",
+  "card": "What one photograph shows"
+ },
+ {
+  "id": "teak-seats",
+  "kind": "wood",
+  "name": "Teak of the long seats",
+  "room": "general3",
+  "where": "Settees, chairs and tables of the third class general room and smoking room",
+  "what": "“The furniture is of teak”, says the builders’ journal. The slats, about an inch wide, bend from the back into the seat in one curve, as in photographs of Olympic. There was no upholstery in third class. The same “warm coloured teak” lined the cooling room of the baths.",
+  "pattern": "O",
+  "colour": "P",
+  "guess": "the exact tone",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, pp. 84 and 100",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Bedford Lemere, photograph of Olympic’s third class smoking room, 1911, National Maritime Museum",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20507"
+   },
+   {
+    "source": "Photograph of the third class general room on Olympic",
+    "link": "https://commons.wikimedia.org/wiki/File:3rd_class_lounge_Olympic.jpg"
+   }
+  ],
+  "tex": "tb_teak.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/pages/298.jpg",
+  "card": "settee"
+ },
+ {
+  "id": "captain-rep",
+  "kind": "cloth",
+  "name": "Red trellis rep of the captain’s chairs",
+  "room": "officers",
+  "where": "Easy chairs and settee of Captain Smith’s sitting room",
+  "what": "A ribbed cloth with a trellis in red. Olympic’s sale list of 1935 names easy chairs in “red trellis rep” in the captain’s sitting room, and ours is drawn from those words alone. How old the cloth was then nobody says. The builder’s notes for Titanic mention a full carpet; its pattern is ours.",
+  "pattern": "L",
+  "colour": "L",
+  "guess": "the whole drawing; that Titanic’s was the same; the carpet",
+  "evidence": [
+   {
+    "source": "Olympic’s sale catalogue, Knight, Frank & Rutley, 1935 (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/store/product/1935-olympic-dispersal-auction-catalogue/"
+   }
+  ],
+  "tex": "of_rep.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "of-captain",
+  "more": [
+   {
+    "tex": "of_cap.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Captain’s carpet, a guess"
+   }
+  ]
+ },
+ {
+  "id": "officers-moquette",
+  "kind": "cloth",
+  "name": "Cloths of the officers’ cabins",
+  "room": "officers",
+  "where": "Settees, rugs, curtains and beds of the officers",
+  "what": "Nobody wrote down a single cloth of the officers’ cabins. Navy moquette with a cream scroll, the rug and the rose cretonne at the windows are our own designs. Only the white cover with star and garter has a model, a company cover used on Olympic.",
+  "pattern": "G",
+  "colour": "G",
+  "guess": "everything but the white cover",
+  "evidence": [
+   {
+    "source": "titanicpages.com, the officers’ quarters",
+    "link": "https://www.titanicpages.com/officersquarters"
+   },
+   {
+    "source": "Jonathan Quayle, The Pursers Locker, on White Star blankets and coverlets, 15 July 2018",
+    "link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+   }
+  ],
+  "tex": "of_moq.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "of-cloth",
+  "more": [
+   {
+    "tex": "of_rug.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Rug"
+   },
+   {
+    "tex": "of_cret.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Cretonne of the window curtains"
+   },
+   {
+    "tex": "of_quilt.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "White cover, after one from Olympic",
+    "relief": "of_quilt_n.jpg"
+   }
+  ]
+ },
+ {
+  "id": "boatdeck-carpet",
+  "kind": "carpet",
+  "name": "Green carpet of the cabins on the Boat Deck",
+  "room": "officers",
+  "where": "First class cabins T, U, W, X, Y and Z behind the officers’ rooms",
+  "what": "No picture shows these six cabins, which only Titanic had in this place, and no paper names their carpet. We laid the green one of which a piece survives in Greenwich: wool cut pile, crosses of four leafy husks with small dots between them. That piece is said to come from a cabin on C Deck. That the cabins up here had the same is a guess.",
+  "pattern": "G",
+  "colour": "G",
+  "guess": "that this carpet lay here at all",
+  "evidence": [
+   {
+    "source": "Piece of carpet from a Titanic stateroom, National Maritime Museum, ZBA3038",
+    "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-262679"
+   }
+  ],
+  "tex": "sf_trel.jpg",
+  "crop": [
+   0,
+   0,
+   0.4286,
+   0.375
+  ],
+  "photo": "research/pages/283_full.jpg",
+  "card": "of-first"
+ },
+ {
+  "id": "galley-floor",
+  "kind": "tile",
+  "name": "Ribbed floor of the galley",
+  "room": "galley",
+  "where": "First and second class galley on D Deck, pantries and other wet working rooms",
+  "what": "No paper that we know says what lay on this floor. We chose red-brown tiles with fine ribs, so that feet do not slip. A photograph of 1920 shows a dark, ribbed floor in a pantry on Olympic.",
+  "pattern": "G",
+  "colour": "G",
+  "guess": "the whole floor",
+  "evidence": [
+   {
+    "source": "Photograph of a pantry on Olympic, 1920",
+    "link": "https://commons.wikimedia.org/wiki/File:Pantry_aboard_RMS_olympic.jpg"
+   }
+  ],
+  "tex": "fc_rib.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "",
+  "card": "ga-floor",
+  "more": [
+   {
+    "tex": "fc_tile.jpg",
+    "crop": [
+     0,
+     0,
+     0.5,
+     0.5
+    ],
+    "what": "White glazed tiles of pantries and wash rooms, a guess"
+   }
+  ]
+ },
+ {
+  "id": "composition-floor",
+  "kind": "floor",
+  "name": "Composition of the working passages",
+  "room": "deckF4#8",
+  "where": "Passages of crew and third class, store rooms and crew quarters",
+  "what": "Harding’s Litosilo, says the builders’ journal: a composition spread wet over the steel of every covered deck. Linoleum and carpet lay on top of it, and in plain rooms it was left bare. The red-brown is a guess, and so are the plain linoleum and the small tiles we laid in second class passages and lavatories.",
+  "pattern": "P",
+  "colour": "G",
+  "guess": "the red-brown; where it was left bare; the other three floors",
+  "evidence": [
+   {
+    "source": "The Shipbuilder, special number on Olympic and Titanic, June 1911, p. 22",
+    "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+   },
+   {
+    "source": "Photograph of a passage on Olympic’s E Deck",
+    "link": "https://commons.wikimedia.org/wiki/File:E_Deck_corridor_Olympic.jpg"
+   },
+   {
+    "source": "Encyclopedia Titanica forum, thread “Litosilo” (seen only as a search extract)",
+    "link": "https://www.encyclopedia-titanica.org/community/threads/17491/"
+   }
+  ],
+  "tex": "fc_comp.jpg",
+  "crop": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "photo": "research/refs2/s2_ecorr.jpg",
+  "card": "A floor spread wet",
+  "more": [
+   {
+    "tex": "fs_lino.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "what": "Second class passages: plain red-brown linoleum, a guess"
+   },
+   {
+    "tex": "fs_lavtile.jpg",
+    "crop": [
+     0,
+     0,
+     0.3333,
+     0.3333
+    ],
+    "what": "Second class lavatories: small tiles, a guess"
+   },
+   {
+    "tex": "fc_oct.jpg",
+    "crop": [
+     0,
+     0,
+     0.3333,
+     0.3333
+    ],
+    "what": "Wash rooms: small octagons, a guess"
+   }
+  ]
+ },
+ {
+  "id": "desk-leather",
+  "kind": "leather",
+  "name": "Red-brown leather of desks and office chairs",
+  "room": "officers",
+  "where": "Round backed chairs in the officers’ quarters; tops and blotters of some writing tables in first class cabins",
+  "what": "No paper that we know of names the leather on these seats and desks. We chose a plain red-brown. Both the kind and the colour are a guess.",
+  "pattern": "G",
+  "colour": "G",
+  "guess": "the whole leather",
+  "evidence": [
+   {
+    "source": "titanicpages.com, the officers’ quarters",
+    "link": "https://www.titanicpages.com/officersquarters"
+   }
+  ],
+  "tex": "s_leather.jpg",
+  "crop": [
+   0,
+   0,
+   0.5,
+   0.5
+  ],
+  "photo": "",
+  "card": "of-cloth"
+ }
+]

@@ -1,0 +1,1277 @@
+[
+ {
+  "space": "saloon",
+  "card": "Oak chairs",
+  "field": "text",
+  "new": "<p>On many older liners the dining chairs were fixed to the floor. In the photograph of Olympic these stand loose, as they would in a hotel. They are oak, covered in green leather, and a close row of brass nails holds the leather down.</p>",
+  "why": "The leather in the room is now green. The brochure never described its colour."
+ },
+ {
+  "space": "saloon",
+  "card": "Oak chairs",
+  "field": "why",
+  "new": "White Star’s own picture shows green leather, and the surviving chairs from Olympic are green. A few writers think Titanic’s may have been reddish, but nobody has shown proof. The shape is measured from the 1911 photograph of Olympic and from a surviving chair. The exact green is our choice.",
+  "why": "The old text gave the brochure as the source for reddish brown leather. Page 8 of the brochure gives no colour at all."
+ },
+ {
+  "space": "saloon",
+  "card": "Oak chairs",
+  "field": "src",
+  "new": "White Star Line colour picture, about 1911; surviving Olympic chairs shown by Henry Aldridge & Son and by luxurylinerrow.com; Underwood & Underwood, about 1911.",
+  "why": "Names the real evidence for the green."
+ },
+ {
+  "space": "saloon",
+  "card": "The laid table",
+  "field": "text",
+  "new": "<p>White cloths, folded napkins, silver and small lamps with crimson shades. A bugle call told passengers that dinner was ready.</p>",
+  "why": "The colour of the shades is now known from a company picture."
+ },
+ {
+  "space": "saloon",
+  "card": "The laid table",
+  "field": "why",
+  "new": "The cloths, napkins and lamps are in a photograph of Olympic. The red shades are in White Star’s own colour picture, which was painted for both ships. The roses, the bread rolls and the exact place settings are guesses.",
+  "why": "The red shades are no longer a guess."
+ },
+ {
+  "space": "saloon",
+  "card": "The laid table",
+  "field": "src",
+  "new": "Photograph of Olympic, 1911, Bain Collection; White Star Line colour picture, about 1911.",
+  "why": "Adds the source for the shades."
+ },
+ {
+  "space": "saloon",
+  "card": "The patterned floor",
+  "field": "why",
+  "new": "The pattern is traced from a photograph of Olympic, where it repeats about every 22 inches. The colours are those of pieces of Titanic’s floor seen on the sea bed: deep blue, red and yellow ochre. How deep the blue was is still argued about. Which shape in the pattern had which colour is our reading of the photograph.",
+  "why": "The floor now has the colours of the pieces on the wreck. The “colour plate” it was guided by turned out to be tinted in modern times."
+ },
+ {
+  "space": "saloon",
+  "card": "The patterned floor",
+  "field": "src",
+  "new": "Underwood & Underwood, about 1911; Ken Marschall’s account of the pieces on the wreck, marconigraph.com and Encyclopedia Titanica.",
+  "why": "Replaces a plate that was not printed in colour."
+ },
+ {
+  "space": "saloon",
+  "card": "The window bays",
+  "field": "why",
+  "new": "The bays are on the 1911 plan, and a picture printed that year shows one. The leaded pattern is adapted from it. The pale yellow of the glass is in White Star’s own colour picture.",
+  "why": "The Shipbuilder’s plate was printed in one colour. The coloured copies were tinted later."
+ },
+ {
+  "space": "saloon",
+  "card": "The window bays",
+  "field": "src",
+  "new": "The Shipbuilder, 1911, plan and printed picture; White Star Line colour picture, about 1911.",
+  "why": "Same reason."
+ },
+ {
+  "space": "saloon",
+  "new_card": {
+   "name": "White damask",
+   "at": [
+    -8.6,
+    57.4,
+    2.75
+   ],
+   "text": "<p>Look along the cloth rather than straight down at it. The pattern of damask is woven in, white on white, so it only shows where the light catches it.</p><p>A White Star napkin that still exists is 22 inches square, with small stars and a border of scrolls. The cloths and napkins here use that pattern.</p>",
+   "grade": "O",
+   "source": "Surviving White Star Line napkin, whitestarlines.co.uk; photograph of Olympic laid for a meal, 1911, Bain Collection.",
+   "why": "For Titanic we know only that the linen was White Star’s. White cloths and folded napkins are in the photograph of Olympic. Nobody can say in which year the surviving napkin was woven, so the stars are a fair match and not proof.",
+   "from": [
+    -5.4,
+    52.8,
+    0
+   ]
+  }
+ },
+ {
+  "space": "saloon",
+  "new_card": {
+   "name": "The china",
+   "at": [
+    8.6,
+    48.2,
+    2.75
+   ],
+   "text": "<p>Plates with this turquoise and brown border, a line of gold and the White Star flag have been raised from the wreck. Collectors call the pattern “Crown”.</p>",
+   "grade": "O",
+   "source": "Recovered china described at marconigraph.com; The Ship Magnificent, chapter 27.",
+   "why": "The colours and the flag are Titanic’s own. Our border is a simpler drawing of the real one, and we do not know which tables had this pattern and which had a smaller one that was also on board.",
+   "from": [
+    5.2,
+    46.6,
+    0
+   ]
+  }
+ },
+ {
+  "space": "saloon",
+  "card": "Dinner for five hundred",
+  "field": "why",
+  "new": "The size, the walls and the text come from The Shipbuilder of 1911, which covers both ships and gives 532 seats. White Star’s own printed plan of Titanic is from December 1911 and shows a little more: we counted 115 tables and 554 chairs. Every table and chair here stands where that plan puts it.",
+  "why": "The room now follows Titanic’s own plan, chair by chair."
+ },
+ {
+  "space": "saloon",
+  "card": "Dinner for five hundred",
+  "field": "src",
+  "new": "The Shipbuilder, 1911; White Star Line, plan of first class accommodation of Titanic, December 1911.",
+  "why": "Names the plan of Titanic."
+ },
+ {
+  "space": "saloon",
+  "card": "To the kitchens",
+  "field": "at",
+  "new": [
+   13.3,
+   0.3,
+   4.4
+  ],
+  "why": "The doors now stand where the plan of Titanic draws them."
+ },
+ {
+  "space": "saloon",
+  "card": "To the kitchens",
+  "field": "why",
+  "new": "White Star’s plan of Titanic shows one pair of doors here on each side, close to the casing. The pantry beyond is not built, so they stay shut. Their panels are a guess.",
+  "why": "There were two pairs on each side before, one of them where tables stood."
+ },
+ {
+  "space": "saloon",
+  "card": "To the kitchens",
+  "field": "src",
+  "new": "White Star Line, plan of first class accommodation of Titanic, December 1911; The Shipbuilder deck plan, 1911.",
+  "why": "Names the plan of Titanic."
+ },
+ {
+  "space": "saloon",
+  "new_card": {
+   "name": "The mahogany doors",
+   "at": [
+    13.3,
+    113.9,
+    4.7
+   ],
+   "text": "<p>These doors are mahogany, with a bronze grille in front of the glass, brass handles and brass push plates. They led to the reception room. Doors like them have been seen on the wreck.</p>",
+   "grade": "O",
+   "source": "Pictures from the wreck described at marconigraph.com; White Star Line, plan of first class accommodation of Titanic, December 1911; photograph of Olympic, Bain Collection.",
+   "why": "The wood, the bronze and the brass are known from Titanic herself. Their place comes from the plan of Titanic, and the oval in the grille from a photograph of Olympic. The small scrolls around the oval are our own drawing.",
+   "from": [
+    13.3,
+    107.6,
+    0
+   ]
+  }
+ },
+ {
+  "space": "saloon",
+  "card": "Oak chairs",
+  "field": "at",
+  "new": [
+   7.6,
+   45.9,
+   2.9
+  ],
+  "why": "The chairs stand where the plan of Titanic puts them."
+ },
+ {
+  "space": "saloon",
+  "card": "The laid table",
+  "field": "at",
+  "new": [
+   -8.6,
+   48.2,
+   3.2
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "saloon",
+  "card": "The laid table",
+  "field": "from",
+  "new": [
+   -4.4,
+   51.0,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "saloon",
+  "card": "Oak chairs",
+  "field": "from",
+  "new": [
+   5.0,
+   43.6,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "The foot of the stairs",
+  "field": "at",
+  "new": [
+   0,
+   -14.6,
+   5.4
+  ],
+  "why": "The staircase stands 3.4 ft further forward, where the plans put it."
+ },
+ {
+  "space": "recep",
+  "card": "The foot of the stairs",
+  "field": "from",
+  "new": [
+   3.6,
+   -21.9,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "The foot of the stairs",
+  "field": "look",
+  "new": [
+   0,
+   -13,
+   5
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "The foot of the stairs",
+  "field": "why",
+  "new": "The candelabrum, the oak posts and the curl of the handrail follow photographs of Olympic. When her fittings were sold in 1935, the list gave the candelabrum 21 lights. How the 21 are arranged here is our reading of the photograph.",
+  "why": "The number of lights is not a guess any more."
+ },
+ {
+  "space": "recep",
+  "card": "The foot of the stairs",
+  "field": "src",
+  "new": "William Rau, photograph of Olympic, 1911; Harland & Wolff photograph, 1913; list of the 1935 sale of Olympic’s fittings, quoted at rmsolympic.org.",
+  "why": "Names the sale of 1935."
+ },
+ {
+  "space": "recep",
+  "card": "The tapestry",
+  "field": "at",
+  "new": [
+   0,
+   -29.4,
+   6
+  ],
+  "why": "New place of the wall, after the plan."
+ },
+ {
+  "space": "recep",
+  "card": "The tapestry",
+  "field": "from",
+  "new": [
+   2.6,
+   -23.4,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "The tapestry",
+  "field": "text",
+  "new": "<p>This was the first thing passengers saw as they came down the stairs. White Star called it fine French tapestry, adapted from a hunting series named “Chasse de Guise”. It was woven at Aubusson, with a border of red and gold.</p>",
+  "why": "Adds the place where it was woven."
+ },
+ {
+  "space": "recep",
+  "card": "The tapestry",
+  "field": "why",
+  "new": "The size, the border and the light and dark parts of the picture are taken from a photograph of Olympic. The photograph is too soft to show the huntsmen, so we filled the scene with small woven leaves and invented no figure. The shades of green and brown are a guess, helped by White Star’s own picture.",
+  "why": "Says plainly which part of the picture is ours."
+ },
+ {
+  "space": "recep",
+  "card": "The tapestry",
+  "field": "src",
+  "new": "White Star Line brochure, 1911; The Shipbuilder, 1911; William Rau, photographs of Olympic, 1911; White Star Line colour picture, about 1911.",
+  "why": "Names all sources."
+ },
+ {
+  "space": "recep",
+  "card": "Wicker chairs and small tables",
+  "field": "at",
+  "new": [
+   31.0,
+   -24.3,
+   2.9
+  ],
+  "why": "The seats now follow Titanic’s own plan."
+ },
+ {
+  "space": "recep",
+  "card": "Wicker chairs and small tables",
+  "field": "from",
+  "new": [
+   26.3,
+   -27.0,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "Wicker chairs and small tables",
+  "field": "text",
+  "new": "<p>The room was used for afternoon tea, music and coffee after dinner. Padded cane armchairs stood around small tables, with deep sofas along the walls.</p><p>The cane furniture of both ships came from Van Vliet in The Hague. A Dutch newspaper said so in April 1912.</p>",
+  "why": "Adds the maker."
+ },
+ {
+  "space": "recep",
+  "card": "Wicker chairs and small tables",
+  "field": "why",
+  "new": "Every chair stands where White Star’s plan of Titanic draws it. The bands of close and open weave and the scrolling leaf in the cloth are copied from photographs of Olympic. The green is in White Star’s own colour picture. The exact shade, and the two high-backed chairs beside the tapestry, are our reading.",
+  "why": "The green is documented by a company picture, the places by the plan of Titanic."
+ },
+ {
+  "space": "recep",
+  "card": "Wicker chairs and small tables",
+  "field": "src",
+  "new": "White Star Line, plan of first class accommodation of Titanic, December 1911; William Rau, photographs of Olympic, 1911; White Star Line colour picture, about 1911; Dutch newspaper, April 1912.",
+  "why": "Names all sources."
+ },
+ {
+  "space": "recep",
+  "card": "What Mrs Lines heard",
+  "field": "from",
+  "new": [
+   -34.2,
+   -10.2,
+   0
+  ],
+  "why": "Clear of the chairs in their new places."
+ },
+ {
+  "space": "recep",
+  "card": "The grand piano",
+  "field": "at",
+  "new": [
+   41.5,
+   -8.1,
+   3.9
+  ],
+  "why": "Titanic’s plan of December 1911 draws the piano in the forward corner."
+ },
+ {
+  "space": "recep",
+  "card": "The grand piano",
+  "field": "from",
+  "new": [
+   36.4,
+   -9.2,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "The grand piano",
+  "field": "why",
+  "new": "White Star’s plan of Titanic draws the piano here, in the forward corner. Its case is plain in this model because we have not found a clear photograph of it.",
+  "why": "Names the plan of Titanic."
+ },
+ {
+  "space": "recep",
+  "card": "The grand piano",
+  "field": "src",
+  "new": "White Star Line, plan of first class accommodation of Titanic, December 1911; Steinway & Sons.",
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "Windows that survived",
+  "field": "why",
+  "new": "The windows are known from photographs, a picture printed in 1911 and the wreck itself. The pattern in the glass is adapted from the printed picture, not copied line for line.",
+  "why": "The Shipbuilder’s plate was printed in one colour. The coloured copies were tinted later."
+ },
+ {
+  "space": "recep",
+  "card": "The gangway doors",
+  "field": "at",
+  "new": [
+   -20.0,
+   11.6,
+   5
+  ],
+  "why": "The wall stands where the plan puts it."
+ },
+ {
+  "space": "recep",
+  "card": "The gangway doors",
+  "field": "from",
+  "new": [
+   -18.4,
+   6.4,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "The gangway doors",
+  "field": "why",
+  "new": "The order is in Lightoller’s testimony, though he spoke of E Deck. This lobby is drawn plainly, after the deck plan alone, and the doors in the ship’s side are not built yet.",
+  "why": "Says what is drawn here now."
+ },
+ {
+  "space": "recep",
+  "card": "Down to E Deck",
+  "field": "at",
+  "new": [
+   9.6,
+   1.0,
+   1.6
+  ],
+  "why": "The staircase stands 3.4 ft further forward, where the plans put it."
+ },
+ {
+  "space": "recep",
+  "card": "Down to E Deck",
+  "field": "from",
+  "new": [
+   14.4,
+   0.6,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "Down to E Deck",
+  "field": "text",
+  "new": "<p>One more flight, plainer and narrower, went down from here to the cabins on E Deck. You reach it from either side, and the two short flights meet on a small landing under the big stairs.</p>",
+  "why": "The flight is drawn now."
+ },
+ {
+  "space": "recep",
+  "card": "Down to E Deck",
+  "field": "why",
+  "new": "The steps are drawn after the 1911 plans of D and E Deck. We know no photograph of them, so the wood and iron follow the stairs above.",
+  "why": "The flight is drawn now."
+ },
+ {
+  "space": "recep",
+  "card": "A picture on the landing",
+  "field": "at",
+  "new": [
+   0,
+   3.1,
+   11.6
+  ],
+  "why": "The wall stands 3.4 ft further forward, where the plans put it."
+ },
+ {
+  "space": "recep",
+  "card": "A picture on the landing",
+  "field": "from",
+  "new": [
+   2.2,
+   -1.4,
+   7
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "card": "The purser’s office",
+  "field": "remove",
+  "new": true,
+  "why": "This is on C Deck and is told on the staircase now."
+ },
+ {
+  "space": "recep",
+  "card": "Where Andrews was last seen by Etches",
+  "field": "remove",
+  "new": true,
+  "why": "Same reason."
+ },
+ {
+  "space": "recep",
+  "new_card": {
+   "name": "The carpet",
+   "at": [
+    15.5,
+    -37.0,
+    0.1
+   ],
+   "text": "<p>This is Axminster, a woven carpet with a thick cut pile of wool. The Shipbuilder called it dark and richly coloured. The ovals filled with small flowers are measured on a photograph of Olympic.</p><p>The colour is where people disagree. White Star’s own picture shows crimson with a little gold, and we follow it. Some modern writers say green and gold.</p>",
+   "grade": "O",
+   "source": "The Shipbuilder, 1911; William Rau, photographs of Olympic, 1911; White Star Line colour picture, about 1911.",
+   "why": "The weave is documented for both ships and the pattern comes from Olympic. Nobody has found proof of the colour on Titanic, so the exact reds and golds are a guess.",
+   "from": [
+    14.0,
+    -41.5,
+    0
+   ]
+  }
+ },
+ {
+  "space": "recep",
+  "new_card": {
+   "name": "Sofas and loose cushions",
+   "at": [
+    -0.5,
+    -28.2,
+    1.9
+   ],
+   "text": "<p>Twelve deep sofas stand where Titanic’s plan draws them. Their cover is a puzzle. White Star’s picture shows cream cloth with flowers. A photograph of Olympic shows dark cloth with paler flowers, and later writers speak of green silk damask.</p><p>Here it is green damask. The flowers are woven in shiny and dull threads, so they come and go as you walk past.</p>",
+   "grade": "G",
+   "source": "White Star Line, plan of first class accommodation of Titanic, December 1911; William Rau, photographs of Olympic, 1911; White Star Line colour picture, about 1911.",
+   "why": "The places are Titanic’s own. The cover is our choice between sources that do not agree, and the shade is a guess. The rust and blue of the loose cushions are in White Star’s picture.",
+   "from": [
+    -3.6,
+    -24.4,
+    0
+   ]
+  }
+ },
+ {
+  "space": "recep",
+  "new_card": {
+   "name": "The rug by the stairs",
+   "at": [
+    3.0,
+    -21.2,
+    0.2
+   ],
+   "text": "<p>White Star’s colour picture shows an Oriental rug in this place, dark in the middle with a paler border, lying on top of the carpet.</p><p>William Rau’s photograph of Olympic shows something plainer: a ribbed runner about three and a half feet wide, laid across the foot of the stairs. Titanic may have had either.</p>",
+   "grade": "G",
+   "source": "White Star Line colour picture, about 1911; William Rau, photograph of Olympic, 1911.",
+   "why": "The rug and its dark middle follow White Star’s picture, which is too small to show the pattern. The flowers and stars are a guess, after Persian and Caucasian rugs of that time.",
+   "from": [
+    7.6,
+    -23.4,
+    0
+   ]
+  }
+ },
+ {
+  "space": "recep",
+  "new_card": {
+   "name": "White paint over mahogany",
+   "at": [
+    10.3,
+    -21.0,
+    5.2
+   ],
+   "text": "<p>The walls and pillars look like plaster, but they are carved wood painted white. Pictures from the wreck show that the wood under the paint is mahogany.</p><p>Look closely at this pillar. Scales, straps and little egg shapes are carved into it, one kind for each part.</p>",
+   "grade": "O",
+   "source": "Pictures from the wreck described at marconigraph.com; William Rau, photograph of Olympic, 1911; The Shipbuilder, 1911.",
+   "why": "The wood and the white paint are known from Titanic herself. The carving on the pillars is measured on a photograph of Olympic.",
+   "from": [
+    13.0,
+    -24.6,
+    0
+   ]
+  }
+ },
+ {
+  "space": "lounge",
+  "card": "The fireplace",
+  "field": "text",
+  "new": "<p>The White Star brochure praised the room’s “homelike fireplace”. The furniture plan shows it in the middle of the forward wall, with easy chairs drawn up around it.</p><p>When Olympic’s fittings were sold in 1935, the list described a mantel of grey marble with a mirror above it, an iron back with lilies, and an electric fire.</p>",
+  "why": "The old card said nothing was known about the fireplace. The sale list of the sister ship describes it."
+ },
+ {
+  "space": "lounge",
+  "card": "The fireplace",
+  "field": "why",
+  "new": "Its place is on the plan. The grey marble, the mirror and the iron back come from the sale list of Olympic. We have not found a clear photograph, so the shapes are ours, and the glowing coals stand in for the electric fire.",
+  "why": "Same reason."
+ },
+ {
+  "space": "lounge",
+  "card": "The fireplace",
+  "field": "src",
+  "new": "The Shipbuilder, 1911, Fig. 80; White Star Line brochure, 1911; sale list of Olympic, 1935, at rmsolympic.org.",
+  "why": "Names the list."
+ },
+ {
+  "space": "lounge",
+  "card": "The fireplace",
+  "field": "grade",
+  "new": "S",
+  "why": "A later list describes it, so it is more than a guess."
+ },
+ {
+  "space": "lounge",
+  "card": "The bookcase",
+  "field": "why",
+  "new": "The curve is on the plan, and the bookcase follows the photograph. The sale list of Olympic from 1935 calls it mahogany with gilt mounts. The books are invented.",
+  "why": "The wood is known from the list."
+ },
+ {
+  "space": "lounge",
+  "card": "The bookcase",
+  "field": "src",
+  "new": "Photograph by Robert Welch, 1911; The Shipbuilder, 1911, Fig. 80; sale list of Olympic, 1935, at rmsolympic.org.",
+  "why": "Names the list."
+ },
+ {
+  "space": "lounge",
+  "card": "After Versailles",
+  "field": "why",
+  "new": "The style and its source are printed. The panels follow the photograph, but the real carving was finer than ours, which is our own drawing. The colour is that of light oak, like the carved piece from this room that is kept in Halifax.",
+  "why": "The shade of the oak is known from the piece that survived."
+ },
+ {
+  "space": "lounge",
+  "card": "After Versailles",
+  "field": "src",
+  "new": "The Shipbuilder, 1911; photograph by Robert Welch, 1911; Maritime Museum of the Atlantic.",
+  "why": "Names the museum."
+ },
+ {
+  "space": "lounge",
+  "card": "After Versailles",
+  "field": "at",
+  "new": [
+   -20.6,
+   49.9,
+   4.3
+  ],
+  "why": "The carving can be seen best on this pier, the one in front in the photograph."
+ },
+ {
+  "space": "lounge",
+  "card": "After Versailles",
+  "field": "from",
+  "new": [
+   -18.4,
+   54.0,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "lounge",
+  "card": "A piece that survived",
+  "field": "at",
+  "new": [
+   -14.0,
+   0.5,
+   8.2
+  ],
+  "why": "The door stands a little nearer the middle."
+ },
+ {
+  "space": "lounge",
+  "card": "A piece that survived",
+  "field": "from",
+  "new": [
+   -14.0,
+   5.4,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "lounge",
+  "card": "Every chair in its place",
+  "field": "why",
+  "new": "The positions are read from the printed plan, and the shapes follow the photograph of Olympic. Which kind of seat stood at which table is our reading where the photograph does not show it. The photograph shows the wood of the frames and tables dark and polished, so the mahogany is a guess.",
+  "why": "The green cloth is no longer a guess and has its own card."
+ },
+ {
+  "space": "lounge",
+  "card": "Every chair in its place",
+  "field": "src",
+  "new": "The Shipbuilder, 1911, Fig. 80; photograph by Robert Welch, 1911; White Star Line brochure, 1911.",
+  "why": "Names the photograph."
+ },
+ {
+  "space": "lounge",
+  "card": "The leaded windows",
+  "field": "why",
+  "new": "The bays are on the plan. In the photograph the panes are tall and narrow, set in lead, with an oval above. A later description of Olympic has painted women with musical instruments in the upper glass. The small figures here are our own drawing of that.",
+  "why": "The windows now follow the photograph."
+ },
+ {
+  "space": "lounge",
+  "card": "The leaded windows",
+  "field": "src",
+  "new": "The Shipbuilder, 1911, Fig. 80; photograph by Robert Welch, 1911; description of Olympic’s lounge at rmsolympic.org.",
+  "why": "Names the sources."
+ },
+ {
+  "space": "lounge",
+  "new_card": {
+   "name": "Green velvet",
+   "at": [
+    -17.7,
+    44.5,
+    2.5
+   ],
+   "text": "<p>The pattern of flowers and scrolls stands up as a soft pile on a smooth, paler ground.</p><p>We know the colour from someone who sat here. A passenger wrote a letter on board on 11 April 1912 and described the sofas and chairs as green and velvety.</p>",
+   "grade": "P",
+   "source": "Letter written on board Titanic, 11 April 1912, as shown by the auction trade; photograph of Olympic by Robert Welch, 1911.",
+   "why": "Green is Titanic’s own. The pattern is drawn after the photograph of Olympic, where it repeats about every two feet. The middle of the pattern is hidden there, so that part is ours, and so is the exact shade of green.",
+   "pic": [
+    "lounge.jpg",
+    "The velvet can be seen best on the chairs in front."
+   ],
+   "from": [
+    -14.0,
+    45.2,
+    0
+   ]
+  }
+ },
+ {
+  "space": "lounge",
+  "new_card": {
+   "name": "Pillows to sink into",
+   "at": [
+    -16.5,
+    41.3,
+    2.6
+   ],
+   "text": "<p>A survivor, Elmer Taylor, remembered the large green pillows on the sofas. In the photograph of Olympic they lie two to a sofa, in a silk with a net of curved ribbons and a small sprig in each space.</p>",
+   "grade": "S",
+   "source": "Elmer Taylor’s memories, as quoted on Encyclopedia Titanica; photograph of Olympic by Robert Welch, 1911.",
+   "why": "The green comes from a survivor, as later writers quote him. The net of ribbons is in the photograph of Olympic. The tones of green, the tassels and the cord are our choice.",
+   "pic": [
+    "lounge.jpg",
+    "Two of the pillows lie on the sofa at the right."
+   ],
+   "from": [
+    -14.0,
+    44.5,
+    0
+   ]
+  }
+ },
+ {
+  "space": "lounge",
+  "new_card": {
+   "name": "The carpet",
+   "at": [
+    -12.0,
+    42.7,
+    0.1
+   ],
+   "text": "<p>The brochure promised a “delicately shaded” carpet. In the photograph it is a net of fine, pale scrolling stems on a slightly darker ground, so quiet that you hardly notice it.</p><p>It was an Axminster, a carpet with a thick cut pile, woven in long strips and sewn together. Look for the seams.</p>",
+   "grade": "O",
+   "source": "White Star Line brochure, 1911; photograph of Olympic by Robert Welch, 1911.",
+   "why": "The weave is in the brochure, and the pattern is drawn after the photograph of Olympic. Nobody wrote the colour down in 1912. Later books say mostly green and gold, so our soft green is a guess.",
+   "from": [
+    -9.0,
+    46.0,
+    0
+   ]
+  }
+ },
+ {
+  "space": "lounge",
+  "new_card": {
+   "name": "Silk curtains",
+   "at": [
+    -31.1,
+    20.9,
+    5.4
+   ],
+   "text": "<p>Light curtains hung at the windows of the bays, tied back so that the daylight could come in.</p>",
+   "grade": "O",
+   "source": "Photograph of Olympic by Robert Welch, 1911.",
+   "why": "Their shape and the ties are in the photograph of Olympic. It shows them pale and thin, so silk is likely. The colour, a pale gold with a little green, is a guess.",
+   "from": [
+    -25.8,
+    20.6,
+    0
+   ]
+  }
+ },
+ {
+  "space": "palm",
+  "card": "A garden at sea",
+  "field": "why",
+  "new": "The trellis, the plants, the brackets and the lamps follow two old photographs. One is of Olympic, the other was printed in the papers in April 1912 and may show either ship. The green strips on a pale wall are in White Star’s own colour picture. The exact green is our choice: the picture shows it lighter, the photographs darker.",
+  "why": "The green strips on a cream wall are known from a company picture, they are not a guess."
+ },
+ {
+  "space": "palm",
+  "card": "A garden at sea",
+  "field": "src",
+  "new": "William Rau’s photograph of Olympic, 1911; press photograph of April 1912 in the Dutch national archive; White Star Line colour picture, about 1911; White Star Line brochure, 1911.",
+  "why": "Names the sources."
+ },
+ {
+  "space": "palm",
+  "card": "Wicker chairs",
+  "field": "text",
+  "new": "<p>Light refreshments were served at these small tables. The chairs and tables were cane, stained white, with open woven bands and a plaited edge.</p><p>Every seat has its own weave: close, open, or like a net. Walk up to one and look.</p>",
+  "why": "The cane is now woven strand by strand after the photographs."
+ },
+ {
+  "space": "palm",
+  "card": "Wicker chairs",
+  "field": "why",
+  "new": "The shapes and weaves are drawn after two old photographs, one of Olympic and one press picture that may show either ship. The positions are read from the printed plan. A specialist on the ship says the cane was stained white, and the photographs agree. Which kind of chair stood at which table is our reading.",
+  "why": "Says what is known."
+ },
+ {
+  "space": "palm",
+  "card": "Wicker chairs",
+  "field": "src",
+  "new": "William Rau’s photograph of Olympic, 1911; press photograph of April 1912 in the Dutch national archive; The Shipbuilder, 1911, Fig. 83; Daniel Klistorner for the white stain.",
+  "why": "Names the sources."
+ },
+ {
+  "space": "palm",
+  "new_card": {
+   "name": "The seat cushions",
+   "at": [
+    7.3,
+    17.9,
+    1.75
+   ],
+   "text": "<p>A loose, dark cushion lies in every chair. White Star’s own colour picture shows them red-brown, like leather.</p>",
+   "grade": "P",
+   "source": "White Star Line colour picture, about 1911; press photograph of April 1912 in the Dutch national archive.",
+   "why": "The colour comes from the company picture, which was painted for both ships. That the cushions were thick and dark, with a cord along the edge, is in the press photograph, which may show either ship. Leather is our reading, and so are the dark tops of the tables.",
+   "from": [
+    12.2,
+    16.5,
+    0
+   ]
+  }
+ },
+ {
+  "space": "palm",
+  "new_card": {
+   "name": "Tiles on the slant",
+   "at": [
+    10.9,
+    13.2,
+    0.1
+   ],
+   "text": "<p>Dark and light tiles, each 15 inches wide, run at an angle to the walls. It makes the room look less like a box.</p>",
+   "grade": "O",
+   "source": "William Rau’s photograph of Olympic, 1911; White Star Line colour picture, about 1911.",
+   "why": "The slant and the size are measured in the photograph of Olympic. The two tones follow White Star’s own colour picture. Later writers disagree: some say orange and white, others brown and beige.",
+   "from": [
+    10.7,
+    8.6,
+    0
+   ]
+  }
+ },
+ {
+  "space": "gym",
+  "card": "The punch bag",
+  "field": "remove",
+  "new": 1,
+  "why": "The punch bag and its board are in the photograph of Olympic. Welch’s photograph of Titanic’s own room shows that part of the floor without them, so they have gone."
+ },
+ {
+  "space": "gym",
+  "card": "Electric horse and camel",
+  "field": "at",
+  "new": [
+   2.95,
+   -41.35,
+   4.0
+  ],
+  "why": "New place, read from the photograph of Titanic."
+ },
+ {
+  "space": "gym",
+  "card": "Electric horse and camel",
+  "field": "look",
+  "new": [
+   2.6,
+   -39.5,
+   2.6
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "Electric horse and camel",
+  "field": "from",
+  "new": [
+   7.2,
+   -42.4,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "Electric horse and camel",
+  "field": "text",
+  "new": "<p>Passengers could go riding in mid-ocean. A motor in front of the saddle rocked the rider at a trot or a gallop. The White Star brochure promised “a most enjoyable ride on horse-back, regardless of the weather”.</p>",
+  "why": "The motor stands in front of the saddle in the photograph."
+ },
+ {
+  "space": "gym",
+  "card": "Electric horse and camel",
+  "field": "why",
+  "new": "Two saddles on iron posts stand at the far end of the room in the photograph of Titanic, each with a motor and a wire cage. They are small there, so the details are simplified. Later accounts call one of them a camel.",
+  "why": "Titanic’s own photograph shows them."
+ },
+ {
+  "space": "gym",
+  "card": "Electric horse and camel",
+  "field": "src",
+  "new": "Robert Welch’s photograph of Titanic’s gymnasium, March 1912; The Shipbuilder, 1911; White Star Line brochure, 1911.",
+  "why": "Names the photograph."
+ },
+ {
+  "space": "gym",
+  "card": "Electric horse and camel",
+  "field": "grade",
+  "new": "O",
+  "why": "It is in a photograph of Titanic herself."
+ },
+ {
+  "space": "gym",
+  "card": "The rowing machine",
+  "field": "at",
+  "new": [
+   7.98,
+   -18.9,
+   1.4
+  ],
+  "why": "New place, read from the photograph of Titanic."
+ },
+ {
+  "space": "gym",
+  "card": "The rowing machine",
+  "field": "from",
+  "new": [
+   8.6,
+   -13.4,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "The rowing machine",
+  "field": "text",
+  "new": "<p>Two people could row here at once. They sat facing each other on sliding seats, and each pulled a pair of short oars fixed to iron stands.</p><p>The machines came from Rossel, Schwarz and Co. of Wiesbaden, in Germany.</p>",
+  "why": "Titanic’s photograph shows a different machine from the one on Olympic."
+ },
+ {
+  "space": "gym",
+  "card": "The rowing machine",
+  "field": "why",
+  "new": "The frame, the seats and the four oars are measured in the photograph of Titanic. The small moving parts are simplified. The maker is named in The Shipbuilder.",
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "The rowing machine",
+  "field": "src",
+  "new": "Robert Welch’s photograph of Titanic’s gymnasium, March 1912; The Shipbuilder, 1911.",
+  "why": "Names the photograph."
+ },
+ {
+  "space": "gym",
+  "card": "The rowing machine",
+  "field": "pic",
+  "new": null,
+  "why": "The old picture shows Olympic’s machine."
+ },
+ {
+  "space": "gym",
+  "card": "The cycle race",
+  "field": "at",
+  "new": [
+   -0.4,
+   -11.2,
+   6.3
+  ],
+  "why": "New place, read from the photograph of Titanic."
+ },
+ {
+  "space": "gym",
+  "card": "The cycle race",
+  "field": "from",
+  "new": [
+   6.6,
+   -8.4,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "The cycle race",
+  "field": "text",
+  "new": "<p>Two fixed cycles stood in front of a dial five feet across. Once around was 440 yards, a quarter of a mile. As the riders pedalled, two hands ending in round discs showed how far each had gone.</p>",
+  "why": "The dial can be read in the photograph."
+ },
+ {
+  "space": "gym",
+  "card": "The cycle race",
+  "field": "why",
+  "new": "The numbers, the two hands and their discs, and the cycles are in the photograph of Titanic. It is black and white. Later accounts speak of a red and a blue pointer, so the discs are red and blue.",
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "The cycle race",
+  "field": "src",
+  "new": "Robert Welch’s photograph of Titanic’s gymnasium, March 1912; The Illustrated London News, 4 May 1912, for passengers cycling.",
+  "why": "Names the photograph."
+ },
+ {
+  "space": "gym",
+  "card": "The cycle race",
+  "field": "grade",
+  "new": "O",
+  "why": "It is in a photograph of Titanic herself."
+ },
+ {
+  "space": "gym",
+  "card": "Map of the White Star routes",
+  "field": "at",
+  "new": [
+   0.5,
+   -26.5,
+   6.1
+  ],
+  "why": "New place."
+ },
+ {
+  "space": "gym",
+  "card": "Map of the White Star routes",
+  "field": "from",
+  "new": [
+   4.6,
+   -28.6,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "Map of the White Star routes",
+  "field": "why",
+  "new": "The map hangs in the oak case in the photograph of Titanic, where its land shapes and title can be made out. It is redrawn, and the colours and the exact route lines are ours.",
+  "why": "Names Titanic’s own photograph."
+ },
+ {
+  "space": "gym",
+  "card": "Map of the White Star routes",
+  "field": "src",
+  "new": "Robert Welch’s photograph of Titanic’s gymnasium, March 1912; William Rau’s photograph of Olympic, June 1911. Coastlines from Natural Earth.",
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "Map of the White Star routes",
+  "field": "pic",
+  "new": [
+   "gym.jpg",
+   "The same map in Olympic’s gymnasium, photographed by William Rau in June 1911."
+  ],
+  "why": "Says which ship the picture shows."
+ },
+ {
+  "space": "gym",
+  "card": "The largest steamers in the world",
+  "field": "at",
+  "new": [
+   0.5,
+   -19.2,
+   6.1
+  ],
+  "why": "New place."
+ },
+ {
+  "space": "gym",
+  "card": "The largest steamers in the world",
+  "field": "from",
+  "new": [
+   7.0,
+   -15.4,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "The largest steamers in the world",
+  "field": "why",
+  "new": "The words, the four funnels and two small plates are in the photograph of Titanic. A column hides a few of the letters, and the plates are too small to read, so those parts are ours. So are the colours.",
+  "why": "Titanic’s photograph shows more of it."
+ },
+ {
+  "space": "gym",
+  "card": "The largest steamers in the world",
+  "field": "src",
+  "new": "Robert Welch’s photograph of Titanic’s gymnasium, March 1912; William Rau’s photograph of Olympic, June 1911.",
+  "why": "Names the photograph."
+ },
+ {
+  "space": "gym",
+  "card": "The largest steamers in the world",
+  "field": "pic",
+  "new": [
+   "gym.jpg",
+   "The same picture on Olympic, partly hidden behind her punch bag."
+  ],
+  "why": "Says which ship the picture shows."
+ },
+ {
+  "space": "gym",
+  "card": "Eight great windows",
+  "field": "at",
+  "new": [
+   15.9,
+   -20.75,
+   6.0
+  ],
+  "why": "New place."
+ },
+ {
+  "space": "gym",
+  "card": "Eight great windows",
+  "field": "from",
+  "new": [
+   10.6,
+   -22.4,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "Eight great windows",
+  "field": "text",
+  "new": "<p>Six arched windows look out on the deck and a seventh faces aft. The Shipbuilder counted eight “exceptional-sized windows”, and gave the room as 44 feet long, 18 feet wide and 9 feet 6 inches high.</p>",
+  "why": "The photographs show seven windows."
+ },
+ {
+  "space": "gym",
+  "card": "Eight great windows",
+  "field": "why",
+  "new": "The windows are measured in two photographs, one of Titanic and one of Olympic. Both show six along the deck and one at the end, and about 16 feet from wall to wall, so the printed 18 feet may be the outside of the house. The glass looks frosted in the photographs.",
+  "why": "Says plainly where the print and the photographs differ."
+ },
+ {
+  "space": "gym",
+  "card": "Eight great windows",
+  "field": "src",
+  "new": "The Shipbuilder, 1911; Robert Welch’s photograph of Titanic’s gymnasium, March 1912; William Rau’s photograph of Olympic, June 1911.",
+  "why": "Names the photographs."
+ },
+ {
+  "space": "gym",
+  "card": "Eight great windows",
+  "field": "name",
+  "new": "Great windows",
+  "why": "We can only count seven."
+ },
+ {
+  "space": "gym",
+  "card": "The instructor",
+  "field": "at",
+  "new": [
+   14.5,
+   -15.8,
+   2.3
+  ],
+  "why": "New place, beside the leather seat."
+ },
+ {
+  "space": "gym",
+  "card": "The instructor",
+  "field": "from",
+  "new": [
+   10.4,
+   -13.6,
+   0
+  ],
+  "why": "Same reason."
+ },
+ {
+  "space": "gym",
+  "card": "The instructor",
+  "field": "why",
+  "new": "His name and post are recorded in the crew list and in survivors’ accounts.",
+  "why": "The wicker chairs have a card of their own."
+ },
+ {
+  "space": "gym",
+  "new_card": {
+   "name": "Leather and brass nails",
+   "at": [
+    14.6,
+    -21.4,
+    2.2
+   ],
+   "text": "<p>The seats of the machines are padded leather, held down with a row of round nails. You can see them along the edge of the low seat and around the arch of the machine behind it.</p>",
+   "grade": "O",
+   "source": "Robert Welch’s photograph of Titanic’s gymnasium, March 1912.",
+   "why": "The padding and the nails are in the photograph of Titanic, where the leather looks dark and shiny. The brown is a guess.",
+   "from": [
+    10.6,
+    -20.0,
+    0
+   ]
+  }
+ },
+ {
+  "space": "gym",
+  "new_card": {
+   "name": "The tiled floor",
+   "at": [
+    9.6,
+    -12.2,
+    0.1
+   ],
+   "text": "<p>Pale tiles one foot wide, with their corners cut off for a small dark stone. They helped us measure the room: we marked more than 150 of the dark stones in one photograph and worked out from them where the camera stood.</p>",
+   "grade": "O",
+   "source": "Robert Welch’s photograph of Titanic’s gymnasium, March 1912; William Rau’s photograph of Olympic, June 1911.",
+   "why": "The same floor is in the photographs of both ships. They are black and white, so cream and dark brown are a guess.",
+   "from": [
+    9.8,
+    -7.6,
+    0
+   ]
+  }
+ },
+ {
+  "space": "gym",
+  "new_card": {
+   "name": "Cane chairs",
+   "at": [
+    14.6,
+    -8.35,
+    2.0
+   ],
+   "text": "<p>Olympic’s gymnasium had cane armchairs by the windows, with a patterned cloth on the seat and back. People liked to sit and watch.</p>",
+   "grade": "O",
+   "source": "William Rau’s photograph of Olympic, June 1911.",
+   "why": "They come from the photograph of Olympic. The photograph of Titanic does not show this end of the room, so we cannot say if they stood here too. The colours of the cloth are a guess.",
+   "pic": [
+    "gym.jpg",
+    "The cane chairs on Olympic, June 1911."
+   ],
+   "from": [
+    10.8,
+    -7.0,
+    0
+   ]
+  }
+ }
+]

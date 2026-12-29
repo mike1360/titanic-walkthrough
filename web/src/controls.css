@@ -1,0 +1,65 @@
+#controls {
+  color: var(--ink);
+  background: var(--paper);
+  width: min(27.5rem, calc(100vw - 28px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 18px 22px;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: 0 18px 80px #0008;
+}
+#controls::backdrop { background: rgba(12, 8, 5, .42) }
+#controls :focus-visible { outline: 2px solid var(--sea); box-shadow: none; outline-offset: 3px }
+#controls header { display: flex; align-items: center; justify-content: space-between }
+#controls h2 { font-size: 2rem; line-height: 1.1; margin: 0 }
+#controls > fieldset { display: flex; gap: 6px; margin: 16px 0; border: 0; padding: 0 }
+#controls > fieldset legend { position: absolute; clip-path: inset(50%) }
+#controls > fieldset label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 11px 5px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+#controls > fieldset label:has(:checked) { color: var(--paper); background: var(--sea); border-color: var(--sea) }
+#controls > fieldset label:has(:focus-visible) { outline: 2px solid var(--sea); outline-offset: 2px }
+#controls > fieldset input { position: absolute; opacity: 0; width: 1px; height: 1px }
+#controls > fieldset svg { width: 21px; height: 21px; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; fill: none }
+#controls > dl { margin: 0 0 12px }
+#controls > dl > div { display: grid; grid-template-columns: 7.4rem 1fr; gap: 10px; margin: 9px 0; line-height: 1.45; font-size: .93rem }
+#controls dt { font-weight: 600 }
+#controls dd { margin: 0 }
+#controls .sensitivity, #controls .reverse { font-size: .92rem; display: flex; gap: 10px; cursor: pointer; align-items: center; min-height: 39px }
+#controls .sensitivity { border-top: 1px solid var(--line); padding-top: 10px }
+#controls .sensitivity input { min-width: 0; flex: 1; height: 26px; margin: 0; accent-color: var(--sea) }
+#controls .sensitivity output { width: 3.4rem; text-align: right; font-variant-numeric: tabular-nums }
+#controls .reverse input { accent-color: var(--sea); width: 18px; height: 18px; margin: 0; flex: none }
+#controls > p { margin: 6px 0 0; font-size: .87rem; line-height: 1.45; color: #5a4b38 }
+#graphics:empty { display: none }
+#hint { pointer-events: none }
+/* Keep the controls reachable on small laptops and handsets. */
+#bar { max-width: calc(100vw - 28px); flex-wrap: wrap }
+@media (max-width: 940px) {
+  #bar { gap: 5px }
+  #bar button { padding: 12px 10px; font-size: 14px }
+}
+@media (max-width: 770px) {
+  #bar button { padding: 11px 8px; font-size: 13px }
+  #room { top: calc(max(16px,env(safe-area-inset-top)) + 88px) }
+}
+@media (max-width: 490px) {
+  #bar #count { display: none }
+  #controls { padding: 15px 16px }
+  #controls > dl > div { grid-template-columns: 6.8rem 1fr; font-size: .88rem }
+}
+@media (max-width: 366px) {
+  #bar button { font-size: 12px; padding-inline: 6px }
+  #controls > fieldset label { font-size: .86rem }
+}

@@ -1,0 +1,2816 @@
+[
+ {
+  "id": "shipbuilder-1911",
+  "title": "The Shipbuilder, special number on Olympic and Titanic (text, figures, deck plates)",
+  "by": "The Shipbuilder",
+  "year": 1911,
+  "kind": "book",
+  "holder": "archive.org; Wikimedia Commons",
+  "url": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909",
+  "rights": "public domain",
+  "rooms": [
+   "aft",
+   "afterstair",
+   "baths",
+   "boatdeck",
+   "boatdeck2",
+   "boilers",
+   "cabins11",
+   "cafe",
+   "dining2",
+   "dining3",
+   "dlobby",
+   "dynamo",
+   "engine",
+   "flights",
+   "furn_first",
+   "galley",
+   "general3",
+   "gym",
+   "library2",
+   "lounge",
+   "officers",
+   "open3",
+   "palm",
+   "palmp",
+   "period2",
+   "prom",
+   "promb",
+   "promc",
+   "reading",
+   "recep",
+   "restaurant",
+   "restrecep",
+   "saloon",
+   "smoke2",
+   "smoke3",
+   "smoking",
+   "squash",
+   "stair2a",
+   "stair2f",
+   "stair3",
+   "stairs2",
+   "staterooms",
+   "stores",
+   "suites",
+   "tunnels",
+   "turbine"
+  ],
+  "used_for": "Deck plans, room sizes, fittings, machinery and pictures of Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/Category:The_Shipbuilder,_Olympic_and_Titanic_(1911)",
+   "https://commons.wikimedia.org/wiki/File:Electrical_Power_Plant_(Olympic-class_ocean_liner).jpg"
+  ]
+ },
+ {
+  "id": "shipbuilder-mauretania-1907",
+  "title": "The Shipbuilder, Mauretania number",
+  "by": "The Shipbuilder",
+  "year": 1907,
+  "kind": "book",
+  "holder": "not noted",
+  "url": null,
+  "rights": "published in 1907, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "aft",
+   "galley"
+  ],
+  "used_for": "Arrangement of windlass gear and a galley by the same makers.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "engineer-1911",
+  "title": "The Engineer, 3 March 1911: drawings of engine rooms and dynamos",
+  "by": "The Engineer",
+  "year": 1911,
+  "kind": "article",
+  "holder": "archive.org",
+  "url": "https://archive.org/details/sim_engineer_january-june-1911_111",
+  "rights": "published in 1911, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "dynamo",
+   "engine",
+   "turbine"
+  ],
+  "used_for": "Sections and plans of the machinery spaces.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "engineering-1910",
+  "title": "Engineering, 1 July and 21 October 1910: davit drawings; photographs of turbine parts",
+  "by": "Engineering",
+  "year": 1910,
+  "kind": "article",
+  "holder": "archive.org; trmaarchive.com",
+  "url": "https://trmaarchive.com/db/db-01/db_06.html",
+  "rights": "published in 1910, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "boatdeck",
+   "boatdeck2",
+   "turbine"
+  ],
+  "used_for": "Turbine, engine rooms and boat davits.",
+  "more_urls": [
+   "https://archive.org/details/sim_engineering_july-december-1910_90"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "dec1911-plan",
+  "title": "White Star first class deck plan of Titanic, December 1911",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "plan",
+  "holder": "shiphistory.org",
+  "url": "https://shiphistory.org/first-class-deck-plan-steamship-titanic",
+  "rights": "CC BY-NC (site licence), used for facts and measures only, not shown",
+  "rooms": [
+   "afterstair",
+   "cabins11",
+   "cafe",
+   "dining2",
+   "dlobby",
+   "flights",
+   "furn_first",
+   "officers",
+   "palm",
+   "palmp",
+   "promb",
+   "reading",
+   "recep",
+   "saloon",
+   "smoking",
+   "stairs2"
+  ],
+  "used_for": "Places of walls, doors and furniture in first class.",
+  "more_urls": [
+   "https://shiphistory.org/wp-content/uploads/2022/09/love_art_002.jpg"
+  ]
+ },
+ {
+  "id": "beveridge-plans",
+  "title": "Plans of Titanic (B Deck, officers’ quarters) after Bruce Beveridge",
+  "by": "Bruce Beveridge; reproduced by Mark Chirnside and on williammurdoch.net",
+  "year": null,
+  "kind": "plan",
+  "holder": "markchirnside.co.uk; williammurdoch.net",
+  "url": "https://markchirnside.co.uk/wp-content/uploads/2022/11/Titanic_sA-deckPromenadeEnclosureBTS2016-MarkChirnside.pdf",
+  "rights": "copyright, used for facts and measures only",
+  "rooms": [
+   "boatdeck2",
+   "cafe",
+   "dlobby",
+   "officers",
+   "prom",
+   "promb",
+   "restaurant",
+   "restrecep"
+  ],
+  "used_for": "Measures of the officers’ house, café and other changed rooms."
+ },
+ {
+  "id": "beveridge-ga",
+  "title": "General arrangement plans and notes on their sources",
+  "by": "Bruce Beveridge and others",
+  "year": null,
+  "kind": "plan",
+  "holder": "trmaarchive.com",
+  "url": "https://trmaarchive.com/ga-plans/index.shtml",
+  "rights": "copyright, used for facts and measures only",
+  "rooms": [],
+  "used_for": "Checking how the plans were made and aft rooms.",
+  "more_urls": [
+   "https://trmaarchive.com/ga-plans/g-a_plans_preview2.shtml"
+  ]
+ },
+ {
+  "id": "builders-part-plan",
+  "title": "Copy of part of a builder’s plan of the forecastle on C Deck",
+  "by": "Harland and Wolff",
+  "year": null,
+  "kind": "plan",
+  "holder": "not noted",
+  "url": null,
+  "rights": "drawing of 1911 or 1912; the scan belongs to its holder: measures only, not shown",
+  "rooms": [
+   "aft"
+  ],
+  "used_for": "Facts and distances on the forecastle."
+ },
+ {
+  "id": "modern-plan",
+  "title": "A modern measured plan of Titanic (maker not named in our note)",
+  "by": null,
+  "year": null,
+  "kind": "plan",
+  "holder": "not noted",
+  "url": null,
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "flights"
+  ],
+  "used_for": "Measures and the marks UP and DOWN on stairs."
+ },
+ {
+  "id": "greenwich-plan-1912",
+  "title": "Plan of 20 March 1912 (catalogued, not examined)",
+  "by": null,
+  "year": 1912,
+  "kind": "plan",
+  "holder": "Royal Museums Greenwich",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-484148",
+  "rights": "drawing of 1911 or 1912; the scan belongs to its holder: measures only, not shown",
+  "rooms": [],
+  "used_for": "Not used; a lead for later."
+ },
+ {
+  "id": "ttsm",
+  "title": "Titanic: The Ship Magnificent (authors’ chapter synopses; printed volumes partly as cited)",
+  "by": "Beveridge, Andrews, Hall, Klistorner, Braunschweiger",
+  "year": 2007,
+  "kind": "book",
+  "holder": "titanic-theshipmagnificent.com (Internet Archive)",
+  "url": "https://web.archive.org/web/20080721004458/http://titanic-theshipmagnificent.com/synopsis/chapter24/",
+  "rights": "copyright, used for facts only (synopses)",
+  "rooms": [
+   "furn_first",
+   "galley",
+   "officers",
+   "period2",
+   "reading",
+   "squash",
+   "stair2a",
+   "stair2f",
+   "stairs2",
+   "stores"
+  ],
+  "used_for": "Room styles, materials, fittings and ship’s details.",
+  "more_urls": [
+   "https://web.archive.org/web/20080720053413/http://titanic-theshipmagnificent.com/synopsis/chapter15/",
+   "https://web.archive.org/web/20080721004121/http://titanic-theshipmagnificent.com/synopsis/chapter17/",
+   "https://web.archive.org/web/20080721005058/http://titanic-theshipmagnificent.com/synopsis/chapter20/",
+   "https://web.archive.org/web/20080721004322/http://titanic-theshipmagnificent.com/synopsis/chapter22/",
+   "https://web.archive.org/web/20080720053703/http://titanic-theshipmagnificent.com/synopsis/chapter23/",
+   "https://web.archive.org/web/20080720053230/http://titanic-theshipmagnificent.com/synopsis/chapter28-01/",
+   "https://web.archive.org/web/20080721004559/http://titanic-theshipmagnificent.com/synopsis/chapter25-02/",
+   "https://web.archive.org/web/20080721191407/http://titanic-theshipmagnificent.com/synopsis/chapter26-03/",
+   "https://web.archive.org/web/20080720054258/http://titanic-theshipmagnificent.com/synopsis/chapter27-04/",
+   "https://web.archive.org/web/20080720053859/http://titanic-theshipmagnificent.com/synopsis/chapter30-06/",
+   "https://web.archive.org/web/20080721004957/http://titanic-theshipmagnificent.com/synopsis/chapter32-08/",
+   "https://web.archive.org/web/20080721004021/http://titanic-theshipmagnificent.com/synopsis/chapter34-10/",
+   "https://web.archive.org/web/20080721004527/http://titanic-theshipmagnificent.com/synopsis/chapter36-12/",
+   "https://web.archive.org/web/20080409225528/http://titanic-theshipmagnificent.com/synopsis/chapter29-05/",
+   "https://web.archive.org/web/20080720054053/http://titanic-theshipmagnificent.com/synopsis/chapter33-09/",
+   "https://web.archive.org/web/20080720053519/http://titanic-theshipmagnificent.com/synopsis/chapter35-11/",
+   "https://web.archive.org/web/20080721004852/http://titanic-theshipmagnificent.com/synopsis/chapter37-13/"
+  ]
+ },
+ {
+  "id": "ttsm-forum",
+  "title": "Posts by specialists on the Ship Magnificent forum",
+  "by": "Klistorner and others",
+  "year": null,
+  "kind": "web page",
+  "holder": "titanic-theshipmagnificent.com (Internet Archive)",
+  "url": "https://web.archive.org/web/20080723052219/http://titanic-theshipmagnificent.com/discus/messages/254/273.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "palm",
+   "palmp"
+  ],
+  "used_for": "Which room had which style and colour.",
+  "more_urls": [
+   "https://web.archive.org/web/20080722061540/http://titanic-theshipmagnificent.com/discus/messages/155/177.html?1213371128",
+   "https://web.archive.org/web/20080722061656/http://titanic-theshipmagnificent.com/discus/messages/155/176.html?1213189359"
+  ]
+ },
+ {
+  "id": "brochure-loc",
+  "title": "White Star Line brochure for Olympic and Titanic, Danish edition, with colour plates",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Library of Congress",
+  "url": "http://hdl.loc.gov/loc.wdl/wdl.11257",
+  "rights": "public domain",
+  "rooms": [
+   "afterstair",
+   "cabins11",
+   "dining2",
+   "dining3",
+   "dynamo",
+   "galley",
+   "gym",
+   "library2",
+   "lounge",
+   "open3",
+   "palm",
+   "promb",
+   "promc",
+   "reading",
+   "recep",
+   "saloon",
+   "smoke2",
+   "smoke3",
+   "smoking",
+   "stair3",
+   "stairs2",
+   "tunnels"
+  ],
+  "used_for": "Colours of rooms and names of materials.",
+  "more_urls": [
+   "https://hdl.loc.gov/loc.wdl/wdl.11257",
+   "https://commons.wikimedia.org/wiki/Category:Interior_of_Olympic_(ship,_1911)",
+   "https://www.ggarchives.com/OT/Titanic/25-ImageLibrary/WhiteStarLineBrochure-OlympicAndTitanic-1911.html"
+  ]
+ },
+ {
+  "id": "brochure-1912",
+  "title": "Drawing of the Grand Staircase from the 1912 booklet",
+  "by": "White Star Line",
+  "year": 1912,
+  "kind": "drawing",
+  "holder": "Wikimedia Commons (research/refs)",
+  "url": null,
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [],
+  "used_for": "Comparison for the Grand Staircase."
+ },
+ {
+  "id": "hawkhead-1914",
+  "title": "Handbook of Technical Instruction for Wireless Telegraphists (archive.org handbookoftechni00hawk)",
+  "by": "J. C. Hawkhead, Marconi Press",
+  "year": 1914,
+  "kind": "book",
+  "holder": "archive.org",
+  "url": null,
+  "rights": "public domain",
+  "rooms": [
+   "officers"
+  ],
+  "used_for": "Shapes of the wireless instruments."
+ },
+ {
+  "id": "beesley-1912",
+  "title": "The Loss of the SS Titanic",
+  "by": "Lawrence Beesley",
+  "year": 1912,
+  "kind": "book",
+  "holder": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/ebooks/6675",
+  "rights": "public domain",
+  "rooms": [
+   "dining2",
+   "library2",
+   "promc",
+   "smoke2",
+   "stair2a",
+   "stair2f"
+  ],
+  "used_for": "Eyewitness account of second class rooms and decks.",
+  "more_urls": [
+   "https://www.gutenberg.org/files/6675/6675-h/6675-h.htm"
+  ]
+ },
+ {
+  "id": "gracie-1913",
+  "title": "The Truth about the Titanic",
+  "by": "Archibald Gracie",
+  "year": 1913,
+  "kind": "book",
+  "holder": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/ebooks/67584",
+  "rights": "published in 1913, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "baths",
+   "smoking",
+   "squash"
+  ],
+  "used_for": "Eyewitness account; swimming bath, decks, passengers.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "bullock-1912",
+  "title": "Book on the disaster (Shan F. Bullock in our notes as “Bullock”)",
+  "by": "Bullock",
+  "year": 1912,
+  "kind": "book",
+  "holder": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/ebooks/32166",
+  "rights": "published in 1912, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "smoking"
+  ],
+  "used_for": "Passenger accounts.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "miles-1901",
+  "title": "The Game of Squash",
+  "by": "Eustace H. Miles",
+  "year": 1901,
+  "kind": "book",
+  "holder": "archive.org",
+  "url": "https://archive.org/details/gamesquash00milegoog",
+  "rights": "published in 1901, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "squash"
+  ],
+  "used_for": "The squash court and the game.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "britannica-1911",
+  "title": "Encyclopaedia Britannica, article Racquets",
+  "by": "Encyclopaedia Britannica",
+  "year": 1911,
+  "kind": "book",
+  "holder": "Wikisource",
+  "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Racquets",
+  "rights": "published in 1911, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "squash"
+  ],
+  "used_for": "Court markings.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "br-inquiry",
+  "title": "British Wreck Commissioner’s Inquiry: testimony",
+  "by": "British Wreck Commissioner",
+  "year": 1912,
+  "kind": "inquiry",
+  "holder": "titanicinquiry.org",
+  "url": "https://www.titanicinquiry.org/BOTInq/BOTInq09Hart01.php",
+  "rights": "published in 1912, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "baths",
+   "boilers",
+   "dining3",
+   "dlobby",
+   "dynamo",
+   "engine",
+   "flights",
+   "galley",
+   "officers",
+   "open3",
+   "prom",
+   "restaurant",
+   "saloon",
+   "stair3",
+   "stores",
+   "tunnels",
+   "turbine"
+  ],
+  "used_for": "Sworn evidence on rooms, machinery and the night.",
+  "more_urls": [
+   "https://www.titanicinquiry.org/BOTInq/BOTInq13Lowe01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq06Rule01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq09Hart02.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq16Ismay03.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq14Bride02.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq19Mauge01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq09Wheat01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq06Scott01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq09Wheat02.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq13Pitman01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq05Cavell01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq05Ranger01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq05Dillon01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq13Boxhall01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq06Joughin01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq11Leather01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq04Johnson01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq03Barrett01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq04Barrett01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq06Joughin02.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq03Barrett02.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq09Pearcey01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq04Barrett02.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq11Robinson01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq03Beauchamp01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq11Lightoller02.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq12Lightoller01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq12Lightoller02.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq10Duff-Gordon01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq04Poingdestre01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq05Hendrickson01.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTInq05Hendrickson03.php"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "br-report",
+  "title": "British Wreck Commissioner’s Inquiry: final report",
+  "by": "British Wreck Commissioner",
+  "year": 1912,
+  "kind": "inquiry",
+  "holder": "titanicinquiry.org",
+  "url": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepWC.php",
+  "rights": "published in 1912, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "aft",
+   "boatdeck",
+   "boatdeck2",
+   "boilers",
+   "dining3",
+   "dlobby",
+   "dynamo",
+   "engine",
+   "flights",
+   "galley",
+   "general3",
+   "officers",
+   "open3",
+   "prom",
+   "recep",
+   "stair2a",
+   "stair2f",
+   "stair3",
+   "stairs2",
+   "tunnels"
+  ],
+  "used_for": "Accommodation, ladderways, ice messages, numbers carried.",
+  "more_urls": [
+   "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepElec.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepMach.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepPumping.php",
+   "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepStructure.php"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "us-inquiry",
+  "title": "United States Senate inquiry: testimony and affidavits",
+  "by": "US Senate",
+  "year": 1912,
+  "kind": "inquiry",
+  "holder": "titanicinquiry.org",
+  "url": "https://www.titanicinquiry.org/USInq/AmInq09Ray01.php",
+  "rights": "work of the United States government, public domain",
+  "rooms": [
+   "afterstair",
+   "flights",
+   "galley",
+   "officers",
+   "open3",
+   "palmp",
+   "restaurant",
+   "restrecep",
+   "saloon",
+   "squash",
+   "stair3",
+   "stairs2"
+  ],
+  "used_for": "Sworn evidence by passengers and crew.",
+  "more_urls": [
+   "https://www.titanicinquiry.org/USInq/AmInq07Rowe01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq01Ismay01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq12White01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq09Burke01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq07Osman01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq07Evans01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq14Bride01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq09Etches01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq18Crosby01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq11Gracie02.php",
+   "https://www.titanicinquiry.org/USInq/AmInq13Harder01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq07Taylor01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq04Peuchen01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq11BishopH01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq16Ryerson01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq10Woolner01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq16Minahan01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq15Douglas01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq11Stengel02.php",
+   "https://www.titanicinquiry.org/USInq/AmInq18McGough01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq18Shelley01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq14Pickard01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq13Buckley01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq15Weikman01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq07Hemming01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq07Olliver02.php",
+   "https://www.titanicinquiry.org/USInq/AmInq07Collins01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq01Crawford01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq13Chambers01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq13Abelseth01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq09Crawford01.php",
+   "https://www.titanicinquiry.org/USInq/AmInq09Cunningham01.php"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "depositions",
+  "title": "Depositions and limitation of liability papers, 1913 to 1915",
+  "by": "Various witnesses",
+  "year": 1913,
+  "kind": "inquiry",
+  "holder": "titanicinquiry.org",
+  "url": "https://www.titanicinquiry.org",
+  "rights": "published in 1913, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "boilers",
+   "engine",
+   "promb",
+   "recep",
+   "smoking",
+   "turbine"
+  ],
+  "used_for": "Statements on cabins and the smoking room.",
+  "more_urls": [
+   "https://www.titanicinquiry.org/",
+   "https://www.titanicinquiry.org/lol/depositions/lines1.php",
+   "https://www.titanicinquiry.org/lol/depositions/rheims01.php",
+   "https://www.titanicinquiry.org/lol/depositions/ryerson1.php",
+   "https://www.titanicinquiry.org/lol/depositions/wilding04.php"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "cave-list",
+  "title": "First class passenger list of 10 April 1912 found on steward Herbert Cave",
+  "by": "White Star Line",
+  "year": 1912,
+  "kind": "surviving object",
+  "holder": "Nova Scotia Archives",
+  "url": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262",
+  "rights": "the object is of 1911 or 1912; the picture belongs to the museum or archive: studied, not shown",
+  "rooms": [
+   "officers"
+  ],
+  "used_for": "Who had which cabin.",
+  "more_urls": [
+   "https://archives.novascotia.ca/titanic/fatalities/",
+   "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264",
+   "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266",
+   "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111263",
+   "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111265",
+   "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111267"
+  ]
+ },
+ {
+  "id": "titanic3",
+  "title": "titanic3 passenger data",
+  "by": "Vanderbilt University",
+  "year": null,
+  "kind": "web page",
+  "holder": "hbiostat.org",
+  "url": "https://hbiostat.org/data/repo/titanic3.csv",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "Cross check of names and fates."
+ },
+ {
+  "id": "wp-passengers",
+  "title": "Passengers of the Titanic",
+  "by": "Wikipedia",
+  "year": 2026,
+  "kind": "web page",
+  "holder": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Passengers_of_the_Titanic",
+  "rights": "CC BY-SA 4.0",
+  "rooms": [],
+  "used_for": "Names, ages, homes and lifeboats."
+ },
+ {
+  "id": "lifeboat-project",
+  "title": "Lifeboat Project: survivors by boat",
+  "by": "Lifeboat Project",
+  "year": null,
+  "kind": "web page",
+  "holder": "wormstedt.com",
+  "url": "https://wormstedt.com/Lifeboat_Project/Lifeboat_Project_Survivors.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "Which boat each survivor left in."
+ },
+ {
+  "id": "marschall-2001",
+  "title": "James Cameron’s Titanic Expedition 2001: dive notes (pages 2 to 4) and related pages",
+  "by": "Ken Marschall",
+  "year": 2001,
+  "kind": "wreck",
+  "holder": "marconigraph.com (Internet Archive)",
+  "url": "https://web.archive.org/web/20100615153209/http://marconigraph.com:80/titanic/cgi/cgi_lmot2.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "dlobby",
+   "furn_first",
+   "officers",
+   "palm",
+   "period2",
+   "reading",
+   "saloon",
+   "smoking",
+   "stairs2"
+  ],
+  "used_for": "What survives on the wreck: doors, taps, floors, lamps.",
+  "more_urls": [
+   "https://web.archive.org/web/20100615153209/http://marconigraph.com:80/titanic/cgi/cgi_lmot6.html",
+   "https://web.archive.org/web/20100617011217/http://marconigraph.com:80/titanic/cameron/cameron2.html",
+   "https://web.archive.org/web/20100708001151/http://marconigraph.com:80/titanic/cameron/cameron3.html",
+   "https://web.archive.org/web/20100708001156/http://marconigraph.com:80/titanic/cameron/cameron4.html"
+  ]
+ },
+ {
+  "id": "stephenson",
+  "title": "Articles and dive observations on the Marconi installation",
+  "by": "Parks Stephenson",
+  "year": 2001,
+  "kind": "article",
+  "holder": "marconigraph.com (Internet Archive)",
+  "url": "https://web.archive.org/web/2012/http://marconigraph.com/titanic/wireless/mgy_wireless.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "boatdeck2",
+   "engine",
+   "furn_first",
+   "officers"
+  ],
+  "used_for": "Wireless rooms and machinery seen on the wreck.",
+  "more_urls": [
+   "https://web.archive.org/web/2012/http://marconigraph.com/titanic/dive/mgy_05observations.html",
+   "https://web.archive.org/web/2012/http://marconigraph.com/titanic/telegraphs/mgy_eotelegraphs1.html",
+   "https://web.archive.org/web/20100615153237/http://marconigraph.com:80/titanic/dive/mgy_05observations.html"
+  ]
+ },
+ {
+  "id": "china-marconigraph",
+  "title": "Article on Titanic’s china",
+  "by": "marconigraph.com",
+  "year": 2007,
+  "kind": "article",
+  "holder": "marconigraph.com (Internet Archive)",
+  "url": "https://web.archive.org/web/20100419192913/http://marconigraph.com:80/titanic/china/mgy_china.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "galley",
+   "restaurant"
+  ],
+  "used_for": "China patterns."
+ },
+ {
+  "id": "wreck-video",
+  "title": "Video of the wreck (archive.org copy of a YouTube video)",
+  "by": null,
+  "year": null,
+  "kind": "video still",
+  "holder": "archive.org",
+  "url": "https://archive.org/details/youtube--V4TeGu5MLQ",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "Marconi machinery surviving in place."
+ },
+ {
+  "id": "noaa-bath-2003",
+  "title": "Captain Smith’s bathroom on the wreck",
+  "by": "Lori Johnston, NOAA",
+  "year": 2003,
+  "kind": "wreck",
+  "holder": "NOAA; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Captain_Smith%27s_bathroom.jpg",
+  "rights": "public domain",
+  "rooms": [
+   "officers"
+  ],
+  "used_for": "Tub rim and pipes in the captain’s bath.",
+  "more_urls": []
+ },
+ {
+  "id": "noaa-ocean",
+  "title": "NOAA Ocean Exploration material on the foremast ladder",
+  "by": "NOAA",
+  "year": null,
+  "kind": "wreck",
+  "holder": "NOAA",
+  "url": null,
+  "rights": "work of the United States government, public domain",
+  "rooms": [],
+  "used_for": "Crow’s nest ladder.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "rmsti",
+  "title": "Artifacts raised from the wreck and expedition reports",
+  "by": "RMS Titanic, Inc.",
+  "year": null,
+  "kind": "surviving object",
+  "holder": "rmstitanicinc.com",
+  "url": "https://rmstitanicinc.com/titanic-artifacts/",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "lounge",
+   "palmp",
+   "stairs2"
+  ],
+  "used_for": "Cherub, statue, china and other recovered pieces."
+ },
+ {
+  "id": "press-diana",
+  "title": "Press reports of the 2024 expedition and dives reported by National Geographic",
+  "by": "Hyperallergic; Galerie; National Geographic",
+  "year": 2024,
+  "kind": "article",
+  "holder": "not noted",
+  "url": null,
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "The Diana statue and the wreck."
+ },
+ {
+  "id": "door-1998",
+  "title": "Reports on the door recovered in 1998",
+  "by": null,
+  "year": 1998,
+  "kind": "article",
+  "holder": "not noted",
+  "url": null,
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "dlobby"
+  ],
+  "used_for": "Gangway doors."
+ },
+ {
+  "id": "mystic-form",
+  "title": "Marconi message form of 17 April 1912",
+  "by": null,
+  "year": 1912,
+  "kind": "surviving object",
+  "holder": "Mystic Seaport",
+  "url": null,
+  "rights": "the object is of 1911 or 1912; the picture belongs to the museum or archive: studied, not shown",
+  "rooms": [
+   "officers"
+  ],
+  "used_for": "Size and look of the forms."
+ },
+ {
+  "id": "andrews-notes",
+  "title": "Thomas Andrews’ notes from Olympic’s maiden voyage",
+  "by": "Thomas Andrews; published by Mark Chirnside",
+  "year": 1911,
+  "kind": "article",
+  "holder": "markchirnside.co.uk",
+  "url": "https://markchirnside.co.uk/wp-content/uploads/2025/07/ThomasAndrewsOlympicMaidenVoyageNotes1911-v2025.pdf",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "dlobby",
+   "officers",
+   "restaurant",
+   "stair2f"
+  ],
+  "used_for": "Changes wanted for Titanic."
+ },
+ {
+  "id": "browne-desk",
+  "title": "Photograph of Harold Bride at the wireless desk (double exposure)",
+  "by": "Father Francis Browne",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "private copyright collection",
+  "url": null,
+  "rights": "copyright, used as evidence only",
+  "rooms": [
+   "officers",
+   "prom"
+  ],
+  "used_for": "Layout of the wireless desk and aft wall."
+ },
+ {
+  "id": "browne-other",
+  "title": "Other photographs taken on board, 10 to 11 April 1912 (gymnasium, bridge, A Deck, cabin A-37)",
+  "by": "Father Francis Browne",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons (some)",
+  "url": "https://commons.wikimedia.org/wiki/File:Passengers_of_the_RMS_Titanic.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "afterstair",
+   "boatdeck",
+   "boatdeck2",
+   "furn_first",
+   "gym",
+   "officers",
+   "prom"
+  ],
+  "used_for": "Titanic’s own decks and rooms.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Titanic%27s_A_Deck_promenade_on_portside.png"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "queens-smith",
+  "title": "Captain Smith and Purser McElroy beside the officers’ house, Queenstown, 11 April 1912",
+  "by": null,
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Chief_Purser_McElroy_and_Captain_Edward_Smith,_RMS_Titanic,_11_April_1912.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "boatdeck2",
+   "officers"
+  ],
+  "used_for": "Door, windows, lamps and roof of the officers’ house.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "barker",
+  "title": "Photographs on board at Queenstown, 11 April 1912 (after decks, both sides of the Boat Deck, davits)",
+  "by": "Thomas Barker",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Boat_Deck_of_Titanic.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "boatdeck",
+   "boatdeck2",
+   "promb",
+   "promc",
+   "stair2a"
+  ],
+  "used_for": "Boat Deck, after decks and boats.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Poop_Deck_from_Boat_Deck.jpg",
+   "https://commons.wikimedia.org/wiki/File:Port%27s_lifeboats_on_Titanic.jpg",
+   "https://commons.wikimedia.org/wiki/File:Titanic_portside_second_class_boat_deck.jpg"
+  ]
+ },
+ {
+  "id": "stuart-cherbourg",
+  "title": "Titanic leaving Southampton and on the way to Cherbourg, 10 April 1912",
+  "by": "F. G. O. Stuart and others",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "boatdeck",
+   "prom",
+   "promb",
+   "promc"
+  ],
+  "used_for": "Forward screen and pillars of A and B Deck, side of the hull, her name, masts, funnel tops and the white crow’s nest.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg",
+   "https://commons.wikimedia.org/wiki/File:Titanic_in_her_way_to_Cherbourg.jpg"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "welch-h1733",
+  "title": "Café Parisien, glass negative H1733 (before fitting out was complete)",
+  "by": "Robert Welch, Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1733",
+  "rights": "public domain (our copy)",
+  "rooms": [
+   "cafe"
+  ],
+  "used_for": "The café’s trellis, ceiling, furniture and windows.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Titanic_cafe_parisien.jpg"
+  ]
+ },
+ {
+  "id": "iln-cafe",
+  "title": "The finished Café Parisien, The Illustrated London News, 4 May 1912",
+  "by": "The Illustrated London News",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:1st_Class_Cafe_Parisien_Completed.jpg",
+  "rights": "public domain",
+  "rooms": [
+   "cafe",
+   "restaurant"
+  ],
+  "used_for": "Runner, cushions, plants and net curtains.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806853.jpg"
+  ]
+ },
+ {
+  "id": "welch-h1724",
+  "title": "Titanic’s B-57 suite, photograph H1724",
+  "by": "Robert Welch for Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:B-57_Titanic_suite.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "furn_first",
+   "period1",
+   "suites"
+  ],
+  "used_for": "Titanic’s own B-57 suite.",
+  "more_urls": [
+   "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1724"
+  ]
+ },
+ {
+  "id": "welch-h1725",
+  "title": "Titanic’s B-59 cabin, photograph H1725",
+  "by": "Robert Welch for Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:1st_class_cabin,_Titanic_(13603621823).jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "period1",
+   "suites"
+  ],
+  "used_for": "Titanic’s own B-59 cabin."
+ },
+ {
+  "id": "welch-h1726",
+  "title": "Titanic’s B-60 stateroom, photograph H1726",
+  "by": "Robert Welch for Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1726",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "period1",
+   "staterooms"
+  ],
+  "used_for": "Titanic’s own B-60 stateroom.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Titanic%27s_stateroom_B-60.jpg"
+  ]
+ },
+ {
+  "id": "welch-h1728",
+  "title": "Titanic’s B-58, photograph H1728",
+  "by": "Robert Welch for Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:B-58.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "furn_first",
+   "period1"
+  ],
+  "used_for": "Titanic’s own B-58."
+ },
+ {
+  "id": "welch-h1729",
+  "title": "Titanic’s B-64 suite, photograph H1729",
+  "by": "Robert Welch for Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Titanic_B-64_suite.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "period1",
+   "staterooms"
+  ],
+  "used_for": "Titanic’s own B-64 suite."
+ },
+ {
+  "id": "welch-h1730",
+  "title": "Titanic’s first class gymnasium, photograph H1730",
+  "by": "Robert Welch for Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Titanic%27s_first_class_gymnasium.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "gym"
+  ],
+  "used_for": "Titanic’s own first class gymnasium."
+ },
+ {
+  "id": "welch-h1732",
+  "title": "Titanic’s B-59 stateroom, photograph H1732",
+  "by": "Robert Welch for Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Titanic%27s_B_59_stateroom.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "period1"
+  ],
+  "used_for": "Titanic’s own B-59 stateroom."
+ },
+ {
+  "id": "titanic-cabins-other",
+  "title": "Titanic cabins B-51, B-63 and A-37",
+  "by": "Harland and Wolff; Francis Browne (A-37)",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons; Spaarnestad collection",
+  "url": "https://commons.wikimedia.org/wiki/File:B-51.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "furn_first",
+   "period1",
+   "period2",
+   "staterooms",
+   "suites"
+  ],
+  "used_for": "Fabrics and furniture of Titanic’s cabins.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Titanic_B-63_stateroom.png",
+   "https://commons.wikimedia.org/wiki/File:Titanic%27s_cabin_A-37.png",
+   "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806854.jpg"
+  ]
+ },
+ {
+  "id": "spaarnestad",
+  "title": "Photographs captioned Titanic in the Spaarnestad collection (palm court, cooling room, pool, others)",
+  "by": null,
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons (Spaarnestad)",
+  "url": "https://commons.wikimedia.org/wiki/File:Titanic%27s_Turkish_Baths.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "baths",
+   "palm",
+   "palmp"
+  ],
+  "used_for": "Verandah, Turkish baths and swimming bath.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806845.jpg",
+   "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806844.jpg",
+   "https://commons.wikimedia.org/wiki/File:Scheepvaart,_scheepsrampen,_SFA022806878.jpg"
+  ]
+ },
+ {
+  "id": "lemere-g10671",
+  "title": "Finished drawing of the restaurant reception room, photographed March 1912 (G10671)",
+  "by": "Bedford Lemere & Co. for Aldam Heaton & Co.",
+  "year": 1912,
+  "kind": "drawing",
+  "holder": "National Maritime Museum; Wikimedia Commons",
+  "url": "http://collections.rmg.co.uk/collections/objects/20395",
+  "rights": "public domain",
+  "rooms": [
+   "afterstair",
+   "restrecep"
+  ],
+  "used_for": "The restaurant reception room.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:First_Class_Restaurant_Reception_Room_on_the_%27Titanic%27_(1912)_RMG_G10671.tiff"
+  ]
+ },
+ {
+  "id": "lemere-g10775",
+  "title": "Olympic’s second class dining saloon, G10775",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20499",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [
+   "dining2"
+  ],
+  "used_for": "The second class dining saloon, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Second_Class_Dining_Saloon_on_the_%27Olympic%27_(1911)_RMG_G10775.jpg"
+  ]
+ },
+ {
+  "id": "lemere-g10776",
+  "title": "Olympic’s second class entrance on B Deck, G10776",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20500",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [
+   "stair2a",
+   "stair2f"
+  ],
+  "used_for": "The second class entrance on B Deck, after Olympic."
+ },
+ {
+  "id": "lemere-g10777",
+  "title": "Olympic’s second class library, G10777",
+  "by": "Bedford Lemere & Co.",
+  "year": 1914,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20501",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [
+   "library2"
+  ],
+  "used_for": "The second class library, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:2nd-Class_Library_on_the_RMS_Olympic.jpg"
+  ]
+ },
+ {
+  "id": "lemere-g10778",
+  "title": "Olympic’s second class smoking room, G10778",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20502",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [
+   "smoke2",
+   "stair2f"
+  ],
+  "used_for": "The second class smoking room, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:2nd_Class_Smoking_Room.jpg",
+   "https://commons.wikimedia.org/wiki/File:Second_Class_Smoking_Room_on_the_%27Olympic%27_(1911)_RMG_G10778.tiff"
+  ]
+ },
+ {
+  "id": "lemere-g10779",
+  "title": "Olympic’s second class cabin E-89, G10779",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20503",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [],
+  "used_for": "The second class cabin E-89, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:2nd_Class_Cabin_E-89_of_the_Olympic.jpg"
+  ]
+ },
+ {
+  "id": "lemere-g10780",
+  "title": "Olympic’s second class cabin E-90, G10780",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [],
+  "used_for": "The second class cabin E-90, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:2nd_Class_Cabin_E-90_of_the_Olympic.jpg"
+  ]
+ },
+ {
+  "id": "lemere-g10781",
+  "title": "Olympic’s second class barber’s shop, G10781",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20505",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [],
+  "used_for": "The second class barber’s shop, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:2nd_Class_Barber_Shop.png"
+  ]
+ },
+ {
+  "id": "lemere-g10782",
+  "title": "Olympic’s third class dining saloon, G10782",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20506",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [
+   "dining3"
+  ],
+  "used_for": "The third class dining saloon, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Third_Class_Dining_Saloon_on_the_%27Olympic%27_(1911)_RMG_G10782.jpg"
+  ]
+ },
+ {
+  "id": "lemere-g10783",
+  "title": "Olympic’s third class smoking room, G10783",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20507",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [
+   "general3",
+   "smoke3"
+  ],
+  "used_for": "The third class smoking room, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Third_Class_Smoking_Room_on_the_%27Olympic%27_(1911)_RMG_G10783.jpg"
+  ]
+ },
+ {
+  "id": "lemere-g10784",
+  "title": "Olympic’s third class entrance, G10784",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20508",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [
+   "general3",
+   "open3",
+   "smoke3",
+   "stair3"
+  ],
+  "used_for": "The third class entrance, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Third_Class_Entrance_on_the_%27Olympic%27_RMG_G10784.jpg"
+  ]
+ },
+ {
+  "id": "lemere-g10785",
+  "title": "Olympic’s third class promenade, G10785",
+  "by": "Bedford Lemere & Co.",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "National Maritime Museum, Greenwich; Wikimedia Commons",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-20509",
+  "rights": "public domain (out of copyright; museum claims rights in its own scans)",
+  "rooms": [
+   "open3"
+  ],
+  "used_for": "The third class promenade, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Third_Class_Promenade_on_the_%27Olympic%27_(1911)_RMG_G10785.jpg"
+  ]
+ },
+ {
+  "id": "lemere-l20",
+  "title": "Olympic’s aft A Deck staircase hall, about 1920",
+  "by": "Bedford Lemere & Co.",
+  "year": 1920,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:First_Class_Aft_Stairway_A-Deck_of_the_SS_Olympic.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "afterstair"
+  ],
+  "used_for": "The after staircase."
+ },
+ {
+  "id": "lemere-aquitania",
+  "title": "Galleys of Aquitania (G10846) and Empress of Asia (G10731)",
+  "by": "Bedford Lemere & Co.",
+  "year": 1914,
+  "kind": "photograph",
+  "holder": "National Maritime Museum; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:First_Class_Galley_on_the_%27Aquitania%27_(1914)_RMG_G10846.tiff",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "galley"
+  ],
+  "used_for": "What ships’ galleys of the time looked like.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:First_and_Second_Class_Galley_on_the_%27Empress_of_Asia%27_(1913)_RMG_G10731.tiff"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "rau-stairs",
+  "title": "Olympic’s Grand Staircase, A Deck, Boat Deck and clock",
+  "by": "William H. Rau",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons; Library of Congress",
+  "url": "https://commons.wikimedia.org/wiki/File:Grand_Staircase_aboard_the_RMS_Olympic_(William_H._Rau_1911).jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "stairs2"
+  ],
+  "used_for": "Measuring the Grand Staircase."
+ },
+ {
+  "id": "rau-reception",
+  "title": "Olympic’s D Deck reception room",
+  "by": "William H. Rau",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:1st_Class_D_Deck_Reception_Room.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "dlobby",
+   "recep",
+   "stairs2"
+  ],
+  "used_for": "Reception room, stairs and the hall under them."
+ },
+ {
+  "id": "rau-gym",
+  "title": "Olympic’s gymnasium",
+  "by": "William H. Rau",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Wrau-olympic-gymnasium.jpg",
+  "rights": "public domain",
+  "rooms": [
+   "gym"
+  ],
+  "used_for": "Gymnasium windows and machines."
+ },
+ {
+  "id": "rau-palm",
+  "title": "Olympic’s palm court",
+  "by": "William H. Rau",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons; Library of Congress",
+  "url": "https://www.loc.gov/pictures/item/96503948/",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "palm",
+   "palmp"
+  ],
+  "used_for": "The verandah and palm court.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Wrau-olympic-palm-court.jpg"
+  ]
+ },
+ {
+  "id": "rau-reading",
+  "title": "Olympic’s reading and writing room",
+  "by": "William H. Rau",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons; Library of Congress",
+  "url": "https://www.loc.gov/pictures/item/2002721299/",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "reading"
+  ],
+  "used_for": "The reading and writing room.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Wrau-olympic-reading-room.jpg"
+  ]
+ },
+ {
+  "id": "rau-smoking",
+  "title": "Olympic’s first class smoking room (ds.10964)",
+  "by": "William H. Rau",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Library of Congress",
+  "url": "https://hdl.loc.gov/loc.pnp/ds.10964",
+  "rights": "public domain",
+  "rooms": [
+   "smoking"
+  ],
+  "used_for": "The smoking room."
+ },
+ {
+  "id": "rau-decks",
+  "title": "Olympic’s after decks",
+  "by": "William H. Rau",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons (LCCN 2002721357)",
+  "url": "https://commons.wikimedia.org/wiki/File:Steamship_Olympic_after_deck_with_New_Jersey_shoreline_in_background_LCCN2002721357.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "promb"
+  ],
+  "used_for": "After decks.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "welch-olympic-rooms",
+  "title": "Olympic’s lounge, smoking room, reading room and promenade",
+  "by": "Robert Welch",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:SmokeRoom.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "lounge",
+   "prom",
+   "reading",
+   "smoking"
+  ],
+  "used_for": "Panelling, ceilings and furniture, after Olympic.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:R%26W_Room.jpg",
+   "https://commons.wikimedia.org/wiki/File:1stClassLounge.jpg",
+   "https://commons.wikimedia.org/wiki/File:RMS_Olympic_promenade_deck.jpg",
+   "https://commons.wikimedia.org/wiki/File:RMS-Olympic-Enclosed-Promenade.png",
+   "https://commons.wikimedia.org/wiki/File:Olympic%27s_Reading_%26_Writing_Room.jpg"
+  ]
+ },
+ {
+  "id": "welch-h1579",
+  "title": "Olympic’s A Deck hall and others, H1579; bronze boy on B Deck",
+  "by": "Robert Welch",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:RMSOlympicAFTStaircase.png",
+  "rights": "public domain",
+  "rooms": [
+   "afterstair",
+   "restrecep"
+  ],
+  "used_for": "The after staircase and its figure."
+ },
+ {
+  "id": "welch-restaurant",
+  "title": "Olympic’s restaurant, 1911 (H1575) and after enlargement (H1839, H1840)",
+  "by": "Robert Welch",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI; Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Olympic%27s_First_Class_Restaurant.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "restaurant",
+   "restrecep"
+  ],
+  "used_for": "Sizes and fittings of the restaurant.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:1st_Class_%C3%81_la_Carte_Restaurant.jpg",
+   "https://commons.wikimedia.org/wiki/File:Olympic%27s_First_Class_Restaurant_Entrance.jpg"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "hw-reception-1913",
+  "title": "Olympic’s reception room",
+  "by": "Harland and Wolff",
+  "year": 1913,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:RMS_Olympic_Reception_Room.jpg",
+  "rights": "public domain",
+  "rooms": [
+   "recep"
+  ],
+  "used_for": "Reception room furniture and panelling."
+ },
+ {
+  "id": "underwood",
+  "title": "Olympic’s first class dining saloon",
+  "by": "Underwood & Underwood",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "not noted",
+  "url": null,
+  "rights": "public domain",
+  "rooms": [
+   "saloon"
+  ],
+  "used_for": "Dining saloon ceiling, chairs and floor."
+ },
+ {
+  "id": "bain",
+  "title": "Olympic’s saloon laid for a meal",
+  "by": "Bain Collection",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Library of Congress",
+  "url": null,
+  "rights": "public domain",
+  "rooms": [
+   "saloon"
+  ],
+  "used_for": "Cloths, napkins and lamps."
+ },
+ {
+  "id": "byron",
+  "title": "Third class cabin and other rooms of Olympic",
+  "by": "Byron Company",
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+  "rights": "public domain",
+  "rooms": [
+   "stair2f"
+  ],
+  "used_for": "Third class cabin."
+ },
+ {
+  "id": "olympic-before-1914",
+  "title": "Olympic’s A Deck staircase, before 1914",
+  "by": null,
+  "year": 1913,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Olympic_First_Class_Staircase.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "stairs2"
+  ],
+  "used_for": "Second camera for the Grand Staircase."
+ },
+ {
+  "id": "suites-c",
+  "title": "Olympic cabins C-55, C-64 and C-76",
+  "by": null,
+  "year": 1911,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Olympic_C-55.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "furn_first",
+   "period1",
+   "period2"
+  ],
+  "used_for": "Period suites.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:Olympic_C-64.jpg",
+   "https://commons.wikimedia.org/wiki/File:Olympic_C-76.jpg"
+  ]
+ },
+ {
+  "id": "marconi-olympic",
+  "title": "Olympic’s Marconi room and a 1913 plate of a 5 kW ship station",
+  "by": null,
+  "year": 1913,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Marconi_radio_room_aboard_the_%27Olympic%27.jpg",
+  "rights": "public domain (our files list it for study)",
+  "rooms": [
+   "officers"
+  ],
+  "used_for": "Desk front, clocks and lamp.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:1913_Marconi_operator_room_for_5_kilowatt_ocean_liner_station.JPG"
+  ]
+ },
+ {
+  "id": "olympic-misc",
+  "title": "Olympic E Deck corridor, pantry, service hoist, second class lift, third class general room, boilers",
+  "by": null,
+  "year": null,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Olympic's_boilers.jpg",
+  "rights": "public domain (our files list it for study)",
+  "rooms": [
+   "galley",
+   "general3",
+   "stair2f"
+  ],
+  "used_for": "Working rooms and third class.",
+  "more_urls": [
+   "https://commons.wikimedia.org/wiki/File:E_Deck_corridor_Olympic.jpg",
+   "https://commons.wikimedia.org/wiki/File:3rd_class_lounge_Olympic.jpg",
+   "https://commons.wikimedia.org/wiki/File:Pantry_aboard_RMS_olympic.jpg",
+   "https://commons.wikimedia.org/wiki/File:Olympic_second_class_lift.jpg",
+   "https://commons.wikimedia.org/wiki/File:2nd_class_elevator_(RMS_Olympic).jpg"
+  ]
+ },
+ {
+  "id": "squash-court",
+  "title": "Photograph of Olympic’s squash court, about 1914",
+  "by": null,
+  "year": 1914,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Olympic_Squash_Court.png",
+  "rights": "public domain (Wikimedia Commons) ; uploader says CC0, origin not clear",
+  "rooms": [
+   "squash"
+  ],
+  "used_for": "The squash court.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "purser-office",
+  "title": "Second class purser’s office on Olympic’s E Deck, 1920s",
+  "by": null,
+  "year": 1920,
+  "kind": "photograph",
+  "holder": "titanicofficers.com",
+  "url": "https://titanicofficers.com/titanic_09_mcelroy_07.html",
+  "rights": "not settled (copyright unknown; measured and linked, never shown)",
+  "rooms": [
+   "stair2a"
+  ],
+  "used_for": "Purser’s office."
+ },
+ {
+  "id": "nmni-other",
+  "title": "Harland and Wolff photographs of Olympic and Titanic rooms (H1530, H1547, H1588, H1589, H1603, H1605)",
+  "by": "Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI",
+  "url": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1547",
+  "rights": "not noted",
+  "rooms": [
+   "furn_first",
+   "period2",
+   "suites"
+  ],
+  "used_for": "Baths, lounge and cabins.",
+  "more_urls": [
+   "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1530",
+   "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1588",
+   "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1589",
+   "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1603",
+   "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1605"
+  ]
+ },
+ {
+  "id": "nmni-empire",
+  "title": "Olympic’s Empire style suite bedroom, H1590 to H1592",
+  "by": "Harland and Wolff",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "National Museums NI",
+  "url": "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1590",
+  "rights": "not settled (name the museum and ask before use)",
+  "rooms": [
+   "period2",
+   "staterooms",
+   "suites"
+  ],
+  "used_for": "Empire style suite.",
+  "more_urls": [
+   "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1591",
+   "https://collections.nationalmuseumsni.org/object-hoyfm-hw-h1592"
+  ]
+ },
+ {
+  "id": "wsl-stairs",
+  "title": "Company colour picture of the Grand Staircase",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Olympic_%26_Titanic_Grand_Staircase.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "stairs2"
+  ],
+  "used_for": "Colours of the Grand Staircase."
+ },
+ {
+  "id": "wsl-reception",
+  "title": "Company colour picture of the reception room",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Titanic_%26_Olympic_1st_Class_Reception_Room.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "recep"
+  ],
+  "used_for": "Colours of the reception room."
+ },
+ {
+  "id": "wsl-dining",
+  "title": "Company colour picture of the first class dining saloon",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Period_Illustration_of_Titanic_%26_Olympic_1st_Class_Dining_Room.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "saloon"
+  ],
+  "used_for": "Colours of the first class dining saloon."
+ },
+ {
+  "id": "wsl-reading",
+  "title": "Company colour picture of the reading and writing room",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Illustration_of_Titanic_and_Olympic_1st_Class_R_%26_W_Room.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "reading"
+  ],
+  "used_for": "Colours of the reading and writing room."
+ },
+ {
+  "id": "wsl-smoking",
+  "title": "Company colour picture of the smoking room",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Period_Drawing_of_1st_Class_Smoking_Room_aboard_Olympic.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "smoking"
+  ],
+  "used_for": "Colours of the smoking room."
+ },
+ {
+  "id": "wsl-restaurant",
+  "title": "Company colour picture of the restaurant",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Illustration_of_Titanic_1st_Class_Restaurant.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "restaurant"
+  ],
+  "used_for": "Colours of the restaurant."
+ },
+ {
+  "id": "wsl-verandah",
+  "title": "Company colour picture of the verandah café",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Ca._1911_Period_Advertisement_Iillustration_of_Olympic_%26_Titanic_Verandah_Cafe.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "palm",
+   "palmp"
+  ],
+  "used_for": "Colours of the verandah café."
+ },
+ {
+  "id": "wsl-pool",
+  "title": "Company colour picture of the swimming bath",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Olympic_%26_Titanic_1st_Class_Pool_Drawing.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [],
+  "used_for": "Colours of the swimming bath."
+ },
+ {
+  "id": "wsl-cooling",
+  "title": "Company colour picture of the Turkish bath cooling room",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Cool_Room_of_the_Turkish_Baths,_RMS_Olympic.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [],
+  "used_for": "Colours of the Turkish bath cooling room."
+ },
+ {
+  "id": "wsl-3rd-dining",
+  "title": "Company colour picture of the third class dining saloon",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Contemporary_Drawing_of_Olympic_%26_Titanic_3rd_Class_Dining_Room.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "dining3"
+  ],
+  "used_for": "Colours of the third class dining saloon."
+ },
+ {
+  "id": "wsl-3rd-smoke",
+  "title": "Company colour picture of the third class smoke room",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Contemporary_Drawing_of_Titanic_and_Olympic_3rd_Class_Smoke_Room.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "smoke3"
+  ],
+  "used_for": "Colours of the third class smoke room.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "wsl-general",
+  "title": "Company colour picture of the third class general room",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Period_Illustration_of_Olympic_and_Titanic_3rd_Class_General_Room.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "general3"
+  ],
+  "used_for": "Colours of the third class general room.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "wsl-2nd-dining",
+  "title": "Company colour picture of the second class dining saloon",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Second_class_dining_room_on_RMS_Olympic.jpg",
+  "rights": "public domain or no known restrictions (Wikimedia Commons)",
+  "rooms": [
+   "dining2"
+  ],
+  "used_for": "Colours of the second class dining saloon."
+ },
+ {
+  "id": "wsl-library",
+  "title": "Company colour picture of the second class library",
+  "by": "White Star Line",
+  "year": 1911,
+  "kind": "colour picture",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:RMS_Olympic_second_class_library_(30556329924).jpg",
+  "rights": "public domain (our files list it for study)",
+  "rooms": [],
+  "used_for": "Colours of the second class library."
+ },
+ {
+  "id": "booklet-restaurant",
+  "title": "White Star booklet of 1912, restaurant tables laid",
+  "by": "White Star Line",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Titanic_A_La_Carte_restaurant.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "restaurant"
+  ],
+  "used_for": "Restaurant table settings.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "titanic-graving-dock",
+  "title": "Titanic in the Thompson dry dock",
+  "by": "Robert Welch",
+  "year": 1912,
+  "kind": "photograph",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_in_Thompson_Graving_Dock.jpg",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "promb",
+   "promc",
+   "stair2a"
+  ],
+  "used_for": "Hull side and doors.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "third-menu",
+  "title": "Third class menu of 14 April 1912",
+  "by": null,
+  "year": 1912,
+  "kind": "surviving object",
+  "holder": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:The_third_class_menus_of_R.M.S.TITANIC_(April_14._1912%EF%BC%89.jpg",
+  "rights": "public domain",
+  "rooms": [
+   "dining3"
+  ],
+  "used_for": "Third class meals."
+ },
+ {
+  "id": "menus-nmm",
+  "title": "Printed menus of 14 April 1912, LMQ/1/7 and LMQ/1/12/2",
+  "by": null,
+  "year": 1912,
+  "kind": "surviving object",
+  "holder": "National Maritime Museum, Greenwich",
+  "url": "https://www.rmg.co.uk/collections/archive/rmgc-object-484157",
+  "rights": "the object is of 1911 or 1912; the picture belongs to the museum or archive: studied, not shown",
+  "rooms": [
+   "dining2",
+   "galley"
+  ],
+  "used_for": "What was served."
+ },
+ {
+  "id": "nmm-carpet",
+  "title": "Carpet from a Titanic stateroom (ZBA3038)",
+  "by": null,
+  "year": 1911,
+  "kind": "surviving object",
+  "holder": "National Maritime Museum, Greenwich",
+  "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-262679",
+  "rights": "the object is of 1911 or 1912; the picture belongs to the museum or archive: studied, not shown",
+  "rooms": [
+   "period2",
+   "staterooms",
+   "suites"
+  ],
+  "used_for": "Carpet pattern and colour."
+ },
+ {
+  "id": "naturalearth",
+  "title": "Natural Earth coastlines",
+  "by": "Natural Earth",
+  "year": null,
+  "kind": "web page",
+  "holder": "Natural Earth",
+  "url": null,
+  "rights": "public domain",
+  "rooms": [
+   "gym"
+  ],
+  "used_for": "Route map in the gymnasium."
+ },
+ {
+  "id": "louvre-hunts",
+  "title": "The Hunts of Maximilian (Les Belles Chasses de Guise), scenes of July and September",
+  "by": null,
+  "year": null,
+  "kind": "drawing",
+  "holder": "Louvre, Paris; Wikimedia Commons; French Wikipedia",
+  "url": "https://fr.wikipedia.org/wiki/Tenture_Les_Chasses_de_Maximilien",
+  "rights": "public domain (Wikimedia Commons)",
+  "rooms": [
+   "recep"
+  ],
+  "used_for": "Figures and colours of the reception room tapestry."
+ },
+ {
+  "id": "titanic-pages",
+  "title": "Titanic Pages articles (café, officers, squash, restaurant, band, Douglas)",
+  "by": "titanicpages.com",
+  "year": null,
+  "kind": "web page",
+  "holder": "titanicpages.com",
+  "url": "https://www.titanicpages.com/band",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "baths",
+   "cafe",
+   "officers",
+   "restaurant",
+   "squash"
+  ],
+  "used_for": "Quoted texts and details of several rooms.",
+  "more_urls": [
+   "https://www.titanicpages.com/squashcourt",
+   "https://www.titanicpages.com/cafeparisien",
+   "https://www.titanicpages.com/mahaladouglas",
+   "https://www.titanicpages.com/officersquarters",
+   "https://www.titanicpages.com/alacarterestaurant"
+  ]
+ },
+ {
+  "id": "wilson-wm",
+  "title": "Officers’ quarters and witness articles (36, 37, mystery 02)",
+  "by": "williammurdoch.net",
+  "year": null,
+  "kind": "web page",
+  "holder": "williammurdoch.net",
+  "url": "https://williammurdoch.net/mystery02_witness_03_edaly.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "officers"
+  ],
+  "used_for": "Officers’ furniture and uniform.",
+  "more_urls": [
+   "https://www.williammurdoch.net/articles_36_Murdochs_cabin.html"
+  ]
+ },
+ {
+  "id": "kerr",
+  "title": "The wireless installation of R.M.S. Titanic",
+  "by": "D. A. (R.) Kerr",
+  "year": 2018,
+  "kind": "article",
+  "holder": "dougkerr.net",
+  "url": "http://dougkerr.net/Pumpkin/articles/Titanic_wireless.pdf",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "officers"
+  ],
+  "used_for": "Marconi room sizes and apparatus."
+ },
+ {
+  "id": "halpern",
+  "title": "Titanic’s Prime Mover; Speed and Revolutions",
+  "by": "Samuel Halpern",
+  "year": null,
+  "kind": "article",
+  "holder": "titanicology.com",
+  "url": "https://www.titanicology.com/Titanica/TitanicsPrimeMover.htm",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "boilers",
+   "engine"
+  ],
+  "used_for": "Engines, boiler rooms and speed."
+ },
+ {
+  "id": "mengot",
+  "title": "Roy Mengot on the builders’ plans and turning circle",
+  "by": "Roy Mengot, TRMA",
+  "year": null,
+  "kind": "article",
+  "holder": "trmaarchive.com",
+  "url": "https://trmaarchive.com/db/db-01/db_09.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "prom"
+  ],
+  "used_for": "Plans and handling."
+ },
+ {
+  "id": "bryant",
+  "title": "Nigel Bryant on the interiors",
+  "by": "Nigel Bryant, TRMA",
+  "year": null,
+  "kind": "article",
+  "holder": "trmaarchive.com",
+  "url": "https://trmaarchive.com/articles/nigelbryant/interior.shtml",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "palm",
+   "reading",
+   "smoking"
+  ],
+  "used_for": "Interiors and colours.",
+  "more_urls": [
+   "https://www.trmaarchive.com/articles/nigelbryant/interior.shtml"
+  ]
+ },
+ {
+  "id": "trma-paint",
+  "title": "Paint and materials guide",
+  "by": "Titanic Research and Modeling Association",
+  "year": null,
+  "kind": "web page",
+  "holder": "trmaarchive.com; archived forum",
+  "url": "https://trmaarchive.com/paint",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "prom",
+   "stair3"
+  ],
+  "used_for": "Paint colours.",
+  "more_urls": [
+   "https://www.trmaarchive.com/paint",
+   "https://web.archive.org/web/2004/http://titanic-model.com/archive/content/Messages/titanic/6/616.html"
+  ]
+ },
+ {
+  "id": "trma-other",
+  "title": "Deck planking, steering gear and other technical notes",
+  "by": "Art Braunschweiger and others, TRMA",
+  "year": null,
+  "kind": "article",
+  "holder": "trmaarchive.com",
+  "url": "https://trmaarchive.com/articles/planking/Deck%20Planking.htm",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "aft",
+   "prom",
+   "promc"
+  ],
+  "used_for": "Planking and steering gear.",
+  "more_urls": [
+   "https://www.trmaarchive.com/articles/tech/TechFeatureMay2005.htm"
+  ]
+ },
+ {
+  "id": "bob-read",
+  "title": "Articles on windlasses, capstans and the C Deck machinery room",
+  "by": "Bob Read",
+  "year": 2022,
+  "kind": "article",
+  "holder": "titanic-cad-plans.com (Internet Archive)",
+  "url": "http://web.archive.org/web/20221001023544/http://www.titanic-cad-plans.com/wp-content/uploads/2022/08/Machinery-Room-1.pdf",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "aft"
+  ],
+  "used_for": "Deck machinery.",
+  "more_urls": [
+   "http://web.archive.org/web/20190519124633/http://www.titanic-cad-plans.com/wp-content/uploads/2010/06/Windlass-article.pdf",
+   "http://web.archive.org/web/20211224201512/http://www.titanic-cad-plans.com/wp-content/uploads/2021/11/Green-capstans-and-windlasses-article-revised.pdf"
+  ]
+ },
+ {
+  "id": "quiet-sea",
+  "title": "Titanic Steering Gear",
+  "by": "A Quiet Sea",
+  "year": null,
+  "kind": "article",
+  "holder": "aquietsea.org",
+  "url": "https://www.aquietsea.org/pdfs/TITANIC%20STEERING%20GEAR.pdf",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "aft"
+  ],
+  "used_for": "Steering gear and telemotor."
+ },
+ {
+  "id": "chirnside-web",
+  "title": "Mark Chirnside’s articles (electric lighting; chapter 5; Peskett’s notes of 1911)",
+  "by": "Mark Chirnside",
+  "year": null,
+  "kind": "article",
+  "holder": "markchirnside.co.uk",
+  "url": "https://markchirnside.co.uk/olympic-titanic-triumph-and-disaster-chapter-5/",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "restrecep"
+  ],
+  "used_for": "Lighting and interior changes.",
+  "more_urls": [
+   "https://markchirnside.co.uk/did-you-know-about-the-electric-lighting-in-the-toilets/"
+  ]
+ },
+ {
+  "id": "rmsolympic",
+  "title": "Pages on Olympic’s rooms and the 1935 sale",
+  "by": "rmsolympic.org",
+  "year": null,
+  "kind": "web page",
+  "holder": "rmsolympic.org (Internet Archive)",
+  "url": "https://web.archive.org/web/20131031045239/http://rmsolympic.org/c64.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "furn_first",
+   "lounge",
+   "restaurant",
+   "smoking",
+   "stairs2"
+  ],
+  "used_for": "Room details and colours from the 1935 sale.",
+  "more_urls": [
+   "https://web.archive.org/web/20131031031312/http://rmsolympic.org/c86.html",
+   "https://web.archive.org/web/20131031020126/http://rmsolympic.org/lounge.html",
+   "https://web.archive.org/web/20130623171450/http://www.rmsolympic.org/c62.html",
+   "https://web.archive.org/web/20130610070028/http://www.rmsolympic.org/c82.html",
+   "https://web.archive.org/web/20120411094123/http://www.rmsolympic.org/rest.html",
+   "https://web.archive.org/web/20111103165044/http://www.rmsolympic.org/smoke.html",
+   "https://web.archive.org/web/20120409164715/http://www.rmsolympic.org/grand.html"
+  ]
+ },
+ {
+  "id": "sale-1935",
+  "title": "Catalogue of the 1935 sale of Olympic’s fittings (seen only as summaries and excerpts)",
+  "by": "Knight, Frank & Rutley",
+  "year": 1935,
+  "kind": "book",
+  "holder": "Encyclopedia Titanica sells a transcript",
+  "url": "https://www.encyclopedia-titanica.org/store/product/1935-olympic-dispersal-auction-catalogue/",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "lounge",
+   "officers",
+   "period1",
+   "recep",
+   "restaurant",
+   "smoking",
+   "stair2a",
+   "stair2f",
+   "stairs2"
+  ],
+  "used_for": "Woods and cloths room by room, as in 1935."
+ },
+ {
+  "id": "sauder-2004",
+  "title": "Pictures of the 2004 auction at Haltwhistle",
+  "by": "Eric Sauder",
+  "year": 2004,
+  "kind": "web page",
+  "holder": "northatlanticrun.com (Internet Archive)",
+  "url": "https://web.archive.org/web/20101206070642/http://www.northatlanticrun.com/400auction2004gallery.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "stair2a",
+   "stair2f"
+  ],
+  "used_for": "Fittings from Olympic’s second class stair."
+ },
+ {
+  "id": "gg-archives",
+  "title": "GG Archives: provisions, cargo manifest, deck descriptions",
+  "by": "GG Archives",
+  "year": null,
+  "kind": "web page",
+  "holder": "ggarchives.com",
+  "url": "https://www.ggarchives.com/OT/Titanic/04-Provisions.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "palm",
+   "reading",
+   "smoking",
+   "stairs2"
+  ],
+  "used_for": "Stores, cargo and deck plans."
+ },
+ {
+  "id": "dutch-press",
+  "title": "Dutch newspapers and journals of 1910 to 1912 on the fitting out",
+  "by": null,
+  "year": 1912,
+  "kind": "article",
+  "holder": "Royal Library of the Netherlands (Delpher)",
+  "url": "https://resolver.kb.nl/resolve?urn=ddd:010649902:mpeg21:a0010",
+  "rights": "published in 1912, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [
+   "furn_first",
+   "palmp",
+   "period1",
+   "stairs2",
+   "suites"
+  ],
+  "used_for": "Mutters rooms and Van Vliet cane furniture.",
+  "more_urls": [
+   "https://resolver.kb.nl/resolve?urn=MMKB04:000138687:mpeg21:a0061",
+   "https://resolver.kb.nl/resolve?urn=MMKB15:000787096:mpeg21:a00077",
+   "https://resolver.kb.nl/resolve?urn=MMKB15:000779048:mpeg21:a00003",
+   "https://resolver.kb.nl/resolve?urn=MMKB15:000788032:mpeg21:a00009"
+  ],
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "hague",
+  "title": "Titanic with a touch of The Hague; photograph pages",
+  "by": "Haags Gemeentearchief; titanicinminiatuur",
+  "year": null,
+  "kind": "web page",
+  "holder": "haagsgemeentearchief.nl; blogspot",
+  "url": "http://titanicinminiatuur.blogspot.com/p/fotos-interieur-titanic-ontdekt-in.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "The Dutch decorators.",
+  "more_urls": [
+   "https://www.haagsgemeentearchief.nl/ontdek-de-stad/verhalen-van-de-stad/titanic-met-een-haags-tintje"
+  ]
+ },
+ {
+  "id": "other-press",
+  "title": "Other newspapers and trade journals named on cards (Modern Sanitation, Daily Mirror, Hull Daily Mail, New York Times)",
+  "by": null,
+  "year": 1912,
+  "kind": "article",
+  "holder": "as quoted by later writers",
+  "url": null,
+  "rights": "published in 1912, out of copyright in the United States; the transcript or scan is credited",
+  "rooms": [],
+  "used_for": "Single facts about baths, passengers and cargo.",
+  "checked": "2026-12-25"
+ },
+ {
+  "id": "histbites",
+  "title": "Hampshire HistBites article on beer for Titanic; Titanic Voices as quoted",
+  "by": "Mary Taylor; others",
+  "year": 2022,
+  "kind": "article",
+  "holder": "not noted",
+  "url": null,
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "Provisions."
+ },
+ {
+  "id": "steinway",
+  "title": "Steinway & Sons",
+  "by": null,
+  "year": null,
+  "kind": "web page",
+  "holder": "not noted",
+  "url": null,
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "The reception room piano."
+ },
+ {
+  "id": "mma",
+  "title": "Maritime Museum of the Atlantic",
+  "by": null,
+  "year": null,
+  "kind": "surviving object",
+  "holder": "Maritime Museum of the Atlantic",
+  "url": null,
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "afterstair"
+  ],
+  "used_for": "Lounge details."
+ },
+ {
+  "id": "crew-records",
+  "title": "Crew records and survivors’ accounts as reported in later histories",
+  "by": null,
+  "year": null,
+  "kind": "web page",
+  "holder": "not noted",
+  "url": null,
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "palm",
+   "stairs2"
+  ],
+  "used_for": "People on a few cards."
+ },
+ {
+  "id": "et",
+  "title": "Encyclopedia Titanica: forum threads and pages (seen as search extracts only)",
+  "by": "Encyclopedia Titanica and forum writers",
+  "year": null,
+  "kind": "web page",
+  "holder": "encyclopedia-titanica.org",
+  "url": "https://www.encyclopedia-titanica.org/",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "afterstair",
+   "dining2",
+   "palmp",
+   "restrecep",
+   "smoking",
+   "stairs2"
+  ],
+  "used_for": "Leads on colours, floors and styles.",
+  "more_urls": [
+   "https://www.encyclopedia-titanica.org/titanic/grand-staircase/",
+   "https://www.encyclopedia-titanica.org/community/threads/17491/",
+   "https://www.encyclopedia-titanica.org/community/threads/38115/",
+   "https://www.encyclopedia-titanica.org/community/threads/linoleum.4990/",
+   "https://www.encyclopedia-titanica.org/community/threads/hospital.17680/",
+   "https://www.encyclopedia-titanica.org/community/threads/cabin-b64.53177/",
+   "https://www.encyclopedia-titanica.org/community/threads/cafe-parisien.3531/",
+   "https://www.encyclopedia-titanica.org/community/threads/tile-question.17044/",
+   "https://www.encyclopedia-titanica.org/community/threads/wall-coverings.17049/",
+   "https://www.encyclopedia-titanica.org/voyage-olympic-willem-frederik-piek.html",
+   "https://www.encyclopedia-titanica.org/community/threads/private-bathrooms.5028/",
+   "https://www.encyclopedia-titanica.org/community/threads/titanics-linoleum.52676/",
+   "https://www.encyclopedia-titanica.org/community/threads/carpet-manufactuers.17317/",
+   "https://www.encyclopedia-titanica.org/community/threads/decor-of-passageways.17039/",
+   "https://www.encyclopedia-titanica.org/community/threads/olympic-corridor-tile.5762/",
+   "https://www.encyclopedia-titanica.org/community/threads/a-la-carte-restaurant.31227/",
+   "https://www.encyclopedia-titanica.org/community/threads/suites-on-b-and-c-decks.17237/",
+   "https://www.encyclopedia-titanica.org/community/threads/movie-dining-room-chairs.13690/",
+   "https://www.encyclopedia-titanica.org/community/threads/6x6-linoleum-tiles-color.17047/",
+   "https://www.encyclopedia-titanica.org/community/threads/the-adeck-lounge-colours.17306/",
+   "https://www.encyclopedia-titanica.org/community/threads/white-star-line-blankets.14543/",
+   "https://www.encyclopedia-titanica.org/community/threads/turkish-bath-cooling-room.16980/",
+   "https://www.encyclopedia-titanica.org/community/threads/first-class-dining-saloon.17230/",
+   "https://www.encyclopedia-titanica.org/community/threads/smoking-room-tile-colours.17870/",
+   "https://www.encyclopedia-titanica.org/community/threads/dining-room-linoleum-floor.17054/",
+   "https://www.encyclopedia-titanica.org/community/threads/grand-staircase-model.17132/page-2",
+   "https://www.encyclopedia-titanica.org/community/threads/first-class-smoke-room-furniture.17268/",
+   "https://www.encyclopedia-titanica.org/community/threads/floor-in-first-class-dining-room.17309/",
+   "https://www.encyclopedia-titanica.org/community/threads/1st-class-staterooms-midships-styles.1730/",
+   "https://www.encyclopedia-titanica.org/community/threads/tile-colour-in-3rd-class-open-space.17292/",
+   "https://www.encyclopedia-titanica.org/community/threads/styles-of-staterooms-on-c-and-b-deck.52627/",
+   "https://www.encyclopedia-titanica.org/community/threads/basic-first-class-cabin-carpet-style.53585/",
+   "https://www.encyclopedia-titanica.org/white-star-liner-titanic-46326-tons-largest-vessel-world.html",
+   "https://www.encyclopedia-titanica.org/community/threads/second-class-dining-saloon-tile-on-the-stern.52958/",
+   "https://www.encyclopedia-titanica.org/community/threads/your-favorite-stateroom-style-on-titanic-olympic.31386/",
+   "https://www.encyclopedia-titanica.org/community/threads/olympictitanic-1st-class-reception-rooms-identical.16985/",
+   "https://www.encyclopedia-titanica.org/community/threads/great-new-childrens-book-story-of-the-titanic-by-steve-noon.12792/",
+   "https://www.encyclopedia-titanica.org/community/threads/any-photo-information-on-where-how-the-titanic-olympics-crew-lived.5036/",
+   "https://www.encyclopedia-titanica.org/community/threads/the-third-class-stairwell-general-room-and-smoke-room-had-green-tiles.52995/"
+  ]
+ },
+ {
+  "id": "paullee",
+  "title": "Passenger and crew accounts as quoted by Paul Lee",
+  "by": "Paul Lee",
+  "year": null,
+  "kind": "web page",
+  "holder": "paullee.com",
+  "url": "http://www.paullee.com/titanic/enye.php",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "smoking"
+  ],
+  "used_for": "Who had which cabin; accounts.",
+  "more_urls": [
+   "http://www.paullee.com/titanic/Isham.php",
+   "http://www.paullee.com/titanic/EHart.php",
+   "http://www.paullee.com/titanic/hostby.php",
+   "http://www.paullee.com/titanic/MLines.php",
+   "http://www.paullee.com/titanic/gcohen.php",
+   "http://www.paullee.com/titanic/IHarris.php",
+   "http://www.paullee.com/titanic/etroutt.php",
+   "http://www.paullee.com/titanic/msloane.php",
+   "http://www.paullee.com/titanic/gkemish.php",
+   "https://www.paullee.com/titanic/switch.html",
+   "http://www.paullee.com/titanic/ERussell.php",
+   "http://www.paullee.com/titanic/acleaver.php",
+   "http://www.paullee.com/titanic/kgilnagh.php",
+   "http://www.paullee.com/titanic/eschabert.php",
+   "http://www.paullee.com/titanic/MFutrelle.php",
+   "http://www.paullee.com/titanic/Mellinger.php",
+   "http://www.paullee.com/titanic/mslocombe.php",
+   "http://www.paullee.com/titanic/belowdecks.php",
+   "http://www.paullee.com/titanic/hfrolicher.php",
+   "http://www.paullee.com/titanic/lfrancatelli.php",
+   "http://www.paullee.com/titanic/DonaFerminaOlivaOcana.php"
+  ]
+ },
+ {
+  "id": "wp-ship",
+  "title": "Wikipedia articles on the ship (first, second and third class facilities, Grand Staircase, bridge, crew, musicians)",
+  "by": "Wikipedia",
+  "year": null,
+  "kind": "web page",
+  "holder": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Crew_of_the_Titanic",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "afterstair",
+   "cafe",
+   "dlobby",
+   "furn_first",
+   "open3",
+   "palm",
+   "palmp",
+   "reading",
+   "recep",
+   "restrecep",
+   "smoking",
+   "stair2f",
+   "stairs2"
+  ],
+  "used_for": "Details where nothing older was found.",
+  "more_urls": [
+   "https://en.wikipedia.org/wiki/Musicians_of_the_Titanic",
+   "https://en.wikipedia.org/wiki/Grand_Staircase_of_the_Titanic",
+   "https://en.wikipedia.org/wiki/First-class_facilities_of_the_Titanic",
+   "https://en.wikipedia.org/wiki/Second-_and_third-class_facilities_on_the_Titanic"
+  ]
+ },
+ {
+  "id": "chairs",
+  "title": "Surviving Olympic chairs shown by dealers and societies",
+  "by": null,
+  "year": null,
+  "kind": "surviving object",
+  "holder": "antiques-atlas, hejpiecemaker, luxurylinerrow.com/product/olympic-dining, titanichistoricalsociety.org/chair, restaurant-dining-chair, the-saleroom.com/en-gb/auction-catalogues/henry-aldridge-and-son",
+  "url": "https://hejpiecemaker.com/olympic-chair",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "restaurant"
+  ],
+  "used_for": "Chair forms and colours.",
+  "more_urls": [
+   "https://luxurylinerrow.com/product/olympic-dining-room-chair-first-class/",
+   "https://titanichistoricalsociety.org/chair-first-class-dining-saloon-rms-olympic/",
+   "https://www.whitestarlines.co.uk/original-rms-olympic-a-la-carte-restaurant-dining-chair-473-p.asp",
+   "https://antiques-atlas.com/antique/ships_chair_from_the_white_star_line_rms_olympic_a128/as1085a128",
+   "https://www.the-saleroom.com/en-gb/auction-catalogues/henry-aldridge-and-son/catalogue-id-srhenry10034/lot-af4404ab-22e5-4372-a7e1-a5e100983884"
+  ]
+ },
+ {
+  "id": "floor-tiles",
+  "title": "Surviving linoleum and ceramic floor tiles",
+  "by": null,
+  "year": null,
+  "kind": "surviving object",
+  "holder": "olympic-floor-tiles, rms-olympic-tile-first, whitestarlines.co.uk/rms, linoleum-tile, plymouthauctions, lancasterarts, woolleyandwallis",
+  "url": "https://luxurylinerrow.com/product/olympic-floor-tiles/",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "baths",
+   "stair2f",
+   "stairs2"
+  ],
+  "used_for": "Floor patterns and colours.",
+  "more_urls": [
+   "https://lancasterarts.org/youre-invited/whats-on/titanics-tiles-a-journey",
+   "https://www.whitestarlines.co.uk/rms-olympic-linoleum-floor-tile-508-p.asp",
+   "https://plymouthauctions.co.uk/step-back-in-time-titanic-floor-tile-at-auction",
+   "https://www.whitestarlines.co.uk/rms-olympic-swimming-pool-floor-tile-505-p.asp",
+   "https://www.titanicmuseum.org/artefacts/rms-olympic-second-class-linoleum-tile/",
+   "https://www.whitestarlines.co.uk/rms-olympictitanic-smoking-room-floor-tile-507-p.asp",
+   "https://www.whitestarlines.co.uk/rms-olympictitanic-smoking-room-floor-tile1-984-p.asp",
+   "https://luxurylinerrow.com/product/rms-olympic-tile-first-class-swimming-pool-bathroom/",
+   "https://www.woolleyandwallis.co.uk/departments/20th-century-design/da211015/view-lot/187",
+   "https://www.whitestarlines.co.uk/rms-olympic-1st-class-ladies-toilet-floor-tile-291-p.asp"
+  ]
+ },
+ {
+  "id": "carpets-textiles",
+  "title": "Surviving carpets, blankets, swatches, rugs and linen",
+  "by": null,
+  "year": null,
+  "kind": "surviving object",
+  "holder": "bonhams, purserslocker, carpet-fragment, titanicrelics, lounge-carpet, 1st-class-linen-napkin, lot-20c52299, radar.gsa, museumdata, memorialfund",
+  "url": "https://radar.gsa.ac.uk/7212/",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "furn_first",
+   "period2",
+   "prom",
+   "promb",
+   "stair2f"
+  ],
+  "used_for": "Textiles.",
+  "more_urls": [
+   "https://titanicrelics.com/items/show/19",
+   "https://titanichistoricalsociety.org/carpet-fragment-titanic/",
+   "https://www.memorialfund.org.uk/news/titanic-designs-saved-nation",
+   "https://museumdata.uk/objects/700a7984-a4cf-34a3-aedf-36e5258fd269",
+   "https://museumdata.uk/objects/90bf445e-fc8a-33c6-af8a-0b909fc6bc70",
+   "https://www.titanicmuseum.org/artefacts/rms-olympic-first-class-lounge-carpet/",
+   "https://www.whitestarlines.co.uk/white-star-line-1st-class-linen-napkin-528-p.asp",
+   "https://www.purserslocker.co.uk/blogs/news/the-last-treasures-from-rms-olympic-haltwhistle",
+   "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911",
+   "https://www.the-saleroom.com/en-gb/auction-catalogues/henryaldridgeandsonltd/catalogue-id-henry-10046/lot-20c52299-7387-4e5d-b252-b09900b1e55f",
+   "https://www.bonhams.com/auction/19599/lot/2022/titanic-a-large-section-of-carpet-from-a-1st-class-stateroom-on-c-deck-circa-1911-11-34-x-26-34-in-298-x-679-cm/"
+  ]
+ },
+ {
+  "id": "other-objects",
+  "title": "Other surviving pieces: letters, deck chair, architrave, artefact lists",
+  "by": null,
+  "year": null,
+  "kind": "surviving object",
+  "holder": "canadianstampnews, rrauction, barnebys, forward.com, foxnews, mcny.org, titanicbelfast, smoking-room-ceiling",
+  "url": "https://canadianstampnews.com/?p=38455",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "prom",
+   "reading"
+  ],
+  "used_for": "Letters on board paper, deck chairs and panelling.",
+  "more_urls": [
+   "https://www.rrauction.com/PastAuctionItem/3335636",
+   "https://titanicbelfast.com/history-of-titanic/artefacts",
+   "https://collections.mcny.org/asset-management/24UAKVKOL0",
+   "https://www.barnebys.com/blog/a-letter-sent-from-the-titanic-goes-to-auction",
+   "https://www.titanicmuseum.org/artefacts/rms-olympic-smoking-room-ceiling-architrave/",
+   "https://forward.com/news/breaking-news/197150/last-letter-from-titanic-sells-for-200k/",
+   "https://noticias.foxnews.com/science/first-letter-written-onboard-the-titanic-up-for-sale.amp"
+  ]
+ },
+ {
+  "id": "passenger-bios",
+  "title": "Biographies of passengers and crew on Wikipedia and elsewhere",
+  "by": null,
+  "year": null,
+  "kind": "web page",
+  "holder": "en.wikipedia.org/wiki/, docsteach, outhistory, prologue.blogs",
+  "url": "https://en.wikipedia.org/wiki/Karl_Behr",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "afterstair"
+  ],
+  "used_for": "Cabin cards and people.",
+  "more_urls": [
+   "https://en.wikipedia.org/wiki/Jack_Thayer",
+   "https://en.wikipedia.org/wiki/Ruth_Becker",
+   "https://en.wikipedia.org/wiki/Norman_Craig",
+   "https://en.wikipedia.org/wiki/Millvina_Dean",
+   "https://en.wikipedia.org/wiki/Francis_Browne",
+   "https://en.wikipedia.org/wiki/Margaret_Brown",
+   "https://en.wikipedia.org/wiki/Edith_Rosenbaum",
+   "https://en.wikipedia.org/wiki/Madeleine_Astor",
+   "https://en.wikipedia.org/wiki/Lillian_Asplund",
+   "https://en.wikipedia.org/wiki/Edward_Austin_Kent",
+   "https://en.wikipedia.org/wiki/Marjorie_Newell_Robb",
+   "https://en.wikipedia.org/wiki/Harry_Elkins_Widener",
+   "https://en.wikipedia.org/wiki/Agnes_Sandstr%C3%B6m",
+   "https://en.wikipedia.org/wiki/Sidney_Leslie_Goodwin",
+   "https://en.wikipedia.org/wiki/Michel_Marcel_Navratil",
+   "https://en.wikipedia.org/wiki/Helen_Churchill_Candee",
+   "https://en.wikipedia.org/wiki/Frank_John_William_Goldsmith",
+   "https://en.wikipedia.org/wiki/Edward_Smith_%28sea_captain%29",
+   "https://docsteach.org/document/claim-of-charlotte-d-m-cardeza/",
+   "https://outhistory.org/exhibits/show/titanic/titanicbuttmillet",
+   "https://en.wikipedia.org/wiki/No%C3%ABl_Leslie,_Countess_of_Rothes",
+   "https://prologue.blogs.archives.gov/2012/02/07/rms-titanic-letters-from-a-lost-liner/"
+  ]
+ },
+ {
+  "id": "cherub-web",
+  "title": "Pages on the bronze figures of the staircase",
+  "by": null,
+  "year": null,
+  "kind": "web page",
+  "holder": "titanicclock, money.cnn, titanicconnections.com/?p=3079",
+  "url": "https://www.titanicconnections.com/?p=3079",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "afterstair"
+  ],
+  "used_for": "The cherub lamps.",
+  "more_urls": [
+   "https://www.titanicclock.com/the-titanic-cherub",
+   "https://www.titanicclock.com/sculpting-the-cherub",
+   "https://money.cnn.com/galleries/2012/pf/1203/gallery.titanic-auction/3.html"
+  ]
+ },
+ {
+  "id": "adams-style",
+  "title": "Adams style",
+  "by": null,
+  "year": null,
+  "kind": "web page",
+  "holder": "rmstitanicdesign",
+  "url": "https://www.rmstitanicdesign.com/post/adams-style",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "The library and period style."
+ },
+ {
+  "id": "misc-web",
+  "title": "Other web pages (nurseries, Southampton, card sharps, French description, restaurant trio, squash coach, Turkish baths, Van Vliet, china reissue, flooring patterns, Tumblr, café history)",
+  "by": null,
+  "year": null,
+  "kind": "web page",
+  "holder": "sotonopedia, seesouthampton, timmaltin, titanic-1912.fr, titanicpiano, squashmad, jmilford, victorianturkishbath, superyachtnews, tumblr, cafeparisien.com/history, titanic.fandom",
+  "url": "https://titanic-1912.fr/page73.htm",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "afterstair",
+   "baths",
+   "palmp",
+   "restaurant",
+   "restrecep",
+   "smoking",
+   "squash"
+  ],
+  "used_for": "Single details.",
+  "more_urls": [
+   "https://cafeparisien.com/history.php",
+   "https://www.seesouthampton.co.uk/titanic/",
+   "https://titanic.fandom.com/wiki/Cabin_A-37",
+   "https://www.superyachtnews.com/fleet/titanic-china",
+   "https://timmaltin.com/2019/03/10/card-sharps-titanic/",
+   "http://sotonopedia.wikidot.com/page-browse:bealing-s-nurseries",
+   "https://www.jmilford-titanic.com/2014/05/the-turkish-baths.html",
+   "https://squashmad.com/breaking-news/bbc-tribute-to-the-titanics-squash-coach",
+   "https://titanicpiano.blog/2012/04/12/titanics-second-band-trio-for-restaurant-and-cafe-parisien/",
+   "https://www.tumblr.com/magnificenttitanic/26106408090/the-first-class-lounge-on-board-rms-olympic",
+   "https://www.victorianturkishbath.org/6DIRECTORY/AtoZEstab/Liners/TitanOlympic/aapix/TitanicPlan_w.htm"
+  ]
+ },
+ {
+  "id": "titanic-ma",
+  "title": "Floor patterns after Beveridge (model maker’s pages)",
+  "by": "titanic-ma.weebly.com",
+  "year": null,
+  "kind": "web page",
+  "holder": "titanic-ma.weebly.com",
+  "url": "https://titanic-ma.weebly.com/floor-patterns.html",
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [
+   "general3",
+   "smoke2",
+   "smoke3",
+   "stair2a",
+   "stair2f",
+   "stair3",
+   "stairs2"
+  ],
+  "used_for": "Floor tile patterns and colours."
+ },
+ {
+  "id": "own-connections",
+  "title": "Titanic Connections and Titanic fandom pages on the bridge and cabins",
+  "by": null,
+  "year": null,
+  "kind": "web page",
+  "holder": "titanicconnections.com",
+  "url": null,
+  "rights": "copyright of its author or holder; used for facts and measures only, nothing copied or shown",
+  "rooms": [],
+  "used_for": "Wheelhouse shape."
+ },
+ {
+  "id": "wp-wilkinson",
+  "title": "Norman Wilkinson (artist)",
+  "by": "Wikipedia",
+  "year": 2026,
+  "kind": "web page",
+  "holder": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Norman_Wilkinson_(artist)",
+  "rights": "CC BY-SA 4.0",
+  "rooms": [
+   "smoking"
+  ],
+  "used_for": "What became of the smoking room’s painting, and the later copy by his son Rodney"
+ }
+]

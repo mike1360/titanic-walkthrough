@@ -1,0 +1,1105 @@
+[
+ {
+  "deck": "A",
+  "room": "A-36",
+  "name": "Thomas Andrews, the builder",
+  "text": "Thomas Andrews, 39, led the shipyard men who came along to put small faults right. The printed passenger list gives him no cabin. We know A-36 from his steward, Henry Etches, who brought fruit and tea at seven each morning and saw rolled plans beside the bed. Etches said he was working all the time. He was lost.",
+  "grade": "documented",
+  "source": "Testimony of steward Henry Etches, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq09Etches01.php"
+ },
+ {
+  "deck": "A",
+  "room": "A-34",
+  "name": "The Dodge family",
+  "text": "Dr Washington Dodge, 52, of San Francisco, his wife Ruth and their son Washington, 4, are on the printed list in A-34. Mother and son left in boat 5. The doctor stood back from boat 13 until dining steward Frederick Ray pushed him in and followed. All three were saved.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave, 1912; Frederick Ray, US Senate inquiry",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111263"
+ },
+ {
+  "deck": "A",
+  "room": "A-37",
+  "name": "Father Browne and his camera",
+  "text": "Francis Browne, 32, was training to be a priest. An uncle gave him a ticket as far as Queenstown, and his photographs of those two days show rooms and people we would never have seen. The number A-37 comes from later writers. Steward Etches said one of the two cabins here was empty, which fits: Browne left on 11 April.",
+  "grade": "likely",
+  "source": "Biography of Francis Browne; Henry Etches, US Senate inquiry; the list of 1912 does not name him",
+  "link": "https://en.wikipedia.org/wiki/Francis_Browne"
+ },
+ {
+  "deck": "A",
+  "room": "A-7",
+  "name": "James Clinch Smith’s piece of ice",
+  "text": "The printed list puts James Clinch Smith, 56, in A-7. A later study found signs that he was moved to a better room. After the collision his friend Colonel Gracie met him by the stairs. Mr Smith opened his hand and showed him a flat piece of ice, a souvenir to take home. He was lost.",
+  "grade": "likely",
+  "source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+  "link": "https://www.gutenberg.org/ebooks/67584"
+ },
+ {
+  "deck": "A",
+  "room": "A-11",
+  "name": "Edith Rosenbaum and her musical pig",
+  "text": "Edith Rosenbaum, a fashion writer, remembered a large cabin near the front, with a bath and a window on the promenade. Researchers name A-11; the printed list leaves her out. Steward Wareham fetched her toy pig, a present from her mother that played a tune when its tail was turned. She was saved in boat 11. The steward was lost.",
+  "grade": "likely",
+  "source": "Her own account; the cabin number is from later researchers",
+  "link": "http://www.paullee.com/titanic/ERussell.php"
+ },
+ {
+  "deck": "A",
+  "room": "A-20",
+  "name": "Travelling as Mr and Mrs Morgan",
+  "text": "Sir Cosmo Duff Gordon, 49, and his wife Lucy, 48, a famous dressmaker, are on the printed list as Mr and Mrs Morgan, in A-16 and A-20. She wrote of pink curtains and an electric heater. They were saved in boat 1, which left with twelve people in it and had room for forty.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave, 1912",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111265"
+ },
+ {
+  "deck": "A",
+  "room": "A-21",
+  "name": "Two names for one cabin",
+  "text": "George Rheims, 36, swore in 1913 that his cabin was A-21. The printed list gives one berth in it to John Brady, 41, so the two may have shared. After the shock Mr Rheims met his brother-in-law, Joseph Loring, at the top of the stairs. He was saved from the half flooded boat A. The other two were lost.",
+  "grade": "documented",
+  "source": "Sworn deposition of George Rheims, 14 November 1913",
+  "link": "https://www.titanicinquiry.org/lol/depositions/rheims01.php"
+ },
+ {
+  "deck": "A",
+  "room": "A-23",
+  "name": "Algernon Barkworth’s locked door",
+  "text": "Algernon Barkworth, 47, from Hessle in Yorkshire, is listed in A-23. He told a newspaper at home that when he came back a second time his door was locked. He jumped, swam, and got on to the upturned boat B. Cabins were being locked against thieves, a steward told Colonel Gracie.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; story from the Hull Daily Mail, 1912",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+ },
+ {
+  "deck": "A",
+  "room": "A-24",
+  "name": "Washington Roebling’s last visit",
+  "text": "Washington Roebling, 31, was a nephew of the chief engineer of the Brooklyn Bridge. He is listed in A-24. Elizabeth Shutes wrote that he came to her cabin, took her and young Margaret Graham upstairs, saw them into boat 3 and stepped back on deck. He was lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Miss Shutes in Gracie’s book, 1913",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+ },
+ {
+  "deck": "A",
+  "room": "A-29",
+  "name": "Edith Evans gave up her place",
+  "text": "Edith Evans, 36, is listed in A-29. At the last boat she would not go before Caroline Brown, a lady in Colonel Gracie’s care. “You go first,” she said. “You are married and have children.” Mrs Brown was saved. Miss Evans could not get in after her. She was one of four women in first class who were lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+  "link": "https://www.gutenberg.org/ebooks/67584"
+ },
+ {
+  "deck": "B",
+  "room": "B-52",
+  "name": "Bruce Ismay’s suite",
+  "text": "Bruce Ismay, 49, was the head of the White Star Line. “B-52 is the room I had,” he told the Senate. In London he was less sure and said 52 or 56, and a steward remembered 48 or 50. Researchers give him the whole port suite, B-52, B-54 and B-56. He was saved in boat C.",
+  "grade": "documented",
+  "source": "Testimony of Bruce Ismay, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq01Ismay01.php"
+ },
+ {
+  "deck": "B",
+  "room": "B-51",
+  "name": "Mrs Cardeza’s fourteen trunks",
+  "text": "Charlotte Cardeza, 58, and her son Thomas, 36, had B-51, B-53 and B-55, with her maid Anna Ward and his valet Gustave Lesueur. Her claim for the things she lost fills nearly twenty pages: fourteen trunks, four suitcases and three crates. All four people were saved in boat 3.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; her claim, US National Archives",
+  "link": "https://docsteach.org/document/claim-of-charlotte-d-m-cardeza/"
+ },
+ {
+  "deck": "B",
+  "room": "B-96",
+  "name": "The Carter family",
+  "text": "William Carter, 36, his wife Lucile and their children Lucile, 13, and William, 11, had B-96 and B-98. Their steward, Henry Etches, said that the valet, Alexander Cairns, slept in 96, the inside cabin. Mrs Carter and the children were saved in boat 4 and Mr Carter in boat C. Mr Cairns was lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Henry Etches, US Senate inquiry",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq09Etches01.php"
+ },
+ {
+  "deck": "B",
+  "room": "B-84",
+  "name": "Benjamin Guggenheim and his secretary",
+  "text": "Benjamin Guggenheim, 46, and Victor Giglio, 24, are listed in B-84. Steward Etches woke them and put a lifebelt on Mr Guggenheim. “This will hurt,” he said. Etches told him there was plenty of time and to put on some clothes, and came back for him a few minutes later. Both men were lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Henry Etches, US Senate inquiry",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq09Etches01.php"
+ },
+ {
+  "deck": "B",
+  "room": "B-49",
+  "name": "B-49 or B-47? The Bishops",
+  "text": "Dickinson Bishop, 25, and his wife Helen, 19, are listed in B-49. Mrs Bishop told the Senate B-47. A steward laughed and said that the ship had “only struck a little piece of ice”, so they went back to bed. A man from a cabin nearby woke them again. They were saved in boat 7, the first to leave.",
+  "grade": "uncertain",
+  "source": "Passenger list carried by steward Herbert Cave against Helen Bishop, US Senate inquiry",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq11BishopH01.php"
+ },
+ {
+  "deck": "B",
+  "room": "B-22",
+  "name": "Captain Crosby and his family",
+  "text": "Edward Crosby, 70, was a shipping man from Milwaukee. His wife Catherine swore that they had cabin 22 and their daughter Harriette 26. When the engines stopped he dressed, went to look, and came back to say: “You will lie there and drown.” The two women were saved. Captain Crosby was lost.",
+  "grade": "documented",
+  "source": "Affidavit of Catherine Crosby, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq18Crosby01.php"
+ },
+ {
+  "deck": "B",
+  "room": "B-35",
+  "name": "Léontine Aubart and her maid",
+  "text": "The singer Léontine Aubart, 24, is on the printed list as Mrs Aubert, “and Maid”. The maid had a name too: Emma Sägesser, also 24. The two women were saved in boat 9. Miss Aubart was travelling with Benjamin Guggenheim, whose cabin was B-84.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave, 1912",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+ },
+ {
+  "deck": "B",
+  "room": "B-5",
+  "name": "Miss Allen and her cousin",
+  "text": "Elisabeth Allen, 29, shared B-5 with her cousin Georgette Madill, 16. Her aunt, Mrs Robert, had B-3 next door. The aunt’s maid, Emilie Kreuchen, came to the door that night: “Miss Allen, the baggage room is full of water.” Soon the maid’s own cabin, on E Deck, was flooded. All four were saved in boat 2.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Miss Allen in Gracie’s book, 1913",
+  "link": "https://www.gutenberg.org/ebooks/67584"
+ },
+ {
+  "deck": "B",
+  "room": "B-37",
+  "name": "The architect with the pockets",
+  "text": "Edward Kent, 58, an architect from Buffalo, is listed in B-37. He was one of the small circle of friends round the writer Helen Candee. When she had to leave without luggage, she gave him a tiny portrait of her mother and a flask to keep, because he had pockets. He was lost. Both things were found.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; biography of Helen Candee",
+  "link": "https://en.wikipedia.org/wiki/Helen_Churchill_Candee"
+ },
+ {
+  "deck": "B",
+  "room": "B-38",
+  "name": "Major Archibald Butt",
+  "text": "Archibald Butt, 46, was military aide to Presidents Roosevelt and Taft. The printed list gives him B-38. Colonel Gracie saw him in the smoking room late that night. Mrs Douglas, leaving in boat 2, saw him standing near by on deck with his friend Clarence Moore. Both men were lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Mahala Douglas, US Senate inquiry",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111263"
+ },
+ {
+  "deck": "B",
+  "room": "B-63",
+  "name": "The Ryersons on their way home",
+  "text": "Arthur and Emily Ryerson booked late, so the printed list leaves them out. She remembered large cabins very far aft on B Deck; researchers name B-57, B-59, B-63 and B-66. At the boat someone tried to stop their son John. “Of course, that boy goes with his mother; he is only 13,” said his father, who was lost.",
+  "grade": "uncertain",
+  "source": "Affidavit of Emily Ryerson, US Senate inquiry; numbers from later researchers",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq16Ryerson01.php"
+ },
+ {
+  "deck": "B",
+  "room": "B-69",
+  "name": "Charles Hays trusted the ship",
+  "text": "Charles Hays, 55, was president of the Grand Trunk Railway of Canada. He is listed in B-69, his daughter and son-in-law, the Davidsons, in B-71. Major Peuchen showed him the ice and said the ship was leaning over. “You can not sink this boat,” said Mr Hays. The two men were lost, the women of the family were saved.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Arthur Peuchen, US Senate inquiry",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264"
+ },
+ {
+  "deck": "B",
+  "room": "B-76",
+  "name": "B-76 or B-78? A shut door",
+  "text": "William Spencer, 57, his wife Marie and their maid are listed in B-76 and B-80. Steward Etches told of number 78: the door stayed shut, he banged on it with both hands, and a lady called: “Tell me what the trouble is.” He thought the name began with S. The two women were saved. Mr Spencer was lost.",
+  "grade": "uncertain",
+  "source": "Passenger list carried by steward Herbert Cave against Henry Etches, US Senate inquiry",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+ },
+ {
+  "deck": "B",
+  "room": "B-20",
+  "name": "At table with Thomas Andrews",
+  "text": "Albert and Vera Dick of Calgary are listed in B-20. They ate at Thomas Andrews’s table and remembered how he spoke of his wife, his little girl and his home. After the collision, Mr Dick recalled, he was there at once and said he was going below to look. The Dicks were saved in boat 3.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Albert Dick in Bullock’s book, 1912",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111263"
+ },
+ {
+  "deck": "B",
+  "room": "B:STEWARDESS",
+  "name": "Two stewardesses share a cabin",
+  "text": "Kate Gold, 42, and Annie Martin, 33, shared a cabin on B Deck near Mr Ismay’s rooms, Mrs Gold told the Daily Mirror in 1912. A steward came to wake them. “Don’t pull my leg at this time of night,” she answered. Both were saved in boat 11. We chose this room because the plan marks it for a stewardess.",
+  "grade": "likely",
+  "source": "Kate Gold in the Daily Mirror, 30 April 1912, as quoted by Paul Lee",
+  "link": "http://www.paullee.com/titanic/Isham.php"
+ },
+ {
+  "deck": "B",
+  "room": "B:CHEFOFFICE",
+  "name": "The people of the restaurant",
+  "text": "The restaurant had its own staff, about 69 people, most of them Italian or French. The manager was Luigi Gatti, 37, the chef Pierre Rousseau, 49. Only three were saved: the cashiers Ruth Bowker and Mabel Martin, and Paul Maugé, the chef’s secretary. You can find his cabin on E Deck.",
+  "grade": "documented",
+  "source": "Crew lists; testimony of Paul Maugé, British inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq19Mauge01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-22",
+  "name": "The Allison family",
+  "text": "Hudson and Bess Allison of Montreal had C-22 and C-26 with Loraine, 2, baby Trevor, a maid and a nurse. The nurse, Alice Cleaver, took Trevor into boat 11. Mrs Allison would not leave without her husband, a fellow passenger said. Both parents and little Loraine were lost. Trevor was saved.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+ },
+ {
+  "deck": "C",
+  "room": "C-25",
+  "name": "The Fortune family",
+  "text": "Mark Fortune, 64, from Winnipeg, was travelling home with his wife Mary, his grown daughters Ethel, Alice and Mabel, and his son Charles, 19. The printed list gives them C-23, C-25 and C-27. The four women were saved in boat 10. Father and son stayed on the ship and were lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave, 1912",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264"
+ },
+ {
+  "deck": "C",
+  "room": "C-32",
+  "name": "Mrs White and her electric cane",
+  "text": "Ella White, 55, had a bad foot and told the Senate that she never left C-32 until the night of the collision. She felt the shock as if the ship “went over about a thousand marbles”. Marie Young, 36, shared the cabin. In boat 8 their only light was the electric lamp in Mrs White’s walking stick.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Ella White, US Senate inquiry",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq12White01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-37",
+  "name": "Where did the Countess sleep?",
+  "text": "Noël, Countess of Rothes, 33, and her cousin Gladys Cherry, 30, shared a cabin, but which one? The printed list says C-37, a New York newspaper of 1912 says B-77, and researchers think they were moved to C-77. In boat 8 the Countess took the tiller. Both were saved, and so was the maid, Roberta Maioni.",
+  "grade": "uncertain",
+  "source": "Passenger list carried by steward Herbert Cave against later sources",
+  "link": "https://en.wikipedia.org/wiki/No%C3%ABl_Leslie,_Countess_of_Rothes"
+ },
+ {
+  "deck": "C",
+  "room": "C-49",
+  "name": "Miss Isham, seen by no one",
+  "text": "Ann Isham, 50, had C-49. Her family wrote to Colonel Gracie in C-51, next door, to ask about her, but he had never seen his neighbour on the whole voyage. He found nobody who could say where she was that night. She was one of four women in first class who were lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+  "link": "https://www.gutenberg.org/ebooks/67584"
+ },
+ {
+  "deck": "C",
+  "room": "C-51",
+  "name": "Colonel Archibald Gracie",
+  "text": "Archibald Gracie, 54, told the Senate that he had C-51. On his last Sunday he played racquets, swam in the warm salt water bath, ate a hearty breakfast and went to church in the dining saloon. He went down with the ship, came up again, and spent the night on the upturned boat B. He wrote a book about it.",
+  "grade": "documented",
+  "source": "Testimony and book of Archibald Gracie, 1912 and 1913",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq11Gracie02.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-52",
+  "name": "B-52 or C-52? Hugh Woolner",
+  "text": "Hugh Woolner, 45, is in C-52 on the printed list. In the record of the Senate he says B-52, but that was Mr Ismay’s number, so it is surely a slip. He and Mauritz Björnström-Steffansson, 28, whom he had met on board, jumped into boat D while it was being lowered. Both were saved.",
+  "grade": "likely",
+  "source": "Passenger list carried by steward Herbert Cave against Hugh Woolner, US Senate inquiry",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq10Woolner01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-54",
+  "name": "Margaret Hays and her small dog",
+  "text": "Margaret Hays, 24, is listed in C-54. She kept her Pomeranian with her and took it along in boat 7. Afterwards she looked after two little French boys at her house, because she spoke their language and nobody knew who they were. Their mother came for them in May. Researchers put their cabin on F Deck.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; biography of Michel Navratil",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264"
+ },
+ {
+  "deck": "C",
+  "room": "C-55",
+  "name": "Ida and Isidor Straus",
+  "text": "Isidor Straus, 67, one of the owners of Macy’s in New York, and Ida, 63, had C-55 and C-57. Steward Crawford saw her send her maid, Ellen Bird, into boat 8 and then go back to him. “We have been living together for many years, and where you go I go.” Both were lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Alfred Crawford, US Senate inquiry",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq01Crawford01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-62",
+  "name": "The Astors: a cabin without proof",
+  "text": "John Jacob Astor, 47, was one of the richest men of his time. He and Madeleine, 18, are missing from the printed list. C-62 and C-64 come from later researchers; we found no paper of 1912 that names the rooms. Mrs Astor’s nurse, Caroline Endres, is listed in C-45. Mrs Astor was saved in boat 4. He was lost.",
+  "grade": "uncertain",
+  "source": "Biography of Madeleine Astor; the numbers are from later researchers",
+  "link": "https://en.wikipedia.org/wiki/Madeleine_Astor"
+ },
+ {
+  "deck": "C",
+  "room": "C-65",
+  "name": "A honeymoon from Madrid",
+  "text": "Víctor Peñasco, 24, and Josefa, 22, from Madrid, were on their honeymoon. They had been in Paris when they decided to take the Titanic, their maid Fermina Oliva remembered. The printed list gives them C-65. Josefa and Fermina were saved in boat 8. Víctor was lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Fermina Oliva, interview of 1959",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+ },
+ {
+  "deck": "C",
+  "room": "C-109",
+  "name": "Fermina Oliva and Saint Joseph",
+  "text": "Fermina Oliva, 39, was the maid of the Peñascos in C-65. The printed list gives her C-109; a modern one says C-105. At 87 she remembered that she had been sewing and had just lain down when the ship stopped. She took only the picture of Saint Joseph from above her bed. She was saved in boat 8.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; her interview of 1959",
+  "link": "http://www.paullee.com/titanic/DonaFerminaOlivaOcana.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-68",
+  "name": "Jack Thayer and his parents",
+  "text": "John Thayer, 49, of the Pennsylvania Railroad, his wife Marian and their son Jack, 17, are on the printed list without a number. Researchers give them C-68 and C-70. Mrs Thayer was saved in boat 4. Jack jumped near the end and got on to the upturned boat B. His father was lost.",
+  "grade": "likely",
+  "source": "Biography of Jack Thayer; the list of 1912 names the family without a cabin",
+  "link": "https://en.wikipedia.org/wiki/Jack_Thayer"
+ },
+ {
+  "deck": "C",
+  "room": "C-80",
+  "name": "The Wideners’ dinner for the captain",
+  "text": "George Widener, 50, and Eleanor, 50, from Philadelphia, are listed in C-80 and C-82. On the last evening they gave a dinner in the restaurant for Captain Smith. Daisy Minahan, at a table near by, saw him say good night before a quarter to ten. Mrs Widener was saved in boat 4. Her husband and their son Harry were lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Daisy Minahan, US Senate inquiry",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111267"
+ },
+ {
+  "deck": "C",
+  "room": "C-83",
+  "name": "Mrs Harris and the cream cake",
+  "text": "Renée Harris, 35, slipped on a piece of cream cake on the stairs that Sunday and broke her arm. Dr Frauenthal, a passenger, set it in her cabin. Later she and her husband Henry, 45, were playing cards here when she saw her dresses sway in the closet. Then the ship stopped. She was saved, he was not.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; her own account",
+  "link": "http://www.paullee.com/titanic/IHarris.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-86",
+  "name": "Walter and Mahala Douglas",
+  "text": "Walter Douglas, 50, and Mahala, 48, of Minneapolis had C-86. Going to their cabin that Sunday they both remarked that the ship “was going faster than she ever had”. At boat 2 she asked him to come along. “No; I must be a gentleman,” he said. She and the maid, Berthe Leroy, were saved.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Mahala Douglas, US Senate inquiry",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq15Douglas01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-89",
+  "name": "C-87 or C-89? W. T. Stead",
+  "text": "The journalist W. T. Stead, 62, is on the printed list without a number. His steward, Andrew Cunningham, told the Senate that Mr Stead had C-89 and the Clarks C-87. The list gives C-89 to the Clarks, so researchers turn the two round. Cunningham helped him with his lifebelt. Mr Stead was lost.",
+  "grade": "uncertain",
+  "source": "Andrew Cunningham, US Senate inquiry, against the printed list",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq09Cunningham01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-101",
+  "name": "Three sisters",
+  "text": "Charlotte Appleton, 53, Malvina Cornell, 55, and Caroline Brown, 59, shared C-101. They were coming home from the funeral of a fourth sister in England. Colonel Gracie, a friend of the family, had offered to look after them. In the crowd they lost each other, but all three were saved, two in boat 2 and one in boat D.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Archibald Gracie’s book, 1913",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+ },
+ {
+  "deck": "C",
+  "room": "C-104",
+  "name": "Major Peuchen climbs down a rope",
+  "text": "Arthur Peuchen, 52, from Toronto, told the Senate that he had C-104. Boat 6 was already on its way down when it proved to be short of sailors. “I am a yachtsman, and can handle a boat with an average man,” he told the officer, and climbed down a rope into it. He was saved.",
+  "grade": "documented",
+  "source": "Testimony of Arthur Peuchen, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq04Peuchen01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-106",
+  "name": "The perfume maker’s samples",
+  "text": "Adolphe Saalfeld, 47, was a perfume maker from Manchester. His niece’s husband came on board at Southampton and wrote that the cabin was very large, nearly a living room, with a sofa and an electric fan. Mr Saalfeld was saved, his case of samples was not. It was found on the sea bed in 2000, some of it still sweet.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; letter of Paul Danby, 10 April 1912",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+ },
+ {
+  "deck": "C",
+  "room": "C-123",
+  "name": "Jacques and May Futrelle",
+  "text": "Jacques Futrelle, 37, wrote detective stories, and May, 35, was a writer too. The printed list leaves them out; C-123 comes from later researchers. Mrs Harris in C-83 remembered a room opposite hers, and this one is a few steps along on the other side. May Futrelle was saved. Jacques was lost.",
+  "grade": "likely",
+  "source": "Renée Harris’s account; the number is from later researchers",
+  "link": "http://www.paullee.com/titanic/IHarris.php"
+ },
+ {
+  "deck": "C",
+  "room": "C-125",
+  "name": "Miss Shutes smells the ice",
+  "text": "Elizabeth Shutes, 40, was the governess of Margaret Graham, 19. The printed list puts her in C-125. She could not sleep, she wrote, because the air smelled “as if it came from a clammy cave”, like an ice cave she knew in Switzerland. She put on the electric stove and lay waiting. Both were saved in boat 3.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Miss Shutes in Gracie’s book, 1913",
+  "link": "https://www.gutenberg.org/ebooks/67584"
+ },
+ {
+  "deck": "C",
+  "room": "C-132",
+  "name": "Norman Craig, who stayed ashore",
+  "text": "The printed list still gives a berth in C-132 to Norman Craig, a Member of Parliament. He cancelled so late that his name was already in print, and early newspaper reports counted him among the lost. A passenger list shows who had booked. It does not always show who sailed.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; biography of Norman Craig",
+  "link": "https://en.wikipedia.org/wiki/Norman_Craig"
+ },
+ {
+  "deck": "C",
+  "room": "C-148",
+  "name": "Karl Behr follows Helen Newsom",
+  "text": "Karl Behr, 26, a tennis player, booked on the Titanic because Helen Newsom, 19, was coming home on her. He is listed in C-148, she in D-47, her mother and stepfather, the Beckwiths, in D-35. All four left in boat 5. Karl and Helen were married in March 1913.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; biography of Karl Behr",
+  "link": "https://en.wikipedia.org/wiki/Karl_Behr"
+ },
+ {
+  "deck": "C",
+  "room": "C:PURSEROFFICE",
+  "name": "Hugh McElroy, chief purser",
+  "text": "Hugh McElroy, 37, was the chief purser and Reginald Barker, 40, his assistant. That night steward Ray saw them both here, with the clerks busy at the safe, putting things into bags. Steward Etches saw Mr McElroy outside among the ladies, asking them to go back and put on lifebelts. Both pursers and their clerks were lost.",
+  "grade": "documented",
+  "source": "Frederick Ray and Henry Etches, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq09Ray01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C:BARBER",
+  "name": "August Weikman, the barber",
+  "text": "“I was sitting in my barber shop,” August Weikman, 51, told the Senate about the moment of the collision. He went down to G Deck and heard that water was coming into the baggage room. Later he helped with the boats until a wave washed him overboard. He was saved on boat A. His assistant, Arthur White, was not.",
+  "grade": "documented",
+  "source": "Affidavit of August Weikman, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq15Weikman01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C:ASSTDOCTOR",
+  "name": "Dr Simpson and a little whisky",
+  "text": "John Simpson, 37, was the assistant surgeon. Stewardess Mary Sloan wrote home that he came to tell her the mails were afloat, and took her and Miss Marsden to his room for a little whisky and water. Was she afraid? She was not. “Well spoken like a true Ulster girl,” he said. He was lost.",
+  "grade": "documented",
+  "source": "Letter of stewardess Mary Sloan, 27 April 1912",
+  "link": "http://www.paullee.com/titanic/msloane.php"
+ },
+ {
+  "deck": "C",
+  "room": "C:DOCTOR",
+  "name": "Dr O’Loughlin, the ship’s surgeon",
+  "text": "William O’Loughlin, 62, was the senior surgeon. Henry Harper, in D-33, told him that night that the ship had hit an iceberg. The doctor went to find out and came back: “They tell me the trunks are floating around in the hold.” To stewardess Mary Sloan he said: “Child, things are very bad.” He was lost.",
+  "grade": "documented",
+  "source": "Letter of Mary Sloan, 27 April 1912; Harper’s Weekly, 27 April 1912, as quoted by Paul Lee",
+  "link": "http://www.paullee.com/titanic/msloane.php"
+ },
+ {
+  "deck": "C",
+  "room": "C:MV-SALOON",
+  "name": "The table of maids and valets",
+  "text": "Ladies’ maids and valets had this dining room of their own. White Star’s printed plan of December 1911 draws it just so: six long tables across the room, round seats on both sides, a settee at each end and a sideboard on the inner wall.\n\nThe printed list often calls them just “and Maid” or “and Manservant”. Ellen Bird, Berthe Leroy, Roberta Maioni and Fermina Oliva were saved. John Farthing, Edwin Keeping, Victor Robbins and Sante Righini were lost. We do not know who ate here on which day.",
+  "grade": "likely",
+  "source": "Deck plans; passenger list carried by steward Herbert Cave; crew and passenger lists; White Star Line, first class plan of Titanic, December 1911 (the tables)",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+ },
+ {
+  "deck": "C",
+  "room": "C:CARPENTER",
+  "name": "“Making water fast”",
+  "text": "John Hutchinson, 28, and John Maxwell, 29, were the ship’s joiner and carpenter. After the collision Fourth Officer Boxhall met the carpenter on the ladder to the bridge. He was looking for the captain, because the ship was making water fast. The joiner warned the men up here that the racket court was filling. Both were lost.",
+  "grade": "documented",
+  "source": "Joseph Boxhall, British inquiry; Samuel Hemming, US Senate inquiry",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq13Boxhall01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C:LAMPTRIM",
+  "name": "Samuel Hemming, the lamp trimmer",
+  "text": "Samuel Hemming, 43, slept here with the storekeeper, John Foley. He heard air hissing out of the tank in the bow. The joiner looked in, then the boatswain: “Turn out, you fellows, you haven’t half an hour to live. That is from Mr. Andrews. Keep it to yourselves.” Hemming worked at the boats almost to the end, swam, and was pulled into boat 4.",
+  "grade": "documented",
+  "source": "Testimony of Samuel Hemming, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq07Hemming01.php"
+ },
+ {
+  "deck": "C",
+  "room": "C:SEAMESS",
+  "name": "Ice in the seamen’s mess",
+  "text": "Frank Osman, 27, was waiting outside this mess room for one bell. He heard three, the lookout’s warning, and then the collision. Ice fell on the deck close by. Another seaman, Frank Evans, was reading at a table when a mate walked in with a big lump: “Look what I found on the fore-well deck.” Both were saved.",
+  "grade": "documented",
+  "source": "Frank Osman and Frank Evans, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq07Osman01.php"
+ },
+ {
+  "deck": "D",
+  "room": "D-6",
+  "name": "Milton Long, a friend for one evening",
+  "text": "Milton Long, 29, from Springfield, Massachusetts, is listed in D-6. He and Jack Thayer, 17, met that evening and stayed together to the end, standing by the rail behind the bridge. Then both jumped. Jack was saved, Milton Long was lost. Within days Jack wrote to Milton’s father, Judge Long, to tell him how it had been.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Jack Thayer’s letter in Gracie’s book, 1913",
+  "link": "https://www.gutenberg.org/ebooks/67584"
+ },
+ {
+  "deck": "D",
+  "room": "D-20",
+  "name": "The door that would not open",
+  "text": "Martha Stephenson, 52, and her sister Elizabeth Eustis, 54, are listed in D-20. They wrote that a man near by could not open his cabin door, and that young Norris Williams broke it in with his shoulder. The steward was indignant about the damage to the beautiful ship. The sisters were saved in boat 4, Williams on boat A.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; the sisters’ account, as quoted by Paul Lee",
+  "link": "http://www.paullee.com/titanic/Isham.php"
+ },
+ {
+  "deck": "D",
+  "room": "D-28",
+  "name": "Mrs Lines and Mary wait for word",
+  "text": "Elizabeth Lines, 50, and her daughter Mary, 16, are listed in D-28. After the collision their steward told them to stay here, and they did. At about one o’clock Percival White from the cabin next door came down for lifebelts, found them still waiting and insisted that they come at once. They were saved in boat 9.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Mary Lines’s letter to Walter Lord",
+  "link": "http://www.paullee.com/titanic/MLines.php"
+ },
+ {
+  "deck": "D",
+  "room": "D-26",
+  "name": "Percival White and his son Richard",
+  "text": "Percival White, 54, and his son Richard, 21, are listed in D-26. More than forty years later Mary Lines from the cabin next door wrote that she and her mother owed their rescue to Mr White. He had come down to fetch lifebelts and made sure that they went up to the boats. The father and the son were lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Mary Lines’s letter to Walter Lord",
+  "link": "http://www.paullee.com/titanic/MLines.php"
+ },
+ {
+  "deck": "D",
+  "room": "D-33",
+  "name": "Henry Harper, his servant and his dog",
+  "text": "Henry Sleeper Harper, 48, of the New York publishing family, is listed in D-33. He wrote that he saw the iceberg pass his porthole. He, his wife Myra, their Egyptian servant Hammad Hassab and a Pekingese dog called Sun Yat Sen were all saved in boat 3. Three small dogs are known to have come off the ship.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Harper’s Weekly, 27 April 1912, as quoted by Paul Lee",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111264"
+ },
+ {
+  "deck": "D",
+  "room": "D-36",
+  "name": "Two sisters and their violins",
+  "text": "Madeleine Newell, 31, and Marjorie, 23, had D-36 and their father Arthur, 58, had D-48. They had their violins with them and practised every evening. That night their father knocked at the door. The sisters were saved in boat 6. He was lost. Marjorie lived to be 103, the last survivor of first class.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; biography of Marjorie Newell Robb",
+  "link": "https://en.wikipedia.org/wiki/Marjorie_Newell_Robb"
+ },
+ {
+  "deck": "D",
+  "room": "D-37",
+  "name": "Mrs Warren meets Mr Andrews",
+  "text": "Frank Warren, 63, and Anna, 60, of Portland, Oregon, are listed in D-37. They stood at the foot of the grand staircase on this deck when Thomas Andrews hurried past and up the stairs. Somebody asked if there was danger. He made no reply. Mrs Warren was saved in boat 5. Mr Warren was lost.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Mrs Warren in Gracie’s book, 1913",
+  "link": "https://www.gutenberg.org/ebooks/67584"
+ },
+ {
+  "deck": "D",
+  "room": "D-44",
+  "name": "Harry Widener and his books",
+  "text": "Harry Widener, 27, collected rare books. The printed list gives him D-44, one deck below his parents in C-80. He had written to a friend that they would come home on the maiden voyage of the Titanic. He was lost with his father. His mother gave Harvard the Widener Library in his memory.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; biography of Harry Elkins Widener",
+  "link": "https://en.wikipedia.org/wiki/Harry_Elkins_Widener"
+ },
+ {
+  "deck": "D",
+  "room": null,
+  "where": "second class two berth cabin beside the dining saloon, port side",
+  "at": [
+   -28,
+   -402
+  ],
+  "name": "Lawrence Beesley in D-56",
+  "text": "Lawrence Beesley, 34, a science teacher, had “a two-berth cabin to myself, D 56, quite close to the saloon”, the first in its passage. Our plan has no second class numbers, so this is the cabin that fits his words best. He was saved in boat 13 and wrote one of the best books about the ship.",
+  "grade": "likely",
+  "source": "Lawrence Beesley, The Loss of the SS Titanic, 1912; the place is our own reading",
+  "link": "https://www.gutenberg.org/ebooks/6675"
+ },
+ {
+  "deck": "D",
+  "room": "D:FIREMEN54",
+  "name": "The way to the bunks",
+  "text": "George Kemish, 22, a fireman, described the way home: through a tunnel, up about sixty steps to the 12 to 4 men, thirty more to the 4 to 8 men, and one more flight to his own watch, the 8 to 12. Fifty-three firemen went on with each watch. This room had 54 beds. He was saved in boat 9.",
+  "grade": "likely",
+  "source": "Letter of George Kemish, 1955; deck plan",
+  "link": "http://www.paullee.com/titanic/gkemish.php"
+ },
+ {
+  "deck": "E",
+  "room": "E-8",
+  "name": "Norman and Bertha Chambers",
+  "text": "Norman Chambers, 27, and Bertha, 32, had E-8. As far as he knew, nobody in first class slept further forward here. He heard “jangling chains whipping along the side of the ship”. At the end of their passage he met two mail clerks, wet to their knees, with registered mail, and saw water below. Both were saved in boat 5.",
+  "grade": "documented",
+  "source": "Testimony of Norman Chambers, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq13Chambers01.php"
+ },
+ {
+  "deck": "E",
+  "room": "E-23",
+  "name": "Margaret Brown, probably here",
+  "text": "Margaret Brown, 44, from Denver, joined at Cherbourg and is not on the printed list. A modern list says B-4. Her own story fits a cabin on E Deck, and researchers name E-23. She helped to row boat 6 and wanted to go back for people in the water. Only after her death was she called “The Unsinkable Molly Brown”.",
+  "grade": "uncertain",
+  "source": "Compiled data against her own account; the list of 1912 leaves her out",
+  "link": "https://en.wikipedia.org/wiki/Margaret_Brown"
+ },
+ {
+  "deck": "E",
+  "room": "E-34",
+  "name": "Douglas Spedden, six years old",
+  "text": "Douglas Spedden, 6, travelled with his parents Frederic and Daisy, his nurse Elizabeth Burns and the maid Helen Wilson. The printed list gives them E-34, E-36 and E-40. When it grew light in boat 3 he saw the icebergs: “Look at the beautiful north pole with no Santa Claus on it.” All five were saved.",
+  "grade": "documented",
+  "source": "Passenger list carried by steward Herbert Cave; Mrs Spedden in Gracie’s book, 1913",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111266"
+ },
+ {
+  "deck": "E",
+  "room": "E-36",
+  "name": "E-36 or E-26? Laura Francatelli",
+  "text": "Laura Francatelli, 30, was Lady Duff Gordon’s secretary. The printed list gives E-36 to Lady Duff Gordon’s maid, but also to the Spedden family; a later study says E-26. She wrote to a friend: “When I left my room the water was on my deck, coming along the corridor.” She was saved in boat 1.",
+  "grade": "uncertain",
+  "source": "Passenger list carried by steward Herbert Cave against later research; her own letter",
+  "link": "http://www.paullee.com/titanic/lfrancatelli.php"
+ },
+ {
+  "deck": "E",
+  "room": "E-38",
+  "name": "Frank Millet’s square window",
+  "text": "The painter Frank Millet is in E-38 on the printed list. But on 11 April he wrote about “the best room I ever had in a ship”, with “a square window as big as the one in the studio”. The cabins here had round portholes, so perhaps he was given another one higher up. He was lost.",
+  "grade": "uncertain",
+  "source": "Passenger list carried by steward Herbert Cave against Frank Millet’s letter of 11 April 1912",
+  "link": "https://outhistory.org/exhibits/show/titanic/titanicbuttmillet"
+ },
+ {
+  "deck": "E",
+  "room": "E-50",
+  "name": "The Harders see the iceberg",
+  "text": "George Harder, 25, and Dorothy, 21, had E-50. They were in bed but still awake. He heard a dull thump, felt the ship quiver, and through the closed porthole he saw the iceberg go by, 50 to 100 feet away and about as high as the top deck. They were saved in boat 5.",
+  "grade": "documented",
+  "source": "Testimony of George Harder, US Senate inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq13Harder01.php"
+ },
+ {
+  "deck": "E",
+  "room": null,
+  "where": "second class cabin on E Deck aft, starboard side",
+  "at": [
+   36,
+   -404
+  ],
+  "name": "Three women in E-101",
+  "text": "Edwina Troutt, 27, Nora Keane, 46, and Susan Webber, 37, shared E-101. Nora Keane was uneasy because she had left her crucifix behind. All three were saved. The number comes from later researchers. The plan has no numbers for these cabins, so this is only about the right place.",
+  "grade": "likely",
+  "source": "Compiled passenger data; Edwina Troutt’s account; the place is our own reading",
+  "link": "http://www.paullee.com/titanic/etroutt.php"
+ },
+ {
+  "deck": "E",
+  "room": null,
+  "where": "second class cabin on E Deck, starboard side",
+  "at": [
+   38,
+   -377
+  ],
+  "name": "Madeleine Mellinger’s doll",
+  "text": "Madeleine Mellinger, 13, remembered two bunks, a wardrobe and a couch under the porthole, on the starboard side of E Deck. On Sunday night she lay in the upper bunk singing hymns, and put her doll in the little net on the wall. She and her mother Elizabeth were saved in boat 14. The doll stayed behind.",
+  "grade": "likely",
+  "source": "Her own letters; she gives the deck and side but no number",
+  "link": "http://www.paullee.com/titanic/Mellinger.php"
+ },
+ {
+  "deck": "E",
+  "room": null,
+  "where": "second class cabin on E Deck, starboard side",
+  "at": [
+   39,
+   -363
+  ],
+  "name": "Hilda Slayter and the wet paint",
+  "text": "Hilda Slayter, 30, was shown to a cabin on D Deck where the paint was still wet. The steward asked if she would mind sharing one down here instead, on the starboard side of E Deck, with Fanny Kelly, a widow from Southampton. Miss Slayter was saved in boat 13. We do not know the number of either cabin.",
+  "grade": "likely",
+  "source": "Her diary, as reported by Paul Lee",
+  "link": "http://www.paullee.com/titanic/belowdecks.php"
+ },
+ {
+  "deck": "E",
+  "room": null,
+  "where": "third class corridor, section K, E Deck aft",
+  "at": [
+   -15.2,
+   -351
+  ],
+  "name": "Steward Hart brings his people up",
+  "text": "John Hart, 31, looked after about 58 third class people in this part of the ship: women travelling alone and nine families. He woke them room by room. Later he led one group of about thirty up to boat 8, came back, and took 25 more to boat 15. An officer ordered him in with them. He was saved.",
+  "grade": "documented",
+  "source": "Testimony of John Hart, British inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq09Hart01.php"
+ },
+ {
+  "deck": "E",
+  "room": null,
+  "where": "third class cabin at the after end of E Deck",
+  "at": [
+   22,
+   -497
+  ],
+  "name": "Katie Gilnagh and the gate",
+  "text": "Katie Gilnagh, 17, from County Longford, shared a room marked Q 161 with other Irish girls. A piper woke them. A man at a barrier would not let them pass, until Jim Farrell shouted: “Great God, man! Open the gate and let the girls through!” She was saved. He was lost. Section Q was here, at the stern.",
+  "grade": "likely",
+  "source": "Her interview of 1955; John Hart, British inquiry, for section Q; the exact room is our own reading",
+  "link": "http://www.paullee.com/titanic/kgilnagh.php"
+ },
+ {
+  "deck": "E",
+  "room": null,
+  "where": "third class corridor, section M, E Deck aft",
+  "at": [
+   -9.4,
+   -479.6
+  ],
+  "name": "The Goodwin family",
+  "text": "Frederick and Augusta Goodwin were moving from London to Niagara Falls with Lillian, 16, Charles, 14, William, 13, Jessie, 12, Harold, 10, and baby Sidney. They were in third class. No list gives their cabin, so this card hangs in a corridor. All eight were lost. For years an unknown child lay in a grave in Halifax. It was Sidney.",
+  "grade": "uncertain",
+  "source": "Passenger lists; identification of 2007; the cabin is not known",
+  "link": "https://en.wikipedia.org/wiki/Sidney_Leslie_Goodwin"
+ },
+ {
+  "deck": "E",
+  "room": "E:SCOTLANDROAD",
+  "name": "Scotland Road",
+  "text": "“That is what we call, on the ship, Scotland Road,” the baker Charles Joughin told the inquiry about this wide working passage. That night stewards saw third class people come along it from the bow with their bags. Joughin met women who carried two each and “would not let go of them”.",
+  "grade": "documented",
+  "source": "Testimony of Charles Joughin, British inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq06Joughin02.php"
+ },
+ {
+  "deck": "E",
+  "room": "E:SEAMEN44",
+  "name": "John Poingdestre’s boots",
+  "text": "The seamen slept here. John Poingdestre, 27, had already helped to lower boats when he came back to put his boots on, about three quarters of an hour after the collision. A wooden wall between him and the third class broke, and he had to wade out, up to his waist in water. He was saved in boat 12.",
+  "grade": "documented",
+  "source": "Testimony of John Poingdestre, British inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq04Poingdestre01.php"
+ },
+ {
+  "deck": "E",
+  "room": "E:TRIMMERS24",
+  "name": "George Cavell under the coal",
+  "text": "George Cavell, 22, was a trimmer: he brought coal from the bunkers to the firemen. He was alone in a bunker when the ship struck. “The coal surrounded me before I knew where I was.” He dug himself out and came up to this deck. He was saved in boat 15. This is one of three rooms for 24 trimmers.",
+  "grade": "likely",
+  "source": "Testimony of George Cavell, British inquiry, 1912; which of the three rooms was his is not known",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq05Cavell01.php"
+ },
+ {
+  "deck": "E",
+  "room": "E:QUARTERMASTERS6",
+  "name": "The men at the wheel",
+  "text": "The quartermasters steered the ship in turns. Robert Hichens, 29, was at the wheel when she struck. George Rowe, 32, was alone at the stern and saw the ice pass; later he helped to fire the rockets. All seven quartermasters went away in the boats and were saved. This room had six berths.",
+  "grade": "documented",
+  "source": "George Rowe, US Senate inquiry; crew lists; deck plan",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq07Rowe01.php"
+ },
+ {
+  "deck": "E",
+  "room": "E:BAKER2CHEF",
+  "name": "Charles Joughin and the bread",
+  "text": "Charles Joughin, 33, was the chief baker. He sent thirteen men up to the boats with four loaves each. Then he helped women into boat 10, came down here for a drink, and went back up to throw deck chairs overboard for people to hold on to. He was at the very stern when she went under, stayed alive in the water, and was saved.",
+  "grade": "documented",
+  "source": "Testimony of Charles Joughin, British inquiry, 1912; deck plan",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq06Joughin01.php"
+ },
+ {
+  "deck": "E",
+  "room": "E:STEWARDS8",
+  "name": "Samuel Rule and the silence",
+  "text": "Samuel Rule, 58, a bathroom steward, slept in a room for eight on this side, next to the chef. He felt no shock. What woke him was “the stoppage of the engines”. His room mates looked after the linen, the smoking room, the lounge and the deck. Rule was saved in boat 15.",
+  "grade": "documented",
+  "source": "Testimony of Samuel Rule, British inquiry, 1912; deck plan",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq06Rule01.php"
+ },
+ {
+  "deck": "E",
+  "room": "E:WAITERS38",
+  "name": "Herbert Cave’s passenger list",
+  "text": "Herbert Cave, 34, served in the first class dining saloon and slept in one of these big rooms on E Deck. He was lost. The printed passenger list he carried has cabin numbers beside the names, and it is kept in Halifax. Most of the names we can give you at the cabin doors come from that one list.",
+  "grade": "likely",
+  "source": "Nova Scotia Archives, RG 41; which of the big rooms was his is not known",
+  "link": "https://archives.novascotia.ca/titanic/archives/?ID=1&Page=201111262"
+ },
+ {
+  "deck": "E",
+  "room": "E:COOKS4",
+  "name": "Paul Maugé had never been to sea",
+  "text": "Paul Maugé, 25, was secretary to the chef of the restaurant and had never been on a ship before. He shared cabin 21, by the third class corridor on the port side, with three others. A steward told him to go back to sleep, and he did. Then an alarm bell rang. He was saved in boat 13.",
+  "grade": "likely",
+  "source": "Testimony of Paul Maugé, British inquiry, 1912; the room is our own reading",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq19Mauge01.php"
+ },
+ {
+  "deck": "E",
+  "room": "E:MUSICIANS",
+  "name": "The eight musicians",
+  "text": "Wallace Hartley, 33, led the band: Theodore Brailey, Roger Bricoux, Fred Clarke, Jock Hume, Georges Krins, Percy Taylor and Jack Woodward. All eight travelled on one second class ticket, number 250654. The plan gives musicians two rooms on this deck. They played while the boats were filled, and none of them was saved.",
+  "grade": "documented",
+  "source": "Ticket 250654; survivors’ accounts; deck plan",
+  "link": "https://en.wikipedia.org/wiki/Musicians_of_the_Titanic"
+ },
+ {
+  "deck": "E",
+  "room": "E:STEWARDESS",
+  "name": "Annie Robinson looks down the stairs",
+  "text": "Annie Robinson, 40, a stewardess on this deck, went to see for herself. At the top of the mail room stairs lay two mail bags and a man’s Gladstone bag, and the water was six steps below her. Thomas Andrews told her: “Well, if you value your life put your belt on.” She was saved in boat 11.",
+  "grade": "likely",
+  "source": "Testimony of Annie Robinson, British inquiry, 1912; which stewardesses’ room was hers is not known",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq11Robinson01.php"
+ },
+ {
+  "deck": "E",
+  "room": null,
+  "where": "second stewardesses’ room on E Deck, starboard side",
+  "at": [
+   24.96,
+   -4.76
+  ],
+  "name": "Two stewardesses of boat 16",
+  "text": "Elizabeth Leather, 41, stayed in bed for half an hour or more, and then found that her ladies had already gone up. Violet Jessop, 24, was given somebody’s baby to hold as the boat went down. Both were saved in boat 16. No paper we found tells which stewardess slept where, so this is only a room of that kind.",
+  "grade": "uncertain",
+  "source": "Elizabeth Leather, British inquiry; biography of Violet Jessop",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq11Leather01.php"
+ },
+ {
+  "deck": "E",
+  "room": "E:S-BARBER",
+  "name": "Herbert Klein, barber",
+  "text": "Herbert Klein, 33, was the barber for second class. The three barbers were not paid by the White Star Line. They got their meals and a bed, and lived on tips and on what they sold in the shop. Klein was lost. Only one of the three, August Weikman from the first class shop, was saved.",
+  "grade": "documented",
+  "source": "Crew lists",
+  "link": "https://en.wikipedia.org/wiki/Crew_of_the_Titanic"
+ },
+ {
+  "deck": "F",
+  "room": "F:CHIEFENG",
+  "name": "Joseph Bell, chief engineer",
+  "text": "Joseph Bell had also taken the Olympic on her first voyage. Bruce Ismay met him on the main stairs soon after the collision and asked if the damage was serious. Mr Bell thought it was, but he trusted the pumps to keep her afloat. He and his engineers stayed with the machines and the lights. None of them was saved.",
+  "grade": "documented",
+  "source": "Bruce Ismay, US Senate inquiry, 1912; biography of Joseph Bell; deck plan",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq01Ismay01.php"
+ },
+ {
+  "deck": "F",
+  "room": "F:ENG2",
+  "name": "Shepherd and Harvey in boiler room 5",
+  "text": "Jonathan Shepherd, 32, and Herbert Harvey, 34, were engineers; their rooms were along these passages. Below in boiler room 5, full of steam, Shepherd fell into an open manhole and broke his leg. The fireman Frederick Barrett helped to carry him to the pump room. Then the water broke in. Barrett got out. The two engineers were lost.",
+  "grade": "likely",
+  "source": "Testimony of Frederick Barrett, British inquiry; deck plan; which engineer had which room is not known",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq04Barrett01.php"
+ },
+ {
+  "deck": "F",
+  "room": "F:TBATTENDANTS",
+  "name": "Maude Slocombe cleans the baths",
+  "text": "Maude Slocombe, 30, worked in the Turkish baths. She remembered the mess the workmen had left, bottles and half eaten sandwiches in every drawer. She and John Crosbie cleaned for four days, and on Sunday the baths were ready at last. She and Annie Caton were saved in boat 11. The three men of the baths were lost.",
+  "grade": "documented",
+  "source": "Her interview of 1955",
+  "link": "http://www.paullee.com/titanic/mslocombe.php"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "passage by the Turkish baths, F Deck, starboard side",
+  "at": [
+   22.6,
+   11.5
+  ],
+  "name": "Joseph Wheat shuts two doors",
+  "text": "Joseph Wheat, 30, assistant second steward, had seen the water below and came to the two watertight doors by the Turkish baths. He closed the inner one alone. The outer one had to be turned with a key from the deck above. Nobody had ordered it. “No, I did it on my own.” He was saved in boat 11.",
+  "grade": "documented",
+  "source": "Testimony of Joseph Wheat, British inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq09Wheat01.php"
+ },
+ {
+  "deck": "F",
+  "room": "F:FIREMEN53",
+  "name": "William Taylor hears the bell",
+  "text": "William Taylor, 28, was a fireman. There were three big rooms for them; we do not know which was his. An alarm bell rang outside the door. Ten minutes later somebody reported water in number 1 hatch. The men packed their bags and carried them to the mess room to wait for orders. He was saved in boat 15.",
+  "grade": "likely",
+  "source": "Testimony of William Taylor, US Senate inquiry, 1912; deck plan",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq07Taylor01.php"
+ },
+ {
+  "deck": "F",
+  "room": "F:MAILCLERKS",
+  "name": "The five mail clerks",
+  "text": "William Gwinn, John March and Oscar Woody came from the American post, John “Jago” Smith and James Williamson from the British. The plan gives mail clerks two rooms here. Maude Slocombe remembered Smith saying that he would leave the sea after this trip, because he had a girl in Portsmouth. All five were lost.",
+  "grade": "documented",
+  "source": "US National Archives; Maude Slocombe’s interview of 1955; deck plan",
+  "link": "https://prologue.blogs.archives.gov/2012/02/07/rms-titanic-letters-from-a-lost-liner/"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "second class cabin, F Deck, port side",
+  "at": [
+   -40,
+   -294
+  ],
+  "name": "Two brothers without a name",
+  "text": "Michel Navratil, 3, and Edmond, 2, travelled as the Hoffman boys. Their father had taken them from France without telling their mother. He put them into the last boat, D, and was lost. Nobody knew who they were until their mother saw a newspaper. Researchers give cabin F-2; the plan shows no number, so this is our best guess.",
+  "grade": "likely",
+  "source": "Compiled passenger data; biography of Michel Navratil; the place is our own reading",
+  "link": "https://en.wikipedia.org/wiki/Michel_Marcel_Navratil"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "second class cabin, F Deck, port side",
+  "at": [
+   -40,
+   -306
+  ],
+  "name": "Ruth Becker goes back for blankets",
+  "text": "Ruth Becker, 12, was coming from India with her mother Nellie, Marion, 4, and little Richard, 1. She went back to the cabin for blankets, missed boat 11, where the others were, and was saved in boat 13. There she gave the blankets to people who were cold. One list says F-4; a piece of the cabin plan says F-8.",
+  "grade": "uncertain",
+  "source": "Compiled data against a surviving piece of the cabin plan, reported by Paul Lee",
+  "link": "https://en.wikipedia.org/wiki/Ruth_Becker"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "second class cabin, F Deck, starboard side",
+  "at": [
+   38,
+   -367
+  ],
+  "name": "Four women in F-33",
+  "text": "Elizabeth Nye, 29, shared F-33 with Amelia Lemore, Selena Cook and Mildred Brown, the Allisons’ cook. The other three slept through the shock. Later she met them on the stairs; their door had been locked behind them. All four were saved. Her stewardess, who had fastened her lifebelt for her, was lost.",
+  "grade": "likely",
+  "source": "Elizabeth Nye’s letter; number from compiled data; the place is our own reading",
+  "link": "http://www.paullee.com/titanic/enye.php"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "second class four berth cabin, F Deck, port side",
+  "at": [
+   -40,
+   -315
+  ],
+  "name": "Eva Hart’s mother sits awake",
+  "text": "Eva Hart, 7, was going to Canada with her parents. Her mother Esther was so uneasy that she sat up every night, sewing in an armchair, and so she felt the bump at once. Both were saved in boat 14. Benjamin Hart was lost. Eva remembered a cabin for four on the port side. No list gives the number.",
+  "grade": "uncertain",
+  "source": "Eva Hart’s own interview; the place is only a room of the kind she described",
+  "link": "http://www.paullee.com/titanic/EHart.php"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "third class cabin, section G, F Deck forward",
+  "at": [
+   26,
+   114
+  ],
+  "name": "Olaus Abelseth in section G",
+  "text": "Olaus Abelseth, 25, a farmer from South Dakota, told the Senate that he was in compartment G, two men to a room. Researchers name Adolf Humblen, 42, as the other and give the number 63. Abelseth woke his relatives and fetched two Norwegian girls from the stern. He swam to boat A and was saved. Mr Humblen was lost.",
+  "grade": "likely",
+  "source": "Olaus Abelseth, US Senate inquiry; number from compiled data",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq13Abelseth01.php"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "third class cabin, section C, F Deck forward",
+  "at": [
+   20,
+   210
+  ],
+  "name": "Eugene Daly and his pipes",
+  "text": "Eugene Daly, 29, from Athlone, played his Irish pipes on deck as the ship left Queenstown. He said that he was “in compartment 23, Deck C”. Researchers read that as room 23 of section C, which lay down here. He brought two women up to the boats, and was saved himself on the upturned boat B.",
+  "grade": "likely",
+  "source": "His own statement, 1912; the place is our own reading",
+  "link": "https://williammurdoch.net/mystery02_witness_03_edaly.html"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "third class cabin, section E, F Deck forward",
+  "at": [
+   28,
+   135
+  ],
+  "name": "The Kink family from Zürich",
+  "text": "Anton Kink, 29, slept in the bow with the single men, in room 58 of section E, researchers say. His wife Luise, their daughter Luise, 4, and his sister Maria had a cabin at the stern, and he went to fetch them. He, his wife and the child were saved in boat 2. Maria and his brother Vinzenz were lost.",
+  "grade": "likely",
+  "source": "Anton Kink in the Milwaukee Journal, 24 April 1912, as told by Paul Lee; the place is our own reading",
+  "link": "http://www.paullee.com/titanic/belowdecks.php"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "third class corridor, F Deck forward, starboard side",
+  "at": [
+   21.6,
+   159.7
+  ],
+  "name": "Daniel Buckley’s wet feet",
+  "text": "Daniel Buckley, 21, from County Cork, jumped out of bed and found the floor wet. The others in the room laughed: “Get back into bed. You are not in Ireland now.” When he came back for a lifebelt, the water stood four steps up the last stairs. He was saved. He did not say which room it was.",
+  "grade": "uncertain",
+  "source": "Testimony of Daniel Buckley, US Senate inquiry, 1912; the room is not known",
+  "link": "https://www.titanicinquiry.org/USInq/AmInq13Buckley01.php"
+ },
+ {
+  "deck": "F",
+  "room": null,
+  "where": "third class corridor, F Deck aft",
+  "at": [
+   -1,
+   -480.2
+  ],
+  "name": "Frankie Goldsmith and the boys",
+  "text": "Frankie Goldsmith, 9, found a gang of English boys of his age in third class. They climbed the baggage cranes and went to look at the stokers at work. Frankie and his mother were saved in boat C, but not his father. Of the other boys only Willie Coutts, 9, was saved. No list gives the Goldsmiths’ cabin.",
+  "grade": "uncertain",
+  "source": "Biography of Frank Goldsmith; the cabin is not known",
+  "link": "https://en.wikipedia.org/wiki/Frank_John_William_Goldsmith"
+ },
+ {
+  "deck": "G",
+  "room": "G:POSTOFFICE",
+  "name": "The post office",
+  "text": "More than 3,000 sacks of mail were on board, and five clerks sorted letters here all through the voyage. That night they dragged the registered mail up the stairs, one deck after another, while the water followed them. Norman Chambers met two of them, wet to their knees. They were last seen still working.",
+  "grade": "documented",
+  "source": "US National Archives; Norman Chambers, US Senate inquiry, 1912",
+  "link": "https://prologue.blogs.archives.gov/2012/02/07/rms-titanic-letters-from-a-lost-liner/"
+ },
+ {
+  "deck": "G",
+  "room": "G:FIREMEN15",
+  "name": "Charles Hendrickson, dead asleep",
+  "text": "The leading firemen slept here. Charles Hendrickson, 28, on the port side, was “dead to the wide”, he said, until his mate Ford pulled him out. Then Ford came back: there was water at the foot of the spiral stairs. Hendrickson looked down and saw it rushing in. He was saved in boat 1. Ford was lost.",
+  "grade": "documented",
+  "source": "Testimony of Charles Hendrickson, British inquiry, 1912; deck plan",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq05Hendrickson01.php"
+ },
+ {
+  "deck": "G",
+  "room": "G:GREASERS30",
+  "name": "Frederick Scott, greaser",
+  "text": "The greasers, who oiled the engines, had this room. Frederick Scott, 28, was in the turbine room that night. He felt the shock, and then the telegraphs in the engine room rang “Stop”. Later the men were let go. He climbed down a rope from the ship’s side towards boat 4, fell in the water, and was pulled out.",
+  "grade": "likely",
+  "source": "Testimony of Frederick Scott, British inquiry, 1912; deck plan",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq06Scott01.php"
+ },
+ {
+  "deck": "G",
+  "room": null,
+  "where": "six berth third class cabin at the after end of G Deck, port side",
+  "at": [
+   -14,
+   -482.5
+  ],
+  "name": "Agnes Sandström and her girls",
+  "text": "Agnes Sandström, 24, was travelling home to San Francisco with Marguerite, 4, and Beatrice, 1. Researchers say that they shared cabin G-6 with Elna Ström, 29, and her daughter Telma, 2. The Sandströms were saved in boat 13. Elna and Telma Ström were lost. The plan has no numbers here, so this room is our guess.",
+  "grade": "uncertain",
+  "source": "Biography of Agnes Sandström; the number from compiled data; the room is our own guess",
+  "link": "https://en.wikipedia.org/wiki/Agnes_Sandstr%C3%B6m"
+ },
+ {
+  "deck": "O",
+  "room": "O:MAILROOM",
+  "name": "The mail room floods first",
+  "text": "Fourth Officer Joseph Boxhall, 28, came down to see for himself. He stood on the deck above and looked into this room. The water was within two feet of him, mail bags were floating in it, and it was “rising rapidly up the ladder and I could hear it rushing in”. He went back to tell the captain.",
+  "grade": "documented",
+  "source": "Testimony of Joseph Boxhall, British inquiry, 1912",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq13Boxhall01.php"
+ }
+]

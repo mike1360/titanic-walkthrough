@@ -1,0 +1,570 @@
+[
+ {
+  "room": "A:F-CORR",
+  "name": "White walls, tiled floor",
+  "text": "The passages of first class were painted white. Ramon Artagaveytia wrote so in a letter from the ship on 11 April 1912. The floor follows Olympic, where a Cunard observer in 1911 noted rubber cork linoleum and no carpet runner. Nobody wrote down the pattern. We laid pale twelve inch tiles with small dark corners, as in the gymnasium, because one specialist says the two were alike. The shades are a guess.",
+  "grade": "O",
+  "source": "Letter of Ramon Artagaveytia, 11 April 1912, translated by the auction house; Cunard report on Olympic, 1911, as quoted by later writers",
+  "link": "https://www.barnebys.com/blog/a-letter-sent-from-the-titanic-goes-to-auction"
+ },
+ {
+  "room": "A-17",
+  "name": "Flowered cotton under the bed",
+  "text": "The gathered valance is drawn as cretonne, a stout printed cotton. Father Browne photographed a flowered one in A-37 on this ship on 11 April 1912: a close pattern, rather dark, with pale flowers. The Shipbuilder shows more of them in Olympic’s cabins, where full flowers stand among narrow dark leaves. The pictures are black and white and too small to copy flower for flower, so this one, repeating every eighteen inches, is drawn in their manner. Colours are a guess, and no maker is known.",
+  "grade": "O",
+  "source": "Photograph of cabin A-37 by Francis Browne, 11 April 1912; The Shipbuilder, June 1911, Figs. 100, 107, 109 to 111",
+  "link": "https://commons.wikimedia.org/wiki/File:Titanic%27s_cabin_A-37.png"
+ },
+ {
+  "room": "A-30",
+  "name": "A plain carpet from wall to wall",
+  "text": "The Shipbuilder printed one photograph of a single room on Olympic’s A Deck. It shows a plain carpet, cut pile without a figure, fitted to the walls. The sofa here comes from the same picture. We read its cloth as moquette, a woollen pile fabric: a wreath round a basket between curling leaves, repeating every two feet. Titanic’s own A Deck rooms were carpeted too, a modern history says. The green, and every colour on the sofa, is a guess.",
+  "grade": "O",
+  "source": "The Shipbuilder, June 1911, p. 95, Fig. 107; Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 6, synopsis",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "A",
+  "at": [
+   1.8,
+   93.0
+  ],
+  "name": "A lamp that waits for the door",
+  "text": "Leonard Peskett, naval architect of the rival Cunard Line, sailed in Olympic in August 1911 and looked at everything. The closets were flushed by lifting a lever, he noted, and the lamp in each one came on by itself: closing the door pressed a button in the frame. The ware was by Doulton. The floor here follows octagonal tiles by Villeroy & Boch that survive from Olympic’s ladies’ lavatory. That Titanic’s gentlemen had the same floor is a guess.",
+  "grade": "O",
+  "source": "Leonard Peskett’s notes on Olympic, August 1911, in Mark Chirnside, “Did You Know About the Electric Lighting in the Toilets?”, 2026",
+  "link": "https://markchirnside.co.uk/did-you-know-about-the-electric-lighting-in-the-toilets/"
+ },
+ {
+  "room": "A-18",
+  "name": "Marble, nickel and Doulton ware",
+  "text": "The basin is glazed ware set into veined marble, on a wooden cabinet with panelled doors. A modern history describes the better first class rooms so, with nickel plated taps, and names two marbles: white with veins, as here, and St Anne’s, a dark grey one. It says too that basins raised from the wreck still show the mark of Doulton. Smaller rooms had a washstand that folded into its cabinet, called a compactom. The joinery here follows photographs of Olympic’s cabins.",
+  "grade": "L",
+  "source": "Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 3, synopsis; The Shipbuilder, June 1911, Figs. 100, 107",
+  "link": "https://web.archive.org/web/20080721191407/http://titanic-theshipmagnificent.com/synopsis/chapter26-03/"
+ },
+ {
+  "room": "B-58",
+  "name": "Silk with flowers in medallions",
+  "text": "H. P. Mutters & Zoon of The Hague made this room, and a photograph of it survives. The walls are silk damask: oval medallions, each with a bunch of flowers, hung on ribbons and beads, repeating every six inches across and sixteen up. We took the pattern from the photograph of March 1912. A Hague newspaper named the paint, cream lacquer, and the furniture, satin mahogany with inlay, but not the colour of the silk. One specialist rules out pink, blue and green. Our gold is a guess.",
+  "grade": "P",
+  "source": "Photograph of B-58, Harland & Wolff, March 1912; De Nieuwe Courant, The Hague, 25 November 1910",
+  "link": "https://commons.wikimedia.org/wiki/File:B-58.jpg"
+ },
+ {
+  "room": "D-23",
+  "name": "The pattern of Titanic’s own carpet",
+  "text": "A carpet from Titanic’s cabins survives in small pieces, one kept by a worker at the shipyard, another by steward Frederick Dent Ray. It is wool, cut pile on a canvas back, woven in strips 27 inches wide and sewn together. Crosses of four leafy husks stand on a slanting lattice, nearly seven inches apart, with five small dots between them. We drew this carpet from the piece in the museum at Greenwich. The real one is green on green. Our blue is a guess, and no paper says which cabins had the pattern.",
+  "grade": "P",
+  "source": "Carpet from a Titanic stateroom, National Maritime Museum, Greenwich, ZBA3038; Bonhams, sale 19599, lot 2022",
+  "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-262679"
+ },
+ {
+  "room": "D-29",
+  "name": "Folding berths over mahogany beds",
+  "text": "In 2001 a robot camera went through these cabins on the wreck, from D-23 to D-37. The mahogany beds were still there, worn thin, and the upper berths had dropped on to them. The Shipbuilder calls those Pullman berths: hinged to the wall, shut up by day as here, let down for a second or third person. One cabin door still stood, with white paint on it. The joinery follows a three berth room on Olympic’s C Deck, photographed in 1911.",
+  "grade": "P",
+  "source": "Ken Marschall, “James Cameron’s Titanic Expedition 2001”, page 4; The Shipbuilder, June 1911, p. 91 and Fig. 109",
+  "link": "https://web.archive.org/web/20100708001156/http://marconigraph.com:80/titanic/cameron/cameron4.html"
+ },
+ {
+  "room": "D-47",
+  "name": "A star inside a belt",
+  "text": "The bed cover is white damask, a cloth that shows its pattern only in the turn of the weave. In the middle is the company’s star inside a belt lettered White Star Line, with shells, leaf sprays and a key border round it. We redrew it from covers that survive. A collector who has handled them writes that first and second class used this kind from Olympic’s first voyage to the early 1930s. For Titanic it is likely, but no paper of 1912 says so.",
+  "grade": "O",
+  "source": "Jonathan Quayle, “White Star Line, RMS Olympic & Titanic era blankets”, Pursers Locker, 15 July 2018",
+  "link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+ },
+ {
+  "room": "D-5",
+  "name": "Horsehair on the chairs",
+  "text": "The chair seat is drawn as horsehair: a cotton warp crossed with long hair from horses’ tails, which makes a stiff, glossy cloth that hardly wears out. The Shipbuilder’s photograph of a three berth room on Olympic shows a dark seat with rows of small light spots, and we copied those. Later writers name horsehair for the first class cabins. We found no paper of 1912 that does, and the picture could also show a printed cloth. The black is a guess.",
+  "grade": "O",
+  "source": "The Shipbuilder, June 1911, p. 96, Fig. 109; later accounts of the first class cabins for the word horsehair",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "D",
+  "at": [
+   30.8,
+   -466.4
+  ],
+  "name": "Moquette on the sofa",
+  "text": "The sofa is covered in moquette, a woollen pile cloth with part of its loops cut and part left whole. The Shipbuilder names it for the second class cabins of both ships. The pattern follows a photograph of Olympic’s cabin E-89: toothed palmettes on forked stems, baskets and garlands, a pale scribble over the whole ground. One repeat is 21 inches. The navy, cream and touch of red come from the company’s own coloured picture of such a cabin, a painter’s colours and not a sample.",
+  "grade": "O",
+  "source": "The Shipbuilder, June 1911, p. 100; photograph of Olympic’s E-89, National Maritime Museum, G10779; White Star Line brochure, 1911",
+  "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20503"
+ },
+ {
+  "deck": "D",
+  "at": [
+   17.3,
+   -448.5
+  ],
+  "name": "A curtain for each berth",
+  "text": "In second class each berth had its own curtain, on a rod with rings. This one is drawn after photographs of Olympic’s cabins E-89 and E-90: scaled pomegranates in a wavy band, curling petals, willow leaves on winding stems, one repeat every two feet. We made it a printed cotton, but the pictures cannot tell print from weave. The cream ground, red flowers and yellow green leaves come from the company’s coloured picture of a second class cabin.",
+  "grade": "O",
+  "source": "Photographs of Olympic’s cabins E-89 and E-90, National Maritime Museum, G10779 and G10780; White Star Line brochure, 1911",
+  "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504"
+ },
+ {
+  "deck": "D",
+  "at": [
+   23.9,
+   -539.7
+  ],
+  "name": "Woven in red and cream, 1911",
+  "text": "The cover on the berth is cotton, woven in red and cream. In the middle a belt and buckle lettered White Star Line runs round the company’s flag. Daisies and leaves fill a ground of fine stripes, inside two leaf borders. We redrew it from a cover with the date 1911 woven into its edge. Its owner believes it was made for Olympic and that Titanic had the same. No paper proves it. A photograph of a cabin on Olympic shows a darker cover with another pattern; the four berth cabins on F and G Deck have that one here.",
+  "grade": "L",
+  "source": "Jonathan Quayle, “White Star Line, RMS Olympic & Titanic era blankets”, Pursers Locker, 15 July 2018; Byron Company, photograph of a third class cabin on Olympic",
+  "link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+ },
+ {
+  "deck": "D",
+  "at": [
+   41.5,
+   -288.4
+  ],
+  "name": "Fifty four feet of hospital",
+  "text": "The British inquiry put the hospital here, on the starboard side across from the second class pantry: a row of rooms for patients and their attendants, 54 feet long in all. How they were furnished nobody recorded. The white iron cots, the linen, the wool blankets and the glazed medicine cabinet are our guess. In the crew’s own hospital, forward on C Deck, a camera on the wreck found metal berths in 2001, each with a guard to keep a patient from rolling out.",
+  "grade": "G",
+  "source": "British inquiry report, 1912, “D Deck”; Ken Marschall, “James Cameron’s Titanic Expedition 2001”, page 3",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php"
+ },
+ {
+  "deck": "D",
+  "at": [
+   -5.5,
+   35.6
+  ],
+  "name": "Wooden stalls that still stand",
+  "text": "In 2001 a robot camera looked into the ladies’ lavatory beside D-35 on the wreck. The wooden stalls were still standing, and a gilt rosette still sat at the top corner of one. Our stalls follow a plumbing journal of 1911 that described Olympic’s: dark framing, obscured glass, wire mesh above. The octagonal floor tiles follow some that survive from a ladies’ lavatory on Olympic. That this room had the same floor is a guess. The stalls and basins stand where White Star’s plan of December 1911 draws them.",
+  "grade": "P",
+  "source": "Ken Marschall, “James Cameron’s Titanic Expedition 2001”, page 4; Modern Sanitation, December 1911; White Star Line first class plan, December 1911, shiphistory.org",
+  "link": "https://web.archive.org/web/20100708001156/http://marconigraph.com:80/titanic/cameron/cameron4.html"
+ },
+ {
+  "deck": "D",
+  "at": [
+   -0.6,
+   104.9
+  ],
+  "name": "A bath by the half hour",
+  "text": "Most first class cabins had no bath of their own. A modern history says that passengers booked a public bath with the bath steward, half an hour at a time, and that these baths ran with salt water only. The list of the ship’s stores counts 7,500 bath towels. The tub with its rolled rim and the painted steel walls follow a photograph of a bath room on Olympic. The red and cream linoleum follows what explorers remember from private baths on the wreck; its exact drawing is a guess. Which way each tub lay comes from White Star’s own plan of December 1911.",
+  "grade": "L",
+  "source": "Beveridge and others, Titanic: The Ship Magnificent, vol. 2, chs. 2 and 7, synopses; photograph of a bath room on Olympic, Harland & Wolff H1530; White Star Line first class plan, December 1911, shiphistory.org",
+  "link": "https://web.archive.org/web/20080721191407/http://titanic-theshipmagnificent.com/synopsis/chapter26-03/"
+ },
+ {
+  "deck": "D",
+  "at": [
+   27.4,
+   -407.8
+  ],
+  "name": "White earthenware round the lamps",
+  "text": "The Shipbuilder says many of the lamp fittings in the passenger rooms were majolica, a glazed earthenware, because it does not tarnish like metal. Photographs of Olympic’s second class entrance and smoking room show them: white, moulded in relief, with a bare globe and no shade. Ours are drawn from those. The plain red linoleum is a guess, for no picture shows the floor of a second class passage.",
+  "grade": "O",
+  "source": "The Shipbuilder, June 1911, p. 112; photographs of Olympic, National Maritime Museum, G10776 and G10778",
+  "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20500"
+ },
+ {
+  "deck": "D",
+  "at": [
+   12.8,
+   -198.1
+  ],
+  "name": "Ten thousand pieces of plate",
+  "text": "The restaurant’s plate, about 10,000 pieces with a great duck press, came from the Goldsmiths and Silversmiths Company of London. Spoons, forks and other small pieces, more than 21,000, came from Elkington of Birmingham. The Shipbuilder lists what stood in the pantries: hot closets, bain-maries, presses for entrées, silver coffee apparatus, automatic egg boilers, electric hot plates. It prints no picture of them. The cupboards, plate racks and hot press here are a guess at plain ship’s joinery.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, pp. 104, 105",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "room": "E-17",
+  "name": "Cream wool with blue stripes",
+  "text": "Under the white cover, at the head, is a wool blanket, cream with blue stripes. The stripes show in The Shipbuilder’s photograph of a single room on Olympic. A blanket that came from that ship, by the account of the dealer who has it, is cream too, with the letters W.S.L. and stripes in pale blue. It is later, about 1920. The list of Titanic’s stores counts 7,500 blankets and gives no colour, so the blue is a guess.",
+  "grade": "O",
+  "source": "The Shipbuilder, June 1911, p. 95, Fig. 107; Jonathan Quayle, Pursers Locker, 15 July 2018; list of the ship’s stores",
+  "link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+ },
+ {
+  "room": "E-41",
+  "name": "A skirt of figured silk",
+  "text": "The gathered skirt of this oak bed is drawn as a figured silk, with ribbons of leaves and sprays of flowers, two feet from one repeat to the next. It follows The Shipbuilder’s photograph of C-63 on Olympic, where the cloth has the gloss of silk and the bed cover is plain and pale, as here. The mahogany beds have a printed cotton instead. No paper names either cloth. The grey green is a guess, and so is the same silk on the sofa.",
+  "grade": "O",
+  "source": "The Shipbuilder, June 1911, p. 90, Fig. 99",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "name": "Tiles that came ashore",
+  "text": "Second class cabins had floors of linoleum tile, The Shipbuilder says. Tiles from Olympic survive: rubber and cork linoleum, each with a cross that has lily shaped ends and a round middle, light on dark and dark on light by turns. Some are green and cream, some red and cream. We laid the red ones, six inches square, because the company’s coloured picture of a second class cabin shows a brick red floor. That the cabins had the cross is a guess.",
+  "grade": "O",
+  "source": "Linoleum tile from Olympic’s second class, Titanic Historical Society, Indian Orchard; The Shipbuilder, June 1911, p. 100",
+  "link": "https://www.titanicmuseum.org/artefacts/rms-olympic-second-class-linoleum-tile/",
+  "deck": "E",
+  "at": [
+   32,
+   -418
+  ]
+ },
+ {
+  "room": "E-59",
+  "name": "Carpet for a cabin sold either way",
+  "text": "Rooms E-43 to E-88 could be sold as first or second class, whichever was wanted. A modern history says that they had carpet, where ordinary second class cabins had linoleum. This one is drawn after a photograph of cabin E-89 on Olympic: a dark net of small diamonds, a little more than an inch wide, with a four petalled flower in each. The picture is black and white. The dull red and fawn are a guess.",
+  "grade": "O",
+  "source": "Photograph of Olympic’s cabin E-89, 1911, public domain; Beveridge and others, Titanic: The Ship Magnificent, vol. 2, p. 395, as cited in Wikipedia",
+  "link": "https://commons.wikimedia.org/wiki/File:2nd_Class_Cabin_E-89_of_the_Olympic.jpg"
+ },
+ {
+  "deck": "E",
+  "at": [
+   -22.8,
+   93.9
+  ],
+  "name": "What one photograph shows",
+  "text": "This cabin follows one photograph, taken on Olympic by the Byron Company of New York. It shows berths of dark polished wood with white metal catches, a pillow in a dark and white check, a sheet turned down over a dark cover with pale frames and leaves, and a plain floor without pattern. The basin is fixed, with a white china tank above it and one brass tap. The picture is black and white. The blue of the check and the red of the cover are guesses, and so is the part of the cover that the picture does not show. The red brown floor comes from the company’s coloured picture.",
+  "grade": "O",
+  "source": "Byron Company, New York, photograph of a third class cabin on Olympic; White Star Line brochure, 1911",
+  "link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg"
+ },
+ {
+  "room": "E:STEWARDS42",
+  "name": "Galvanised berths for the crew",
+  "text": "Hoskins & Sewell of Birmingham, who made the brass beds upstairs, also made the berths for the whole crew: iron, galvanised, in two tiers. The plan gives this room 42 stewards. What they slept on is not recorded. A modern history gives hair mattresses to the firemen and straw ones to the cheapest third class cabins, so the striped ticking and the grey wool blanket are a guess. So are the shape of the frames, the lockers, the table and the benches.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, pp. 100, 102; Beveridge and others, Titanic: The Ship Magnificent, vol. 2, chs. 9 and 10, synopses",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "E",
+  "at": [
+   -14.0,
+   62.0
+  ],
+  "name": "Eight and a half feet wide",
+  "text": "The British inquiry gives the width, about eight and a half feet, and the name, the working passage. The crew called it Scotland Road. It ran along the port side from the cross passage forward right to the stern, and third class used it too, to reach the stair to their dining rooms, twenty feet wide. Stewards, petty officers and engineers lived between it and the ship’s side, in 475 feet of rooms. No photograph of it is known, so the walls follow other passages on Olympic.",
+  "grade": "P",
+  "source": "British inquiry report, 1912, “E Deck”",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php"
+ },
+ {
+  "deck": "E",
+  "at": [
+   -14.0,
+   -52.0
+  ],
+  "name": "Slotted doors, white boards",
+  "text": "One photograph shows a passage on Olympic’s E Deck. The wall is white framing in tall narrow panels. The doors have upright slots at the top, a plain panel below and a small louvre at the foot, so that air could pass. We used that wall and those doors along the rooms on this side. Across the way is the steel of the boiler casing, painted white. The photograph does not say whose passage it was, so using it here is a guess.",
+  "grade": "O",
+  "source": "Photograph of a passage on Olympic’s E Deck, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:E_Deck_corridor_Olympic.jpg"
+ },
+ {
+  "deck": "E",
+  "at": [
+   -27.9,
+   -262.0
+  ],
+  "name": "Two hundred miles of cable",
+  "text": "The electric cables ran through the ship along its main passages, more than 200 miles of them, The Shipbuilder says. They fed boxes of fuses, and from each box thin wires went to the lamps, motors and heaters nearby. The tray under the ceiling and the iron boxes on the wall stand for that. The journal pictures one such box. On the wreck, fallen pipes block part of this passage. Where the boxes hung here is a guess.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, p. 111 and Fig. 127",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "E",
+  "at": [
+   -32.1,
+   161.2
+  ],
+  "name": "Slate in third class, marble in first",
+  "text": "A modern history gives the fittings. In third class the urinals stood between slabs of oiled slate; first and second class had marble. The closets were white glazed fireclay stamped with the word leadless, and one of a pattern by Shanks has been seen in the field of wreckage. The white partitions, the row of basins on iron brackets and the plain floor are our guess, because no picture of a third class lavatory is known.",
+  "grade": "L",
+  "source": "Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 3, synopsis",
+  "link": "https://web.archive.org/web/20080721191407/http://titanic-theshipmagnificent.com/synopsis/chapter26-03/"
+ },
+ {
+  "deck": "E",
+  "at": [
+   14.2,
+   175.0
+  ],
+  "name": "No gates to the ceiling",
+  "text": "The passages of third class were not closed by gates from floor to ceiling. The authors of the fullest modern history of the ship found no evidence for any. Folding lattice gates of the Bostwick kind marked a few points that third class passengers were not to pass. We have drawn none, because we do not know exactly where they stood. The white walls and slotted doors follow a photograph from Olympic’s E Deck; the red brown floor is a guess.",
+  "grade": "L",
+  "source": "Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 28, synopsis",
+  "link": "https://web.archive.org/web/20080720053230/http://titanic-theshipmagnificent.com/synopsis/chapter28-01/"
+ },
+ {
+  "deck": "F",
+  "at": [
+   -29.5,
+   13.1
+  ],
+  "name": "Eighteen thousand sheets",
+  "text": "The report of the inquiry puts the linen rooms here, in the same compartment as the swimming bath. The list of the ship’s stores gives the quantities: 15,000 single and 3,000 double sheets, 15,000 pillow slips, 7,500 blankets, 3,600 bed covers, 45,000 napkins, 6,000 tablecloths and 25,000 fine towels. It does not say who wove them. The slatted shelves and the neat piles are our guess, for nobody described the rooms.",
+  "grade": "P",
+  "source": "List of the ship’s stores, GG Archives; British inquiry report, 1912, “F Deck”",
+  "link": "https://www.ggarchives.com/OT/Titanic/04-Provisions.html"
+ },
+ {
+  "deck": "F",
+  "at": [
+   -25.0,
+   29.6
+  ],
+  "name": "No laundry on board",
+  "text": "The washing was not done at sea. Used sheets, towels and table linen waited in this room and went ashore at Southampton, to the laundries that worked for the liners, by the account of a collector of White Star linen. That may be why the list of stores is so long: 18,000 sheets, 45,000 napkins, 25,000 fine towels. The place of the room comes from the plan. The sacks are a guess.",
+  "grade": "L",
+  "source": "Jonathan Quayle, Pursers Locker, 15 July 2018; list of the ship’s stores, GG Archives",
+  "link": "https://www.purserslocker.co.uk/blogs/news/white-star-line-rms-olympic-titanic-era-blankets-as-used-onboard-c-1911"
+ },
+ {
+  "deck": "F",
+  "at": [
+   -35.3,
+   102.4
+  ],
+  "name": "Springs for third class",
+  "text": "The berths of third class had springs. The Shipbuilder names the mattress, the Orex, made of springs and chain by Hoskins & Sewell of Birmingham for every third class berth on both ships. Rooms were for two, four, six, eight or ten people, and this is one for ten. The dark polished wood and the check pillow follow a photograph of a cabin on Olympic, the red and cream cover one that survives. That this room looked the same is a guess.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, p. 100",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "F",
+  "at": [
+   41.0,
+   -305.7
+  ],
+  "name": "A basin that tips up",
+  "text": "The washstand is mahogany, as The Shipbuilder says of the furniture in second class. Its china basin tips up into the cabinet when nobody needs it. Photographs of Olympic’s cabins E-89 and E-90 show such a stand, with a mirror and racks for a carafe and glasses. On Titanic’s wreck white basins of this kind lie among the first class cabins of the top deck. This narrower stand, without the flap of the larger one, is our guess for smaller rooms.",
+  "grade": "O",
+  "source": "Photographs of Olympic’s cabins E-89 and E-90, National Maritime Museum, G10779 and G10780; Ken Marschall, 2001, page 3",
+  "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504"
+ },
+ {
+  "deck": "F",
+  "at": [
+   41.0,
+   -175.1
+  ],
+  "name": "A galley for third class",
+  "text": "Third class had its own galley here, beside its dining rooms, with pantries and a large bakery. The Shipbuilder thought that a first class chef of some years before would have envied it. Henry Wilson & Co. of Liverpool supplied all the cooking gear in both ships. No picture of this galley is known, so the form of the range, the copper pans, the white tiles and the ribbed floor are a guess.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, p. 104",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "F",
+  "at": [
+   -27.2,
+   -45.7
+  ],
+  "name": "One of fifteen steel walls",
+  "text": "The wall across the after end of this room stands on the line of a watertight bulkhead, one of fifteen in the ship. Forward they rose to E Deck, aft to D Deck, The Shipbuilder says. The twelve doors at the bottom, between boilers and engines, could be let go from the bridge with one switch and closed in 25 to 30 seconds. Doors higher up were worked by hand. The plan gives this room to fifteen cooks. How the rivets and stiffeners stood on this wall is a guess.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, p. 25; British inquiry report, 1912, “Structure”",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepStructure.php"
+ },
+ {
+  "deck": "F",
+  "at": [
+   7.2,
+   -129.4
+  ],
+  "name": "Fans called Sirocco",
+  "text": "At least sixty four electric fans aired the passenger and crew quarters, The Shipbuilder says, of the Sirocco type made by Davidson of Belfast. Some blew gently warmed air into the passages and cabins; others drew the stale air out of lavatories, galleys and pantries. This room stands beside the boiler casing, where the plan marks a fan. The drum shaped housing, the motor and the grey paint are our guess at such a machine.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, pp. 49, 105, 106",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "F",
+  "at": [
+   28.8,
+   -243.5
+  ],
+  "name": "A floor spread wet",
+  "text": "The floor is bare composition, spread wet over the steel and left to set. The Shipbuilder names it: Harding’s Litosilo, used on every deck that was not open to the weather. Elsewhere linoleum and carpet lie on top of it. On the wreck it has come loose and stands up in broken slabs. No paper gives its colour in a crew passage. Later writers call it orange red, and our red brown is a guess.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, p. 22; Ken Marschall, “James Cameron’s Titanic Expedition 2001”, page 4",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "G",
+  "at": [
+   -28.4,
+   -431.9
+  ],
+  "name": "A white cover in relief",
+  "text": "The white bed cover is cotton with its pattern woven in relief: a belt round a star, fans, leaves and stepped bands. It follows a company cover that survives, and a photograph of cabin E-90 on Olympic shows a faint raised figure of the same kind on the lower berth. Under it is a spring mattress with a name, the Tapex, which Hoskins & Sewell of Birmingham fitted to every berth of first and second class on both ships, The Shipbuilder says.",
+  "grade": "O",
+  "source": "Photograph of Olympic’s cabin E-90, National Maritime Museum, G10780; The Shipbuilder, June 1911, p. 100; Jonathan Quayle, Pursers Locker, 2018",
+  "link": "https://www.rmg.co.uk/collections/objects/rmgc-object-20504"
+ },
+ {
+  "deck": "G",
+  "at": [
+   31.3,
+   -378.8
+  ],
+  "name": "Cold rooms for beef and mutton",
+  "text": "Beef and mutton had separate cold rooms, and so had poultry, fish, milk, fruit, vegetables, bacon and cheese. J. & E. Hall of Dartford made the machines, which cooled brine for the pipes on the walls. All those pipes were galvanised. The list of stores gives 75,000 pounds of fresh meat. A modern history adds walls of polished pine and slats to guard the pipes. The rail, the hooks and the muslin round the meat are our guess.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, p. 67; list of the ship’s stores; Beveridge and others, Titanic: The Ship Magnificent, vol. 2, ch. 12, synopsis",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "G",
+  "at": [
+   -12.5,
+   188.0
+  ],
+  "name": "Twenty six rooms",
+  "text": "On Olympic this part of G Deck was one open space with 164 berths. Titanic had 26 closed rooms here instead, for 106 people, by the report of the British inquiry. How the rooms were fitted it does not say. The white walls and slotted doors follow a photograph from Olympic’s E Deck, and the red brown floor the company’s coloured picture of a third class cabin.",
+  "grade": "P",
+  "source": "British inquiry report, 1912, “G Deck”; The Shipbuilder, June 1911, p. 69",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php"
+ },
+ {
+  "room": "G:F-BAGGAGE",
+  "name": "First class baggage",
+  "text": "The inquiry’s report names this compartment: the first class baggage room, next to the post office and the racquet court. More baggage lay on the orlop deck below. Which trunks stood here nobody can say. The shapes are ordinary ones of the time, drawn by us: brown leather with straps, painted canvas with wooden slats, brass corners and locks. Not one is copied from a trunk known to have been on board.",
+  "grade": "P",
+  "source": "British inquiry report, 1912, “G Deck”",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTReport/botRepAccomo.php"
+ },
+ {
+  "deck": "O",
+  "at": [
+   22.1,
+   189.4
+  ],
+  "name": "What the manifest says",
+  "text": "Newspapers of the time put the cargo at about 1,400 tons, worth about 420,000 dollars. The manifest, printed in New York a week after the loss, names the goods firm by firm: 100 bales of walnuts, 75 cases of anchovies, 12 cases of cotton lace, three of silk goods, eleven of feathers, and 76 cases of dragon’s blood, which is a red resin. Where each lot was stowed is not known. The cases and the way they are stacked are a guess.",
+  "grade": "P",
+  "source": "Cargo manifest, New York Times, 21 April 1912, p. 5, as reprinted by GG Archives",
+  "link": "https://www.ggarchives.com/OT/Titanic/04-Provisions.html"
+ },
+ {
+  "deck": "O",
+  "at": [
+   -29.2,
+   -367.5
+  ],
+  "name": "The names on the cases",
+  "text": "Three names on these cases belong to firms that did supply the ship. C. G. Hibbert & Co. had their bottled beer photographed in 1912 under boards with the name Titanic, and used the picture as an advertisement. Oakley & Watling had their business in the High Street of Southampton. Palethorpes advertised with the sausages they had put on board. In the photograph the names hang on boards and the cases are plain. Names stencilled on the wood are our guess.",
+  "grade": "L",
+  "source": "Photograph of beer for Titanic, C. G. Hibbert & Co., 1912, GG Archives; Mary Taylor, Hampshire HistBites, 13 April 2022; Titanic Voices, p. 51, as quoted by later writers",
+  "link": "https://www.ggarchives.com/OT/Titanic/04-Provisions.html"
+ },
+ {
+  "deck": "O",
+  "at": [
+   -22.7,
+   -343.1
+  ],
+  "name": "A cool room for champagne",
+  "text": "Champagne had a cool room to itself. The Shipbuilder lists it beside separate ones for mineral water and for wines and spirits. The stores for the voyage came to 1,500 bottles of wine, 850 of spirits, 15,000 of mineral water and 20,000 of beer and stout. Which houses the champagne came from the list does not say. The shelves and what stands on them are a guess; the pine of the walls is reported by a modern history only.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, p. 67; list of the ship’s stores, GG Archives",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "O",
+  "at": [
+   1.4,
+   218.2
+  ],
+  "name": "One stair down, one stair up",
+  "text": "Two spiral stairs stand side by side here. Firemen used one to go down to the boilers and the other to come up, leading fireman Charles Hendrickson told the British inquiry. They run from D Deck to a tunnel just above the bottom of the ship, so that the men could reach the boiler rooms without crossing any passenger deck. In 2001 a camera looked down both on the wreck and saw the steps winding out of sight under silt. The form of treads and rails is a guess.",
+  "grade": "P",
+  "source": "Testimony of Charles Hendrickson, British inquiry, 1912; British inquiry report, “D Deck”; Ken Marschall, 2001, page 4",
+  "link": "https://www.titanicinquiry.org/BOTInq/BOTInq05Hendrickson03.php"
+ },
+ {
+  "deck": "E",
+  "at": [
+   0.0,
+   14.5
+  ],
+  "name": "Where the lifts began",
+  "text": "The three first class lifts started here. The builders’ plan of 1911 draws them side by side, opening on this passage. From here up to the Promenade Deck was a climb of 37 feet 6 inches, and it took a little over twenty seconds. Wait at a gate and a cage comes. No picture of this landing is known, so its plain white front is our guess.",
+  "grade": "P",
+  "source": "The Shipbuilder, June 1911, plan of E Deck and pp. 106 to 107",
+  "link": "https://archive.org/details/the_shipbuilder_special_numbers_images_201909"
+ },
+ {
+  "deck": "E",
+  "at": [
+   -26.6,
+   93.2,
+   5.6
+  ],
+  "name": "Four berths",
+  "text": "Most of third class on Titanic slept in cabins, not in the open dormitories of older ships. Four strangers might share a room of this size.\n\nOf 706 people in third class, 178 were saved.",
+  "why": "The cabin follows a photograph taken on Olympic. No photograph of one of Titanic’s is known to us.",
+  "grade": "O",
+  "source": "Byron Company, New York, photograph of a third class cabin on Olympic, about 1911; British inquiry report, 1912",
+  "link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+  "pic": [
+   "third.jpg",
+   "A third class cabin on Olympic, about 1911, by the Byron Company of New York."
+  ]
+ },
+ {
+  "deck": "E",
+  "at": [
+   -24.7,
+   95.3,
+   2.7
+  ],
+  "name": "The washstand",
+  "text": "A china tank on the wall fed the basin below through a small tap. Everyone in the cabin shared it.",
+  "why": "Every part, down to the plug on its chain, can be seen in the photograph.",
+  "grade": "O",
+  "source": "Byron Company, New York, photograph of a third class cabin on Olympic, about 1911",
+  "link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+  "pic": [
+   "third.jpg",
+   "The tank, basin and folded towels."
+  ]
+ },
+ {
+  "deck": "E",
+  "at": [
+   -24.3,
+   96.0,
+   4.95
+  ],
+  "name": "Folded towels",
+  "text": "Someone took the trouble to fold the towels into fans and stand them in the glasses, perhaps for the photographer.",
+  "why": "Copied from the photograph. Whether passengers found their cabins like this is not known.",
+  "grade": "O",
+  "source": "Byron Company, New York, photograph of a third class cabin on Olympic, about 1911",
+  "link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+  "pic": [
+   "third.jpg",
+   "Towels fanned out in the glasses."
+  ]
+ },
+ {
+  "deck": "E",
+  "at": [
+   -27.4,
+   91.6,
+   2.35
+  ],
+  "name": "Checked pillows",
+  "text": "Each berth has a checked pillow, a white sheet and a dark patterned cover.",
+  "why": "The checks, the folded sheet and the cover are in the photograph; it is black and white, so the colours of the checks and of the cover are a guess. We laid the two corners of the cover that can be seen flat by calculation and drew them again. The middle of its pattern is ours.",
+  "grade": "O",
+  "source": "Byron Company, New York, photograph of a third class cabin on Olympic, about 1911",
+  "link": "https://commons.wikimedia.org/wiki/File:3rd_Class_Cabin.jpg",
+  "pic": [
+   "third.jpg",
+   "Checked pillows and white sheets."
+  ]
+ }
+]

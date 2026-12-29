@@ -1,0 +1,82 @@
+/* Boarding screen and the photographic controls share the ship's colours. */
+#intro {
+  padding: clamp(24px,6vw,108px);
+  justify-content:center;
+  overflow:auto;
+  background:linear-gradient(90deg,#0e0b09ed,#110e0bbf 26%,#15100900 62%),linear-gradient(0deg,#10090061,transparent 28%);
+}
+#intro .manifest{max-width:min(38vw,31rem);margin-block:auto}
+#intro .line{display:flex;align-items:center;gap:1em;text-transform:uppercase;letter-spacing:.18em;font-weight:550;font-size:clamp(10px,1vw,13px)}
+#intro .line i{width:27px;height:1px;background:currentColor;opacity:.7}
+#intro h1{font-size:clamp(3.9rem,7.55vw,8rem);letter-spacing:.052em;text-transform:uppercase;line-height:.95;margin:clamp(20px,5vh,60px) -.035em .25em;color:#fff4dd}
+#intro h1 span{display:block;font-size:.293em;letter-spacing:.045em;text-transform:none;margin:0 0 .43em .18em;color:#f5e4c6}
+#intro .lead{margin:0;max-width:26em;line-height:1.65;font-size:clamp(15px,1.22vw,19px)}
+#intro .boarding{display:flex;align-items:center;gap:1.45em;margin:clamp(20px,4.2vh,52px) 0}
+#intro .boarding button{margin:0;line-height:1.1}
+#intro #enter{display:flex;align-items:center;justify-content:space-between;gap:1em;background:#f1d39e;color:#291909;border:1px solid #ffe8bd;transition:background .25s;min-width:12.5rem}
+#intro #enter:enabled:hover{background:#fff1cf}
+#intro #enter span+span{font-size:1.39em;line-height:.7}
+#intro #enter:disabled{background:#443825;color:#f1dfc6;border-color:#a58e69;font-size:.93rem}
+#intro #enter:disabled span+span{display:none}
+#intro #intro-controls{background:none;min-width:0;padding:14px 0;color:var(--paper);font-size:15px}
+#intro #intro-controls:hover{text-decoration:underline;text-underline-offset:4px}
+#intro .small{margin:0;max-width:27em;font-size:clamp(13px,1vw,15px);color:#d6cdbd}
+#intro .small+.small{margin-top:.65em}
+#bar{gap:1px;box-shadow:0 2px 18px #12090022;isolation:isolate}
+#bar button{background:#181511d9;border-radius:0;display:flex;align-items:center;justify-content:center;padding:13px 15px;font-size:14px}
+#bar button:hover,#bar button[aria-expanded=true]{background:#15100bf7;color:#f2cc8b}
+#bar #camera{color:#f1d39e;padding-inline:14px}
+#graphics{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+#graphics label{display:flex;justify-content:space-between;align-items:center;font-weight:600}
+#graphics p{font-size:.86rem;color:#5a4b38;line-height:1.43;margin:6px 0 0}
+#graphics select,#viewfinder select{font:500 14px var(--body);padding:6px 10px;border-radius:3px;border:1px solid #9c8969;background:var(--paper);color:var(--ink)}
+#viewfinder{position:fixed;z-index:4;bottom:max(20px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 18px;padding:12px 16px;background:#181511ed;font-size:14px;border-radius:4px}
+#viewfinder label{display:flex;align-items:center;gap:7px}
+#viewfinder output{width:2.7em;font-variant-numeric:tabular-nums}
+#viewfinder input{width:clamp(65px,8vw,120px);accent-color:#edcc94}
+#viewfinder button{padding:10px 14px;background:#edcc94;font-size:14px}
+#viewfinder #end-view{color:var(--paper);background:none;border:1px solid #897c68}
+#viewfinder button:hover{filter:brightness(1.16)}
+#viewfinder .compose{color:#d9c9ad}
+#focus-mark{position:fixed;pointer-events:none;transform:translate(-50%,-50%);width:32px;height:32px;border:1px solid white;outline:1px solid #0005;border-radius:50%}
+.shooting :is(#dots,#bar,#room,#hint,#stick,#hop,#helm){display:none!important}
+@media(max-width:950px){
+  #intro .manifest{max-width:min(52vw,26rem)}
+  #intro{background:linear-gradient(90deg,#110c09ef,#110c09b0 42%,transparent 84%)}
+  #bar button{padding:11px 10px;font-size:13px}
+}
+@media(max-width:730px),(max-height:550px){
+  #intro{padding:24px;justify-content:flex-start;background:linear-gradient(0deg,#0b0806f5 18%,#130d08bd 58%,#130d0811)}
+  #intro .manifest{max-width:100%;margin-bottom:0}
+  #intro h1{font-size:clamp(48px,12.8vw,70px);margin-top:18px}
+  #intro .lead{font-size:14px;line-height:1.52}
+  #intro #enter{min-width:0;padding:13px 16px}
+  #intro .boarding{margin:16px 0}
+  #intro .small{font-size:12px}
+  #bar button,#bar #camera{padding:11px 8px;font-size:12px}
+  #bar{max-width:calc(100vw - 22px);left:11px}
+  #viewfinder{gap:9px;font-size:12px;padding:9px}
+  #viewfinder .compose{width:100%;text-align:center}
+  #viewfinder input{width:60px}
+  #viewfinder button,#viewfinder select{padding:8px}
+}
+@media(max-height:550px) and (min-width:560px) {
+  #intro{background:linear-gradient(90deg,#110c09fa 8%,#110c09bc 53%,transparent)}
+  #intro .manifest{max-width:490px}
+  #intro h1{font-size:50px}
+  #intro .small{max-width:none}
+}
+
+.clear-hall #dots .dot:not(.door) { display:none!important }
+#bar :is(#pins,#lamps) { padding-inline:12px }
+#bar :is(#pins,#lamps)[aria-pressed="true"] { color:#ffde9d; box-shadow: inset 0 -2px #d1a35c }
+@media(max-width:490px) {
+  #bar { gap:1px; width:calc(100vw - 22px) }
+  #bar button { flex-grow:1; min-height:40px }
+  #bar #map,#bar #find,#bar #cmp { order:-2 }
+  #bar #camera { order:-1 }
+  #bar :is(#pins,#lamps) { padding-inline:9px }
+}
+@media(max-width:361px) {
+  #bar button,#bar :is(#pins,#lamps,#camera){padding-inline:5px}
+}

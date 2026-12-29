@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Walk through Titanic</title><meta name="description" content="Walk through rooms of RMS Titanic, rebuilt from period photographs, plans and the 1911 builders’ descriptions.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 4v24' stroke='%23b98a3e' stroke-width='2'/><path d='M5 5h24l-7 7 7 7H5z' fill='%23a8201a'/><path d='M13 7l1.5 3.4 3.6.3-2.8 2.4.9 3.6-3.2-2-3.2 2 .9-3.6L8 10.7l3.6-.3z' fill='%23fff'/></svg>">
+</head><body id="whole-ship">
+<canvas id="c" aria-label="Three-dimensional view inside the ship"></canvas>
+<img id="photo" alt="" hidden>
+<div id="dots"></div>
+<section id="intro">
+  <div class="manifest">
+    <div class="line"><svg width="55" height="34" viewBox="0 0 55 34" aria-hidden="true"><path d="M3 4Q16 0 26 4T53 4L40 15l13 9q-15 5-27 1T3 25Z" fill="#972825" stroke="#dfbc82"/><path fill="#fff7dc" d="m18 6 1.9 5.8h6.2l-5 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8-5-3.6h6.2Z"/><path stroke="#dfbc82" stroke-width="2" d="M2 1v33"/></svg>White Star Line <i></i> April 1912</div>
+    <h1><span>Walk through</span> Titanic</h1>
+    <p class="lead">Begin at the Grand Staircase. Explore the cabins, step out onto the Boat Deck or follow the ladders down to the engines.</p>
+    <div class="boarding"><button id="enter" disabled><span id="pct">Lighting the lamps…</span><span aria-hidden="true">→</span></button>
+    <button id="intro-controls" aria-haspopup="dialog" aria-controls="controls">Controls</button></div>
+    <p class="small">Use Ship map to find a room or passenger. H toggles history markers. P opens the camera.</p>
+    <p class="small"><a href="/directory/index.html" target="_blank" rel="noopener">Room inventory</a> &nbsp; · &nbsp; <a href="/making/index.html">How she was built</a></p>
+  </div>
+</section>
+<nav id="bar" hidden>
+  <button id="map" aria-expanded="false">Ship map</button>
+  <button id="find" aria-expanded="false">Things to find <b id="count"></b></button>
+  <button id="cmp">Old photographs</button>
+  <button id="steer">Steer the ship</button>
+  <button id="iceb">The iceberg</button>
+  <button id="settings" aria-haspopup="dialog" aria-controls="controls" title="Controls and graphics (?)">Controls</button>
+  <button id="lamps" hidden aria-label="Ceiling lamps" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M9 18v-1c0-3-4-4-4-9a7 7 0 1 1 14 0c0 5-4 6-4 9v1zM10 21h4M11 23h2"/><path d="M10 10l2 2 2-2m-2 2v6"/></svg></button>
+  <button id="pins" hidden aria-label="History markers" aria-pressed="false"><svg width="19" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.5"/></svg></button>
+  <button id="camera" aria-label="Photo mode" title="Photo mode (P)"><svg width="21" height="18" viewBox="0 0 24 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5h5l2-3h6l2 3h5v13H2Z" stroke-linejoin="round"/><circle cx="12" cy="11" r="4.1"/></svg></button>
+</nav>
+<section id="viewfinder" hidden aria-label="Photo mode">
+  <span class="compose">Drag to look · Click to focus</span>
+  <label>Zoom <input id="zoom" type="range" min="100" max="400" step="10" value="140"><output id="zoom-value" for="zoom">1.4×</output></label>
+  <label>Light <input id="ev" type="range" min="-1.5" max="1.5" step=".1" value="0"><output id="ev-value" for="ev">0.0</output></label>
+  <label>Focus <select id="aperture"><option value="0">Deep</option><option value="1" selected>Soft</option><option value="2">Shallow</option></select></label>
+  <button id="save-view">Save photo</button><button id="end-view">Exit</button>
+</section>
+<div id="focus-mark" hidden></div>
+<dialog id="controls" aria-labelledby="controls-title">
+  <header><h2 id="controls-title">Controls</h2><button class="x" autofocus>Close</button></header>
+  <fieldset>
+    <legend>How are you exploring?</legend>
+    <label><input type="radio" name="device" value="mouse" checked>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="1.5" width="14" height="21" rx="7"/><path d="M12 6v4"/></svg>Mouse</label>
+    <label><input type="radio" name="device" value="trackpad">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="1" y="3.5" width="22" height="17" rx="3"/><path d="m9 14 3-4 3 4M12 10v6"/></svg>Trackpad</label>
+  </fieldset>
+  <dl>
+    <div><dt>Look around</dt><dd>Click and drag the view.</dd></div>
+    <div><dt>Walk to a spot</dt><dd>Click the floor or a doorway.</dd></div>
+    <div id="hall-tip"><dt>Staircase</dt><dd>L lights the lamps. H shows the history markers. P opens the camera.</dd></div>
+    <div id="mouse-tip"><dt>Walk freely</dt><dd>Roll the wheel to step forward or back. Hold the right button and drag to walk and turn.</dd></div>
+    <div id="pad-tip" hidden><dt>Two fingers</dt><dd>Swipe up or down to walk. Swipe sideways to turn.</dd></div>
+  </dl>
+  <label class="sensitivity">Look speed <input id="look-speed" type="range" min="50" max="200" step="10" value="100"><output for="look-speed">100%</output></label>
+  <label class="reverse"><input id="reverse" type="checkbox">Reverse forward and back when scrolling</label>
+  <p id="key-tip">Use WASD or the arrow keys to walk. Hold Shift to hurry. Space jumps or climbs. H toggles history markers. <a href="/directory/index.html" target="_blank" rel="noopener">Room inventory</a></p>
+  <p id="touch-tip" hidden>On a touchscreen, drag to look and use the round pad to walk. Tap the floor to walk there.</p>
+  <div id="graphics">
+    <label>Graphics <select id="quality"><option value="auto">Auto</option><option value="ultra">Ultra</option><option value="smooth">Smooth</option></select></label>
+    <p id="quality-note"></p>
+    <p>Press P for photo mode or use the camera button.</p>
+  </div>
+</dialog>
+<aside id="list" hidden><header><h2>Things to find</h2><button class="x" aria-label="Close list">Close</button></header><p class="place"></p><ol></ol></aside>
+<aside id="ship" hidden><header><h2>Where to go</h2><button class="x" aria-label="Close map">Close</button></header><div class="profile"></div><ol></ol></aside>
+<article id="card" hidden aria-live="polite"><header><p class="grade"></p><button class="x" aria-label="Close">Close</button></header><h2></h2><figure hidden><img alt=""><figcaption></figcaption><button id="there" hidden>Stand where it was taken</button></figure><div class="body"></div><p class="src"></p><footer><button id="next">Next marker</button></footer></article>
+<div id="compare" hidden><p id="cap"></p><label><span>Model</span><input id="mix" type="range" min="0" max="100" value="100" aria-label="Fade between the model and the photograph"><span>Photograph</span></label><div><button id="swap">Other photograph</button><button id="out">Back to walking</button></div></div>
+<section id="helm" aria-label="Steering" hidden>
+  <canvas id="chart" width="340" height="300" role="img" aria-label="Chart of the ship’s track, north at the top"></canvas>
+  <div class="read"><dl><div><dt>Heading</dt><dd id="r-head"></dd></div><div><dt>Speed</dt><dd id="r-speed"></dd></div><div><dt>Rudder</dt><dd id="r-rud"></dd></div><div><dt>Order in 1912</dt><dd id="r-old"></dd></div></dl></div>
+  <div class="work"><div class="row"><button id="port">Port</button><button id="mid">Midships</button><button id="stbd">Starboard</button></div><div class="row eng"><button id="less">Slower</button><output id="r-eng"></output><button id="more">Faster</button></div></div>
+  <div class="row more"><button id="above" aria-pressed="false">View from outside</button><button id="quick" aria-pressed="false">Time ×4</button><button id="leave">Leave the wheel</button></div>
+</section>
+<section id="night" class="sheet" role="dialog" aria-labelledby="night-h" hidden>
+  <h2 id="night-h">The night of the iceberg</h2>
+  <p>It is 11.40 at night on Sunday 14 April 1912. There is no moon, the sea is flat calm, and she is making about 22 knots. Three bells from the crow’s nest will mean ice, right ahead.</p>
+  <fieldset><legend>How far off is the ice when the bell rings?</legend>
+    <label><input type="radio" name="seen" value="near" checked><span><b>About 500 yards</b> What the British inquiry worked out</span></label>
+    <label><input type="radio" name="seen" value="half"><span><b>Half a mile</b> Lookout Reginald Lee’s guess, though he said it might have been less</span></label>
+    <label><input type="radio" name="seen" value="mile"><span><b>One mile</b> What if they had seen it sooner?</span></label>
+  </fieldset>
+  <label class="snd"><input id="w-sound" type="checkbox" checked><span>Play the bell and the sound of the ice</span></label>
+  <div class="row"><button id="w-take">Take the wheel</button><button id="w-watch" class="q">Watch what was done</button><button id="w-no" class="q">Not now</button></div>
+</section>
+<section id="result" class="sheet" aria-labelledby="result-h" hidden>
+  <h2 id="result-h" tabindex="-1"></h2><p class="what"></p><div class="plan"></div><p class="which"></p><p class="why"></p><p class="note"></p>
+  <div class="row"><button id="w-again">Try again</button><button id="w-see" class="q">Watch what was done</button><button id="w-other" class="q">Change the distance</button><button id="w-look" class="q">Look around</button><button id="w-day" class="q">Back to daylight</button></div>
+</section>
+<p id="room" aria-live="polite"></p>
+<p id="hint" hidden></p>
+<div id="veil" aria-live="polite"><b></b><i></i><em></em></div>
+<div id="under"></div>
+<div id="stick" hidden><i></i></div>
+<button id="hop" hidden>Jump</button>
+<script type="module" src="/src/main.js"></script></body></html>

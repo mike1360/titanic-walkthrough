@@ -1,0 +1,455 @@
+[
+  {
+    "deck": "BOAT",
+    "room_id": 10,
+    "space": "boatdeck",
+    "spawn": [
+      -13,
+      -224,
+      0,
+      0.49,
+      -0.21
+    ],
+    "door": [
+      -22.9,
+      -224,
+      0,
+      "W"
+    ],
+    "evidence": "Riveted tanks with hoop bands, sight pipes, pressure gauges and isolating valves. The passage to the engine room stays open.",
+    "source": "Boat Deck plan and the exterior model",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 11,
+    "space": "boatdeck",
+    "spawn": [
+      14,
+      -222,
+      0,
+      -0.79,
+      -0.19
+    ],
+    "door": [
+      23.3,
+      -224,
+      0,
+      "E"
+    ],
+    "evidence": "Riveted tanks with hoop bands, sight pipes, pressure gauges and isolating valves. The starboard room may also have served the engineers.",
+    "source": "Boat Deck comparison §12",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 13,
+    "space": "boatdeck",
+    "spawn": [
+      18.25,
+      -179.88,
+      0,
+      0.295,
+      -0.28
+    ],
+    "door": [
+      23.35,
+      -181.5,
+      0,
+      "S"
+    ],
+    "evidence": "Mahogany dining table, eight seats, china, sideboard and clock",
+    "source": "Boat Deck comparison §16",
+    "confidence": "Room documented. Table setting and joinery inferred.",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 16,
+    "space": "boatdeck",
+    "spawn": [
+      7.6,
+      -268,
+      2.75,
+      1.43,
+      -0.36
+    ],
+    "door": [
+      10.2,
+      -268.9,
+      2.75,
+      "E"
+    ],
+    "evidence": "Screened centrifugal fan, drive case, outlet duct and pressure gauge and a second fan across the casing",
+    "source": "Boat Deck comparison §13",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 21,
+    "space": "boatdeck",
+    "spawn": [
+      7.8,
+      -304.48,
+      2.75,
+      1.63,
+      -0.29
+    ],
+    "door": [
+      10.2,
+      -305.98,
+      2.75,
+      "E"
+    ],
+    "evidence": "Folded deck chairs, deck games, rope quoits and chests",
+    "source": "Boat Deck comparison §13",
+    "confidence": "The earlier plan labels a chair store. Titanic’s arrangement is uncertain.",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 26,
+    "space": "boatdeck",
+    "spawn": [
+      7.6,
+      -300.2,
+      2.75,
+      1.05,
+      -0.38
+    ],
+    "door": [
+      10.2,
+      -300.32,
+      2.75,
+      "E"
+    ],
+    "evidence": "Screened centrifugal fan, drive case, outlet duct and pressure gauge",
+    "source": "Boat Deck comparison §13",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 35,
+    "space": "boatdeck",
+    "spawn": [
+      -11.52,
+      -173.68,
+      0,
+      0.71,
+      -0.38
+    ],
+    "door": [
+      -12.21,
+      -175.4,
+      0,
+      "S"
+    ],
+    "evidence": "Folded teak chairs with striped canvas, brass pivots and a chest",
+    "source": "Boat Deck comparison §16",
+    "confidence": "Store documented. The number and arrangement of chairs are inferred.",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 41,
+    "space": "boatdeck",
+    "spawn": [
+      16.52,
+      -187.29,
+      0,
+      0.93,
+      -0.22
+    ],
+    "door": [
+      17.9,
+      -185.2,
+      0,
+      "E"
+    ],
+    "evidence": "Wash sink, taps, crockery rails and coffee service",
+    "source": "Boat Deck comparison §16",
+    "confidence": "Pantry documented. The shelving and fittings are inferred.",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 43,
+    "space": "boatdeck",
+    "spawn": [
+      -7.38,
+      -300.25,
+      2.75,
+      -0.62,
+      -0.36
+    ],
+    "door": [
+      -9.53,
+      -298.75,
+      2.75,
+      "W"
+    ],
+    "evidence": "Deck stores, copperware, hooks, coats and a slatted bench",
+    "source": "Boat Deck comparison §13",
+    "confidence": "The earlier plan labels a galley store. Titanic’s plan suggests deck storage and a cloak room.",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 45,
+    "space": "officers",
+    "spawn": [
+      -5.13,
+      44.12,
+      0,
+      -1.1,
+      -0.49
+    ],
+    "door": [
+      -10.06,
+      45.25,
+      0,
+      "W"
+    ],
+    "evidence": "Screened centrifugal fan, drive case, outlet duct and pressure gauge",
+    "source": "Boat Deck plan and the exterior model",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 47,
+    "space": "boatdeck",
+    "spawn": [
+      -4,
+      -149,
+      2.18,
+      -2.49,
+      -0.43
+    ],
+    "door": [
+      -4,
+      -147,
+      3.1,
+      "N"
+    ],
+    "evidence": "Screened centrifugal fan, drive case, outlet duct and pressure gauge",
+    "source": "Boat Deck plan and the exterior model",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 48,
+    "space": "boatdeck",
+    "spawn": [
+      -4.28,
+      -74.18,
+      3.1,
+      -0.6,
+      -0.61
+    ],
+    "door": [
+      -2.39,
+      -76,
+      3.1,
+      "S"
+    ],
+    "evidence": "Screened centrifugal fan, drive case, outlet duct and pressure gauge",
+    "source": "Boat Deck plan and the exterior model",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 57,
+    "space": "boatdeck",
+    "spawn": [
+      -5,
+      -31.42,
+      0,
+      -1.58,
+      -0.5
+    ],
+    "door": [
+      -10.4,
+      -31.72,
+      0,
+      "W"
+    ],
+    "evidence": "Screened centrifugal fan, drive case, outlet duct and pressure gauge",
+    "source": "Boat Deck plan and the exterior model",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 60,
+    "space": "officers",
+    "spawn": [
+      -5.1,
+      85.62,
+      0,
+      -1.54,
+      -0.51
+    ],
+    "door": [
+      -10.06,
+      85.52,
+      0,
+      "W"
+    ],
+    "evidence": "Screened centrifugal fan, drive case, outlet duct and pressure gauge",
+    "source": "Boat Deck plan and the exterior model",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 73,
+    "space": "boatdeck",
+    "spawn": [
+      -5.44,
+      -190.99,
+      0,
+      -1.94,
+      -0.52
+    ],
+    "door": [
+      -10.2,
+      -187.31,
+      0,
+      "W"
+    ],
+    "evidence": "Screened centrifugal fan, drive case, outlet duct and pressure gauge",
+    "source": "Boat Deck plan and the exterior model",
+    "confidence": "Door position, machinery and finishes reconstructed",
+    "status": "fitted_in_place"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 77,
+    "space": "boatdeck",
+    "spawn": [
+      22.45,
+      -165.25,
+      0,
+      3.13,
+      -0.62
+    ],
+    "door": [
+      25.4,
+      -165.54,
+      0,
+      "E"
+    ],
+    "evidence": "Starboard companion stairs from the A Deck promenade",
+    "source": "A Deck flight 22 and Boat Deck plan",
+    "confidence": "Landing and rail details inferred",
+    "status": "stair_link"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 80,
+    "space": "boatdeck",
+    "spawn": [
+      -17.71,
+      -165.34,
+      0,
+      3.13,
+      -0.62
+    ],
+    "door": [
+      -19.8,
+      -165.45,
+      0,
+      "W"
+    ],
+    "evidence": "Port companion stairs from the A Deck promenade",
+    "source": "A Deck flight 21 and Boat Deck plan",
+    "confidence": "Landing and rail details inferred",
+    "status": "stair_link"
+  },
+  {
+    "deck": "BOAT",
+    "room_id": 84,
+    "space": "boatdeck",
+    "spawn": [
+      -5.71,
+      -274.53,
+      0,
+      2.54,
+      -0.71
+    ],
+    "door": [
+      -9.53,
+      -273.58,
+      2.75,
+      "W"
+    ],
+    "evidence": "Recessed landing above the spiral stair in the turbine casing",
+    "source": "A Deck flight 27 and Boat Deck plan",
+    "confidence": "Landing, sill steps and pipe rail reconstructed",
+    "status": "stair_link"
+  },
+  {
+    "deck": "F",
+    "room_id": 1320,
+    "space": "boiler4",
+    "status": "equipment_casing",
+    "evidence": "Iron outlet extension with a bolted sleeve from the existing See ash ejector.",
+    "source": "The Shipbuilder p. 47, research/MATERIALS-OTHER.md §6.8, research/plans/titanic_edits.py line 1407.",
+    "confidence": "The ejector arrangement is documented. The run above G is inferred. No door shown.",
+    "pipe_from": [
+      -33.4,
+      -6.8,
+      19.6
+    ],
+    "sleeve": [
+      -45.13,
+      -5.54,
+      25.63
+    ]
+  },
+  {
+    "deck": "F",
+    "room_id": 1565,
+    "space": "boiler4",
+    "status": "equipment_casing",
+    "evidence": "Iron outlet extension with a bolted sleeve from the existing See ash ejector.",
+    "source": "The Shipbuilder p. 47, research/MATERIALS-OTHER.md §6.8, research/plans/titanic_edits.py line 1407.",
+    "confidence": "The ejector arrangement is documented. The run above G is inferred. No door shown.",
+    "pipe_from": [
+      33.75,
+      -6.8,
+      19.6
+    ],
+    "sleeve": [
+      41.06,
+      -5.45,
+      25.63
+    ]
+  },
+  {
+    "deck": "F",
+    "room_id": 1525,
+    "space": "boiler6",
+    "status": "equipment_casing",
+    "evidence": "Iron outlet extension with a bolted sleeve from the existing See ash ejector.",
+    "source": "The Shipbuilder p. 47, research/MATERIALS-OTHER.md §6.8, research/plans/titanic_edits.py line 1407.",
+    "confidence": "The ejector arrangement is documented. The run above G is inferred. No door shown.",
+    "pipe_from": [
+      36,
+      72.45,
+      19.6
+    ],
+    "sleeve": [
+      41.91,
+      69.85,
+      25.63
+    ]
+  }
+]

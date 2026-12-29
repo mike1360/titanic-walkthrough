@@ -1,0 +1,2 @@
+import fs from 'fs'; import { Nav } from './nav.mjs'
+for (const f of process.argv.slice(2)) { const b = fs.readFileSync(f), N = await Nav.grow(b.buffer.slice(b.byteOffset, b.byteOffset + b.length), async () => {}), z = {}; for (let k = 0; k < N.n; k++) { const h = Math.round(N.pos(k).z); z[h] = (z[h] || 0) + 1 } console.log(f.split('/').slice(-3).join('/'), N.n, N.l.length / 2, JSON.stringify(Object.fromEntries(Object.entries(z).filter(e => e[1] > 60)))) }
