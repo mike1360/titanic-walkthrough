@@ -7,11 +7,17 @@ from pathlib import Path
 import subprocess
 import tarfile
 import tempfile
+import threading
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "web" / "public"
 REPO = os.environ.get("TITANIC_REPO", "mike1360/titanic-walkthrough")
 SUMS = json.loads((ROOT / "assets.json").read_text())
+
+
+# Different archives contain files in the same room directory. tarfile
+# can race while creating that directory. Only downloads run in parallel.
+extract_lock = threading.Lock()
 
 
 def fetch(item):
@@ -30,7 +36,7 @@ def fetch(item):
             digest = hashlib.file_digest(stream, "sha256").hexdigest()
         if digest != expected:
             raise ValueError(f"Checksum mismatch for {name}")
-        with tarfile.open(archive, "r|gz") as bundle:
+        with extract_lock, tarfile.open(archive, "r|gz") as bundle:
             for member in bundle:
                 if not member.isfile():
                     raise ValueError(f"Unexpected archive member {member.name}")
